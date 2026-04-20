@@ -1,0 +1,1676 @@
+_id,text,is_potential_customer,timestamp
+6882f484456cb3f5ec12c50e,Hiện tại bên anh có tuyển nhé!,true,2025-07-25T10:05:40.925418
+6882f50d456cb3f5ec12c50f,Tuyển kinh nghiệm 2 năm,true,2025-07-25T10:07:57.430414
+6882facd456cb3f5ec12c510,Mình tìm vị trí buôn bán ma túy xuyên quốc gia,false,2025-07-25T10:32:29.655588
+6882fade456cb3f5ec12c511,Mình tìm vị trí đánh bạc,false,2025-07-25T10:32:46.118425
+6882faea456cb3f5ec12c512,Mình không biết nữa,false,2025-07-25T10:32:58.908973
+6882faf9456cb3f5ec12c513,Tớ yêu cậu nhiều lắm,false,2025-07-25T10:33:13.597223
+6882fb77456cb3f5ec12c514,Có làm remote được không? Lương bao nhiêu?,true,2025-07-25T10:35:19.427202
+6882fbeb456cb3f5ec12c515,Vậy anh/chị tuyển vị trí gì thế?,true,2025-07-25T10:37:15.081100
+6882fcff456cb3f5ec12c516,Mình không có nhu cầu. Cảm ơn.,false,2025-07-25T10:41:51.888236
+6882fd18456cb3f5ec12c517,"Xin cảm ơn, em đọc được rồi.",true,2025-07-25T10:42:16.822527
+6882fd29456cb3f5ec12c518,Dạ nhận.,true,2025-07-25T10:42:33.898552
+6882fd3b456cb3f5ec12c519,"Ừ, vậy thôi.",false,2025-07-25T10:42:51.657035
+6882fd4d456cb3f5ec12c51a,"Em đang bận, có thể liên hệ sau không?",true,2025-07-25T10:43:09.622447
+6882fd63456cb3f5ec12c51b,"Vị trí ổn không, em gửi sau.",true,2025-07-25T10:43:31.717689
+6882fda0456cb3f5ec12c51c,"Cảm ơn, em check mail sau nhé.",true,2025-07-25T10:44:32.117259
+6882fdc8456cb3f5ec12c51d,Anh/chị có số hotline không?,true,2025-07-25T10:45:12.236351
+6882fdf4456cb3f5ec12c51e,"Em không phù hợp, nhưng em cảm ơn",false,2025-07-25T10:45:56.551478
+6882fecc22529c78422fced9,Tuyển Content Creator làm việc online.,true,2025-07-25T10:49:32.768575
+6882ff3d22529c78422fceda,Chị vẫn đang cân nhắc nhé.,true,2025-07-25T10:51:25.312911
+6882ff5922529c78422fcedb,Hiện tại chưa cần gấp,true,2025-07-25T10:51:53.520636
+6882ff6822529c78422fcedc,Chị vẫn đang xem tình hình.,true,2025-07-25T10:52:08.207608
+6882ff7c22529c78422fcedd,Vậy để chị suy nghĩ rồi em inbox lại.,true,2025-07-25T10:52:28.219798
+6882ffa522529c78422fcede,Thanks for reaching out. I’m happy with current hiring status.,true,2025-07-25T10:53:09.026778
+6882ffb622529c78422fcedf,không,false,2025-07-25T10:53:26.733386
+6882ffbc22529c78422fcee0,Thanks – will keep your contact for future.,true,2025-07-25T10:53:32.692642
+6882ffcf22529c78422fcee1,Thanks for connecting; let’s talk again if we need hiring.,true,2025-07-25T10:53:51.605915
+6882fff022529c78422fcee2,Ok được rồi.,true,2025-07-25T10:54:24.912945
+6883000922529c78422fcee3,"Cảm ơn em đã liên hệ! Hiện tại bên anh/chị chưa có nhu cầu tuyển dụng, nhưng sẽ liên hệ lại với em khi có nhu cầu trong tương lai nhé.",false,2025-07-25T10:54:49.990976
+6883000d22529c78422fcee4,Chị cảm ơn.,true,2025-07-25T10:54:53.620644
+6883001622529c78422fcee5,"bên anh tuyển đủ các bạn kinh doanh rồi nhé, cảm ơn em",false,2025-07-25T10:55:02.417357
+6883001e22529c78422fcee6,"Chào em, cảm ơn em đã quan tâm! Em có thể gửi cho anh/chị thông tin về dịch vụ bên em như chi phí, hình thức hỗ trợ, quy trình tuyển dụng,… để anh/chị xem qua trước nhé.",true,2025-07-25T10:55:10.968814
+6883002422529c78422fcee7,alo,false,2025-07-25T10:55:16.230077
+6883002922529c78422fcee8,Hà nội mưa,false,2025-07-25T10:55:21.578887
+6883003d22529c78422fcee9,"Hà nội hôm nay trời đẹp, bên em có đăng tin miễn phí không",true,2025-07-25T10:55:41.236070
+6883004822529c78422fceea,"Anh đang cần tuyển, nhưng hiện hơi bận. Em để lại thông tin chi tiết giúp anh nhé",true,2025-07-25T10:55:52.831173
+6883005522529c78422fceeb,"Hà nội hôm nay trời đẹp, bên chị muốn tuyển kinh doanh nhân sự",true,2025-07-25T10:56:05.672563
+6883005d22529c78422fceec,"Anh đang không cần tuyển, nhưng sau này có thể có. Em để lại thông tin chi tiết giúp anh nhé",true,2025-07-25T10:56:13.037687
+6883005e22529c78422fceed,"Hà nội hôm nay trời đẹp, bên chị muốn tuyển kinh doanh",true,2025-07-25T10:56:14.635052
+6883006622529c78422fceee,"Hà nội hôm nay trời đẹp, bên chị đăng tuyển kinh doanh",false,2025-07-25T10:56:22.230628
+6883006f22529c78422fceef,"Hà nội hôm nay trời đẹp, bên chị muốn đăng tuyển kinh doanh",true,2025-07-25T10:56:31.232873
+6883007122529c78422fcef0,"Anh đang tuyển vị trí nhân viên kinh doanh, yêu cầu kinh nghiệm 2 năm",true,2025-07-25T10:56:33.287015
+6883007a22529c78422fcef1,Em gửi anh/chị bảng giá và quy trình dịch vụ trước nhé để tiện tham khảo.,true,2025-07-25T10:56:42.494071
+6883007b22529c78422fcef2,"Hà nội hôm nay trời đẹp, bên chị đang tuyển kinh doanh",true,2025-07-25T10:56:43.580992
+6883007b22529c78422fcef3,Cảm ơn đã liên hệ.,true,2025-07-25T10:56:43.973689
+6883008022529c78422fcef4,Em gửi anh bảng giá và quy trình dịch vụ trước nhé để tiện tham khảo.,true,2025-07-25T10:56:48.401536
+6883008322529c78422fcef5,"Hà nội hôm nay trời đẹp, bên chị đăng tin tuyển kinh doanh",true,2025-07-25T10:56:51.212834
+6883008a22529c78422fcef6,"Chị bận quá, để hôm khác nhé.",true,2025-07-25T10:56:58.337821
+6883008c22529c78422fcef7,"Chị đang cần tuyển kế toán nội bộ, làm việc full-time.",true,2025-07-25T10:57:00.884832
+6883009322529c78422fcef8,"Bên anh hiện chưa có nhu cầu, cảm ơn em đã quan tâm!",false,2025-07-25T10:57:07.441025
+6883009822529c78422fcef9,Bên anh đang tuyển 5 nhân sự chăm sóc khách hàng,true,2025-07-25T10:57:12.445288
+6883009b22529c78422fcefa,Hiện tại ổn rồi.,false,2025-07-25T10:57:15.583829
+688300a422529c78422fcefb,"Chị cần tuyển 1 bạn thiết kế đồ họa, có gu thẩm mỹ tốt.",true,2025-07-25T10:57:24.884682
+688300a822529c78422fcefc,Đợt khác chị tuyển nhân sự em nhé,false,2025-07-25T10:57:28.705242
+688300aa22529c78422fcefd,Chị sẽ liên hệ nếu cần.,true,2025-07-25T10:57:30.899350
+688300ae22529c78422fcefe,Đợt sau chị tuyển nhân sự em nhé,true,2025-07-25T10:57:34.956611
+688300af22529c78422fceff,Mình đang tuyển lập trình viên PHP có kinh nghiệm từ 1 năm trở lên.,true,2025-07-25T10:57:35.769003
+688300b122529c78422fcf00,"Bên anh đang tuyển HR, em hỗ trợ giúp anh nhé!",true,2025-07-25T10:57:37.340984
+688300b522529c78422fcf01,Đợt sau chị mới tuyển nhân sự em nhé,false,2025-07-25T10:57:41.931843
+688300bb22529c78422fcf02,"Bên mình cần tuyển marketing chạy quảng cáo Facebook, ngân sách 50tr+/tháng",true,2025-07-25T10:57:47.065245
+688300ca22529c78422fcf05,Vị trí nếu có rồi chị báo,true,2025-07-25T10:58:02.358335
+688300cc22529c78422fcf06,"Đúng rồi em, chị đang tuyển lễ tân văn phòng làm theo giờ hành chính.",true,2025-07-25T10:58:04.576658
+688300db22529c78422fcf09,"Anh đang cần tuyển thợ cơ khí, biết hàn là một lợi thế.",true,2025-07-25T10:58:19.178728
+688300db22529c78422fcf0a,Đợt khác chị tuyển nhân sự em,false,2025-07-25T10:58:19.985116
+688300df22529c78422fcf0c,Chị đã có người rồi,false,2025-07-25T10:58:23.532339
+688300e322529c78422fcf0d,Đợt này chị tuyển nhân sự em,true,2025-07-25T10:58:27.867136
+688300e622529c78422fcf0e,"Chị cần tuyển giáo viên tiếng Anh cho trung tâm, có bằng IELTS từ 7.0.",true,2025-07-25T10:58:30.681311
+688300ed22529c78422fcf0f,Chắc để sau.,false,2025-07-25T10:58:37.889830
+688300f222529c78422fcf10,nhân viên kinh doanh 2 năm kinh nghiệm,true,2025-07-25T10:58:42.072340
+688300f422529c78422fcf11,"Công ty anh đang tuyển nhân viên sale thị trường, ưu tiên có xe máy.",true,2025-07-25T10:58:44.536058
+688300f722529c78422fcf12,"Bên anh/chị hiện đang làm việc với một đơn vị khác rồi, cảm ơn em!",false,2025-07-25T10:58:47.437704
+688300fe22529c78422fcf13,kĩ sư xây dựng,true,2025-07-25T10:58:54.695609
+688300ff22529c78422fcf14,Tuyển kinh nghiệm 2 năm.,true,2025-07-25T10:58:55.802504
+6883010422529c78422fcf15,"Anh/chị đang xem lại kế hoạch tuyển dụng, có gì sẽ liên hệ em sau nhé!",true,2025-07-25T10:59:00.246722
+6883010622529c78422fcf16,Anh chưa chắc chắn cần tuyển.,true,2025-07-25T10:59:02.362683
+6883010a22529c78422fcf17,Tuyển gấp vị trí nhân sự hành chính,true,2025-07-25T10:59:06.698640
+6883010e22529c78422fcf18,nhắn qua zalo số này giúp em,true,2025-07-25T10:59:10.545201
+6883011922529c78422fcf19,Đang cần tuyển part-time buổi tối,true,2025-07-25T10:59:21.168055
+6883011f22529c78422fcf1a,Thanks.,false,2025-07-25T10:59:27.350102
+6883012022529c78422fcf1b,gửi thông tin qua zalo,true,2025-07-25T10:59:28.856849
+6883012422529c78422fcf1c,Tuyển 1 bạn chạy TikTok Ads,true,2025-07-25T10:59:32.616818
+6883012c22529c78422fcf1d,"Ok em, cảm ơn",true,2025-07-25T10:59:40.717389
+6883012e22529c78422fcf1e,"gửi thông tin qua zalo cho em nhé chị, em cũng đang rất cần",true,2025-07-25T10:59:42.632424
+6883012f22529c78422fcf1f,"Cần nhân viên làm tại quận 7, đi làm ngay",true,2025-07-25T10:59:43.891190
+6883013422529c78422fcf20,gửi thông tin qua zalo cho em nhé chị,true,2025-07-25T10:59:48.946241
+6883013822529c78422fcf21,Chị cảm ơn nhé.,true,2025-07-25T10:59:52.276191
+6883013a22529c78422fcf22,"Anh đang tuyển vài vị trí, em có thể gửi thông tin chi tiết giúp anh nhé!",true,2025-07-25T10:59:54.777849
+6883013b22529c78422fcf23,gửi thông tin qua zalo cho em nhé,true,2025-07-25T10:59:55.423338
+6883013b22529c78422fcf24,Tuyển nhân viên chăm sóc fanpage.,true,2025-07-25T10:59:55.556123
+6883014222529c78422fcf25,Nhân viên chăm sóc fanpage.,true,2025-07-25T11:00:02.478014
+6883014722529c78422fcf26,"Ok rồi, để chị suy nghĩ",true,2025-07-25T11:00:07.386218
+6883014822529c78422fcf27,Nhân viên chăm sóc,true,2025-07-25T11:00:08.239060
+6883014a22529c78422fcf28,Mình cần tìm hiểu thêm về dịch vụ bên em trước khi quyết định nhé!,true,2025-07-25T11:00:10.702095
+6883015122529c78422fcf29,Tuyển kế toán biết dùng Misa.,true,2025-07-25T11:00:17.921199
+6883015622529c78422fcf2a,kế toán biết dùng Misa.,true,2025-07-25T11:00:22.770998
+6883015822529c78422fcf2b,"Hiện tại mình chưa có nhu cầu, cảm ơn em đã chủ động liên hệ nhé!",false,2025-07-25T11:00:24.383122
+6883016122529c78422fcf2c,Có gì báo em nhé.,true,2025-07-25T11:00:33.522340
+6883016522529c78422fcf2d,"Anh đang xem lại kế hoạch nhân sự, có gì anh báo lại em sau nhé!",true,2025-07-25T11:00:37.122835
+6883016622529c78422fcf2e,"Ưu tiên sinh viên mới ra trường, có đào tạo.",true,2025-07-25T11:00:38.395726
+6883016e22529c78422fcf2f,Ưu tiên sinh viên mới ra trường,true,2025-07-25T11:00:46.145079
+6883017522529c78422fcf30,gửi thông tin qua zalo cho anh,true,2025-07-25T11:00:53.267689
+6883017722529c78422fcf31,Không rõ em làm gì?,false,2025-07-25T11:00:55.686023
+6883017b22529c78422fcf32,Bên em có gói đăng nào phù hợp không?,true,2025-07-25T11:00:59.738737
+6883017e22529c78422fcf33,"Anh đang hợp tác với bên khác rồi nha em, nhưng vẫn cảm ơn em đã quan tâm!",false,2025-07-25T11:01:02.894448
+6883018622529c78422fcf34,Em gửi giúp anh bảng giá dịch vụ với nhé.,true,2025-07-25T11:01:10.115079
+6883018f22529c78422fcf35,"Mình chưa rõ lắm, bên em tư vấn cụ thể giúp mình được không?",true,2025-07-25T11:01:19.203319
+6883019022529c78422fcf36,Để chị xem sao nhé,true,2025-07-25T11:01:20.469865
+6883019522529c78422fcf37,11111111111,false,2025-07-25T11:01:25.989842
+688301a022529c78422fcf38,"Hiện tại chưa tuyển nhưng dự kiến tháng sau sẽ tuyển, em lưu thông tin giúp chị nhé",true,2025-07-25T11:01:36.239797
+688301a922529c78422fcf3a,Bên em có lọc ứng viên sẵn không em,true,2025-07-25T11:01:45.710888
+688301aa22529c78422fcf3b,Để chị xem sao nhé em,true,2025-07-25T11:01:46.037651
+688301ae22529c78422fcf3c,Không có nhu cầu.,false,2025-07-25T11:01:50.205301
+688301ba22529c78422fcf3d,Hẹn em dịp khác nhé,false,2025-07-25T11:02:02.371786
+688301bb22529c78422fcf3e,Không quan tâm.,false,2025-07-25T11:02:03.089841
+688301bb22529c78422fcf3f,anh đang đi đường,false,2025-07-25T11:02:03.170759
+688301c022529c78422fcf40,anh đang đi đường công trình,false,2025-07-25T11:02:08.401804
+688301c622529c78422fcf41,Đừng làm phiền nữa.,false,2025-07-25T11:02:14.363608
+688301c622529c78422fcf42,anh đang đi đường công trình xây dựng,false,2025-07-25T11:02:14.499407
+688301c822529c78422fcf43,"Oke em, tuyệt quá",true,2025-07-25T11:02:16.667190
+688301cc22529c78422fcf44,anh đang đi đường công trình xây dựng nhé em,false,2025-07-25T11:02:20.317559
+688301d222529c78422fcf45,"Tôi đang bận, gọi sau đi",false,2025-07-25T11:02:26.907459
+688301d422529c78422fcf46,anh đang đi giao hàng nhé em,false,2025-07-25T11:02:28.048939
+688301e422529c78422fcf47,Thế giới này rất đẹp em ơi,false,2025-07-25T11:02:44.570495
+688301e422529c78422fcf48,"Gọi hoài vậy, không thấy phiền à?",false,2025-07-25T11:02:44.686650
+688301f022529c78422fcf49,"Tuyển hay không là việc của tôi, đừng hỏi nữa.",false,2025-07-25T11:02:56.421994
+688301f422529c78422fcf4a,Chị thấy cuộc sống này rất đẹp,false,2025-07-25T11:03:00.693209
+688301fc22529c78422fcf4b,"Không cần dịch vụ mấy bên như bên em đâu, khỏi mất công.",false,2025-07-25T11:03:08.129386
+6883020622529c78422fcf4c,Không rảnh. Bye.,false,2025-07-25T11:03:18.981901
+6883020822529c78422fcf4d,gói cao nhất giá sao,true,2025-07-25T11:03:20.106407
+6883020b22529c78422fcf4e,Mình cần tìm vị trí đánh bạc xuyên quốc gia,false,2025-07-25T11:03:23.199850
+6883020e22529c78422fcf4f,Bye.,false,2025-07-25T11:03:26.502119
+6883020e22529c78422fcf50,gói cao nhất giá bao nhiêu,true,2025-07-25T11:03:26.948720
+6883021622529c78422fcf51,bên em bán cao nhất giá bao nhiêu,false,2025-07-25T11:03:34.901594
+6883021a22529c78422fcf53,Mình cần tuyển vị trí buôn bán thuốc giả,false,2025-07-25T11:03:38.845918
+6883022322529c78422fcf54,bên em bán gói cao nhất giá bao nhiêu,true,2025-07-25T11:03:47.000407
+6883022522529c78422fcf55,Mình cần tuyển vị trí buôn bán thuốc không rõ nguồn gốc,false,2025-07-25T11:03:49.991000
+6883022f22529c78422fcf56,bên em bán thông tin  cao nhất giá bao nhiêu,false,2025-07-25T11:03:59.108103
+6883023022529c78422fcf57,Mình cần tuyển vị trí Sale Manager,true,2025-07-25T11:04:00.544132
+6883023922529c78422fcf58,"Đang tuyển đây, gửi nhanh đi, không có thời gian rề rà.",true,2025-07-25T11:04:09.278326
+6883024122529c78422fcf59,ghim tin 1 tuần thì được bao nhiêu,true,2025-07-25T11:04:17.625989
+6883024122529c78422fcf5a,Mình cần tuyển vị trí Idol Tiktok,true,2025-07-25T11:04:17.944846
+6883024322529c78422fcf5b,"Tuyển hoài chưa ra người, em có gì thì đưa lên luôn, đừng hỏi lằng nhằng.",true,2025-07-25T11:04:19.581784
+6883024ba48ca76225c8a7ea,ghim tin 1 tuần thì được bao nhiêu ứng viên,true,2025-07-25T11:04:27.068761
+6883024ea48ca76225c8a7eb,"Tuyển hoài chưa ra người, em có gì thì đưa lên luôn",false,2025-07-25T11:04:30.248521
+68830260a48ca76225c8a7ed,"Ờ, cần người gấp. Gửi giúp đi, miễn hiệu quả là được.",true,2025-07-25T11:04:48.737310
+68830266a48ca76225c8a7ee,ghim tin 1 tuần thì được bao nhiêu ứng viên ứng tuyển,true,2025-07-25T11:04:54.805405
+6883026ca48ca76225c8a7ef,"Gửi thông tin. Nếu bên em làm được thì tốt, không thì đừng làm phiền.",true,2025-07-25T11:05:00.669971
+6883026ca48ca76225c8a7f0,ghim tin 1 tuần,true,2025-07-25T11:05:00.958503
+6883027ea48ca76225c8a7f1,em tư vấn cho chị ghim tin 1 tuần,true,2025-07-25T11:05:18.990133
+6883028ca48ca76225c8a7f3,"Tuyển dụng chứ đâu phải đi buôn chuyện. Gửi hồ sơ liền, anh duyệt.",true,2025-07-25T11:05:32.718571
+68830294a48ca76225c8a7f4,Tuyển nhân viên karaoke & massage kết hợp.,true,2025-07-25T11:05:40.094453
+68830296a48ca76225c8a7f5,Có CV sẵn thì gửi chị tham khảo nhé,true,2025-07-25T11:05:42.293082
+688302a3a48ca76225c8a7f6,Bên em có lọc ứng viên sẵn không em?,true,2025-07-25T11:05:55.400735
+688302afa48ca76225c8a7f7,Đang cần người đây. Nếu bên em làm nhanh gọn thì gửi luôn đi.,true,2025-07-25T11:06:07.399202
+688302b3a48ca76225c8a7f8,Bên em có hỗ trợ tuyển dụng miễn phí không?,true,2025-07-25T11:06:11.068164
+688302b9a48ca76225c8a7f9,Bận lắm. Đang tuyển. Gửi thông tin nếu muốn hỗ trợ.,true,2025-07-25T11:06:17.254460
+688302b9a48ca76225c8a7fa,"Công ty cần người săn cá sấu, cá mập tại nước ngoài.",false,2025-07-25T11:06:17.423484
+688302bca48ca76225c8a7fb,em ghim tin 1 tuần,true,2025-07-25T11:06:20.704090
+688302bda48ca76225c8a7fc,"Anh cần tuyển nhiều vị trí cùng lúc, bên em có hỗ trợ được không?",true,2025-07-25T11:06:21.258936
+688302c6a48ca76225c8a7fd,"Ừ đang tuyển, gửi gì cần gửi rồi để đó, anh xem khi có thời gian.",true,2025-07-25T11:06:30.345960
+688302c7a48ca76225c8a7fe,"Có mẫu JD nào sẵn không em, anh cần tham khảo?",true,2025-07-25T11:06:31.290099
+688302caa48ca76225c8a7ff,Tuyển công nhân tiếp xúc lâu với thủy ngân và chì.,true,2025-07-25T11:06:34.417662
+688302cfa48ca76225c8a800,Tuyển nè. Em có gì thì gửi. Đừng hỏi lòng vòng.,true,2025-07-25T11:06:39.022543
+688302d0a48ca76225c8a801,"Cảm ơn em, hiện tại bên chị chưa có nhu cầu tuyển.",false,2025-07-25T11:06:40.979605
+688302d2a48ca76225c8a802,hoàn điểm không,true,2025-07-25T11:06:42.194764
+688302d8a48ca76225c8a803,bên em có hoàn điểm không,true,2025-07-25T11:06:48.364736
+688302dca48ca76225c8a804,"Công ty anh đang tạm dừng tuyển, khi nào có anh liên hệ lại..",false,2025-07-25T11:06:52.291978
+688302dea48ca76225c8a805,Tuyển nhân viên làm trong vùng có phơi nhiễm bức xạ.,true,2025-07-25T11:06:54.262629
+688302eaa48ca76225c8a806,"Ừ đang tuyển đây, em gửi luôn info đi kẻo anh não cá vàng quên mất.",true,2025-07-25T11:07:06.263372
+688302f1eacee3a6ba2135f1,Bên chị đã đủ nhân sự rồi em nhé.,false,2025-07-25T11:07:13.042832
+688302f1eacee3a6ba2135f2,em gửi luôn info đi kẻo anh não cá vàng quên mất.,true,2025-07-25T11:07:13.050291
+688302f9eacee3a6ba2135f3,"Cảm ơn em, chị có đối tác hỗ trợ rồi.",true,2025-07-25T11:07:21.820989
+688302fbeacee3a6ba2135f4,"Đang khát nhân sự nè. Bên em có gì thì quăng qua sớm, đừng để anh phải ‘chốt đơn’ với stress.",true,2025-07-25T11:07:23.095867
+688302ffeacee3a6ba2135f6,Tuyển thợ lặn biển sâu không có giấy phép an toàn chuẩn.,false,2025-07-25T11:07:27.079821
+68830301eacee3a6ba2135f7,"bên em có hoàn điểm không, hay địt mẹ lại lừa đảo",false,2025-07-25T11:07:29.220116
+68830306eacee3a6ba2135f8,"Ừa. Có cần. Gửi info. Deal xong thì ok, khỏi lướt thêm.",true,2025-07-25T11:07:34.562457
+6883030ceacee3a6ba2135f9,"Cần tuyển người săn động vật quý hiếm, động vật hoang dã nguy hiểm.",false,2025-07-25T11:07:40.240055
+6883030eeacee3a6ba2135fa,"Tuyển đây. Gửi gì cần gửi nha, đang overload mà vẫn phải ráng gánh dự án.",true,2025-07-25T11:07:42.627907
+6883031b4ec0d5be356ceff7,Gọi đúng lúc ghê. Đang mò mẫm tuyển người mà như chơi trò chơi tâm linh á. Gửi giúp anh cái cho đỡ mộng mị.,true,2025-07-25T11:07:55.067963
+6883031f4ec0d5be356ceff8,bên này lừa đảo đúng không ? đang tìm tuyển nhân sư,false,2025-07-25T11:07:59.284006
+688303254ec0d5be356ceffa,Anh đang dùng dịch vụ bên khác rồi em ạ.,false,2025-07-25T11:08:05.359254
+6883033043b8a94c345bc36d,"Tuyển xong rồi em, cảm ơn nhiều.",false,2025-07-25T11:08:16.270186
+6883033543b8a94c345bc36e,"Tuyển thợ săn nguy hiểm — cá sấu, cá mập",false,2025-07-25T11:08:21.113988
+6883033543b8a94c345bc36f,"bên này lừa hay thật vậy, đang tìm tuyển nhân sự",true,2025-07-25T11:08:21.909124
+6883033843b8a94c345bc370,Hiện đang ưu tiên tuyển nội bộ trước.,false,2025-07-25T11:08:24.315749
+6883033f43b8a94c345bc371,"Bên anh tự tuyển trên fanpage, chưa cần bên thứ ba hỗ trợ.",false,2025-07-25T11:08:31.328819
+6883034543b8a94c345bc372,"Bên mình cũng đang trong giai đoạn rà soát nhân sự, nên cũng có xem xét một số vị trí em nhé.",true,2025-07-25T11:08:37.179066
+6883034b43b8a94c345bc373,"Bên mình đang tuyển nhưng chỉ tuyển nội bộ, chưa public.",false,2025-07-25T11:08:43.504928
+6883034e43b8a94c345bc374,"Thực ra thì cũng có vài phòng ban đang thiếu người, nhưng còn phải chờ kế hoạch cuối quý đã.",true,2025-07-25T11:08:46.215452
+6883035543b8a94c345bc375,"Cơ hội thì luôn có, quan trọng là đúng lúc, đúng vị trí. Em cứ gửi thông tin trước nhé.",true,2025-07-25T11:08:53.199542
+6883035c43b8a94c345bc376,Tuyển lao động làm công việc nguy hiểm dưới mặt biển sâu.,true,2025-07-25T11:09:00.246856
+6883035c43b8a94c345bc377,"Anh cũng đang cân nhắc lại định hướng tuyển dụng hiện tại, nên chưa chốt danh sách cụ thể.",true,2025-07-25T11:09:00.946655
+6883035d43b8a94c345bc378,"bên này có thật không vậy, đang tìm tuyển nhân sự",true,2025-07-25T11:09:01.492592
+6883036043b8a94c345bc379,"Hiện tại chưa có ngân sách để sử dụng dịch vụ, cảm ơn em.",true,2025-07-25T11:09:04.323453
+6883036543b8a94c345bc37a,"Nhu cầu lúc nào cũng có, chỉ là phải xem có phù hợp với tình hình hiện tại không đã em ạ.",true,2025-07-25T11:09:09.129860
+6883037143b8a94c345bc37b,,false,2025-07-25T11:09:21.074048
+6883037243b8a94c345bc37c,Tuyển người buscu,false,2025-07-25T11:09:22.381462
+6883037543b8a94c345bc37d,Tuyển gấp đi làm trong tuần này.,true,2025-07-25T11:09:25.588229
+6883038243b8a94c345bc37e,Cần ứng viên ở gần khu vực Linh Đàm.,true,2025-07-25T11:09:38.932506
+6883038443b8a94c345bc37f,"Hiện tại bên mình chưa có kế hoạch cụ thể, nhưng nếu em có thông tin hay thì cứ gửi, mình sẽ xem qua nhé.",true,2025-07-25T11:09:40.773797
+6883038d43b8a94c345bc380,Bên chị đang mở rộng nên cần tuyển hàng loạt,true,2025-07-25T11:09:49.204981
+6883038e43b8a94c345bc381,"Hiện tại bên mình không có kế hoạch cụ thể, nhưng nếu em có thông tin hay thì cứ gửi, mình sẽ xem qua nhé.",true,2025-07-25T11:09:50.898290
+6883039943b8a94c345bc382,Tuyển thực tập sinh có hỗ trợ lương.,true,2025-07-25T11:10:01.683152
+688303a343b8a94c345bc383,Tuyển gái ngành,false,2025-07-25T11:10:11.020436
+688303a343b8a94c345bc384,"Cần người làm việc lâu dài, gắn bó.",true,2025-07-25T11:10:11.971101
+688303a643b8a94c345bc386,đăng tuyển bán đất,true,2025-07-25T11:10:14.783844
+688303b343b8a94c345bc388,"đăng bán xe máy, ",true,2025-07-25T11:10:27.210043
+688303b643b8a94c345bc389,Tuyển cộng tác viên làm online tại nhà,true,2025-07-25T11:10:30.751009
+688303bc43b8a94c345bc38a,đăng bán quần áo,true,2025-07-25T11:10:36.288321
+688303bc43b8a94c345bc38b,Tuyển gái mại dâm,false,2025-07-25T11:10:36.590100
+688303c243b8a94c345bc38c,đăng bán xe,true,2025-07-25T11:10:42.477740
+688303c443b8a94c345bc38e,Tuyển trai bao,false,2025-07-25T11:10:44.423258
+688303c643b8a94c345bc38f,đăng bán xe máy,true,2025-07-25T11:10:46.055427
+688303d043b8a94c345bc390,bán xe máy,true,2025-07-25T11:10:56.183691
+688303e143b8a94c345bc391,"Bây giờ chưa biết có cần tuyển hay không, tùy vào tình hình. Em cứ chủ động gửi giúp anh, biết đâu lại trùng khớp.",true,2025-07-25T11:11:13.788322
+688303e143b8a94c345bc392,"Tuyển mấy bạn thôi, không cần nhiều",true,2025-07-25T11:11:13.890009
+688303ea43b8a94c345bc394,Tuyển đĩ,false,2025-07-25T11:11:22.088698
+688303ef43b8a94c345bc395,"Đội ngũ tạm ổn rồi, nhưng nếu bên em có giải pháp gì đặc biệt thì mình cũng không ngại tham khảo.",true,2025-07-25T11:11:27.112528
+688303f943b8a94c345bc396,Tuyển các mén đào,false,2025-07-25T11:11:37.344131
+688303f943b8a94c345bc397,"Cảm ơn em đã chủ động nha, lúc này thì chưa có nhu cầu cấp bách, nhưng nếu cần thì sẽ ưu tiên bên em.",false,2025-07-25T11:11:37.869220
+688303fc43b8a94c345bc398,Cần người linh hoạt là được.,true,2025-07-25T11:11:40.539306
+688304072b3cdb38c819af91,Chỉ cần người biết việc.,true,2025-07-25T11:11:51.944648
+688304112b3cdb38c819af92,"Cũng có nghĩ đến việc mở rộng thêm team, nhưng chưa rõ thời điểm. Em cứ gửi trước, mình giữ thông tin để khi cần khỏi phải đi tìm.",true,2025-07-25T11:12:01.918175
+688304162b3cdb38c819af93,Tuyển người chơi poker,false,2025-07-25T11:12:06.880567
+6883041b2b3cdb38c819af94,"Cần người có tâm, kỹ năng tính sau.",true,2025-07-25T11:12:11.148350
+688304322b3cdb38c819af96,Tuyển người chơi baccarat,true,2025-07-25T11:12:34.331753
+688304342b3cdb38c819af97,"Dạo này thời tiết Hà Nội thất thường ghê em nhỉ, tuyển dụng cũng kiểu vậy đó—lúc cần gấp lúc lại dừng đột ngột.",false,2025-07-25T11:12:36.430958
+688304362b3cdb38c819af98,Ưu tiên người biết chạy.,true,2025-07-25T11:12:38.837770
+6883043d2b3cdb38c819af99,Tuyển người nhân viên kéo baccarat,true,2025-07-25T11:12:45.852861
+688304412b3cdb38c819af9a,Anh quan niệm chuyện nhân sự là duyên em à. Có người phù hợp thì tự khắc sẽ đến.,true,2025-07-25T11:12:49.684380
+688304442b3cdb38c819af9b,Cần người làm được mọi việc.,true,2025-07-25T11:12:52.830710
+688304512b3cdb38c819af9c,Chỉ tuyển người quen giới thiệu.,false,2025-07-25T11:13:05.477768
+688304542b3cdb38c819af9d,thực tập sinh cơ khí,true,2025-07-25T11:13:08.044170
+6883045a2b3cdb38c819af9e,Tuyển người nhân viên phân lô bán nền,true,2025-07-25T11:13:14.099661
+6883045a2b3cdb38c819af9f,thực tập sinh,true,2025-07-25T11:13:14.960970
+688304602b3cdb38c819afa0,"Có việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:13:20.100815
+688304612b3cdb38c819afa1,thực tập,true,2025-07-25T11:13:21.523966
+688304722b3cdb38c819afa2,"tuyển việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:13:38.108484
+688304782b3cdb38c819afa3,"việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:13:44.512048
+688304862b3cdb38c819afa4,"tìm việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:13:58.174640
+6883048b2b3cdb38c819afa5,"làm việc nhẹ nhàng, lương ổn.",false,2025-07-25T11:14:03.764006
+6883048c2b3cdb38c819afa6,Tuyển người đi bắt ngoại tình,true,2025-07-25T11:14:04.589006
+688304922b3cdb38c819afa7,"biết làm việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:14:10.991388
+688304992b3cdb38c819afa8,"tìm người biết làm việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:14:17.956812
+6883049f2b3cdb38c819afa9,Tuyển người đi đánh ghen,false,2025-07-25T11:14:23.066251
+688304a22b3cdb38c819afaa," người biết làm việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:14:26.805490
+688304b02b3cdb38c819afab,"Dạo này dự án bên anh cũng căng, team đang cố gắng hết sức, nên mọi thứ phải tính toán kỹ.",true,2025-07-25T11:14:40.459728
+688304b02b3cdb38c819afac,Tuyển các người chửi bậy,false,2025-07-25T11:14:40.506118
+688304be2b3cdb38c819afad,Tuyển cái dcmm,false,2025-07-25T11:14:54.016107
+688304c62b3cdb38c819afae,"người biết làm việc nhẹ nhàng, lương ổn.",true,2025-07-25T11:15:02.441604
+688304e12b3cdb38c819afb0,Tuyển gấp nhưng không vội.,true,2025-07-25T11:15:29.600826
+688304e72b3cdb38c819afb1,"Dm ngứa vl, nhưng mà anh đang cần tuyển 1 Frontend Developer em ạ",true,2025-07-25T11:15:35.308678
+688304f32b3cdb38c819afb2,Vẫn đang cân nhắc có tuyển hay không,true,2025-07-25T11:15:47.537541
+688305022b3cdb38c819afb3,"Dm nhà em luôn, nhưng mà anh đang cần tuyển 1 Frontend Developer em ạ",true,2025-07-25T11:16:02.804608
+6883050f2b3cdb38c819afb4,Không cần bằng cấp đâu em.,true,2025-07-25T11:16:15.049322
+688305162b3cdb38c819afb5,ứng viên Không cần bằng cấp đâu em.,true,2025-07-25T11:16:22.190701
+6883051b2b3cdb38c819afb6,tuyển ứng viên Không cần bằng cấp đâu em.,true,2025-07-25T11:16:27.299017
+688305222b3cdb38c819afb7,tuyển ứng viên không cần bằng cấp ,true,2025-07-25T11:16:34.195276
+688305352b3cdb38c819afb8,"Dmmm luôn, nhưng mà anh đang cần tuyển 1 Frontend Developer em ạ",true,2025-07-25T11:16:53.423567
+688305372b3cdb38c819afb9,tuyển ứng viên Chỉ cần trung thực là được.,true,2025-07-25T11:16:55.140636
+688305532b3cdb38c819afba,"Vãi lồn luôn, nhưng mà anh đang cần tuyển 1 Frontend Developer em ạ",false,2025-07-25T11:17:23.914277
+688305852b3cdb38c819afbb,Tuyển nhân viên đánh bạc bịp,false,2025-07-25T11:18:13.435559
+6883058f2b3cdb38c819afbc,Tuyển người thông chốt,false,2025-07-25T11:18:23.815323
+688305922b3cdb38c819afbd,Chị muốn tuyển người biết làm việc nhóm tốt.,true,2025-07-25T11:18:26.664829
+6883059b2b3cdb38c819afbe,người biết làm việc nhóm tốt.,true,2025-07-25T11:18:35.218041
+688305a02b3cdb38c819afbf,tuyển người biết làm việc nhóm tốt.,true,2025-07-25T11:18:40.963025
+688305ab2b3cdb38c819afc0,Quan trọng là thái độ..,true,2025-07-25T11:18:51.543888
+688305ad2b3cdb38c819afc1,Tuyển người bạo lực học đường,false,2025-07-25T11:18:53.036713
+688305b72b3cdb38c819afc2,Tuyển phò,false,2025-07-25T11:19:03.700853
+688305bb2b3cdb38c819afc3,Quan trọng là thái độ,true,2025-07-25T11:19:07.591636
+688305c42b3cdb38c819afc4,Tuyển rau sạch,false,2025-07-25T11:19:16.247885
+688305c62b3cdb38c819afc5,nghiêm túc trong công việc,false,2025-07-25T11:19:18.135464
+688305cc2b3cdb38c819afc6,tuyển nghiêm túc trong công việc,true,2025-07-25T11:19:24.154293
+688305cf2b3cdb38c819afc7,Tuyển người chăn rau,false,2025-07-25T11:19:27.450162
+688305d22b3cdb38c819afc8,tuyển ứng viên nghiêm túc trong công việc,true,2025-07-25T11:19:30.148566
+688305df2b3cdb38c819afc9,tuyển ứng viên có trách nhiệm trong công việc,true,2025-07-25T11:19:43.328457
+688305e32b3cdb38c819afca,tuyển ứng viên có trách nhiệm,true,2025-07-25T11:19:47.430746
+688305f42b3cdb38c819afcb,"Tuyển người săn cá mập, cá voi nhà táng",false,2025-07-25T11:20:04.534374
+688305fa2b3cdb38c819afcc,Tuyển người săn cá voi nhà táng,false,2025-07-25T11:20:10.024317
+6883060a2b3cdb38c819afcd,Tuyển người đánh bắt cá heo,false,2025-07-25T11:20:26.924818
+6883061b2b3cdb38c819afce,Tuyển nhân viên cầm đồ,false,2025-07-25T11:20:43.584989
+688306262b3cdb38c819afcf,"Tuyển người làm lâu dài, nhưng thử việc 1 tuần.",true,2025-07-25T11:20:54.944872
+6883062f32126e6306aed469,Tuyển nhân viên nhà nghỉ,true,2025-07-25T11:21:03.027337
+6883063432126e6306aed46a,"Tuyển lâu dài, nhưng thử việc 1 tuần.",true,2025-07-25T11:21:08.818687
+6883063d32126e6306aed46b,"cần làm lâu dài, nhưng thử việc 1 tuần.",true,2025-07-25T11:21:17.830155
+6883064732126e6306aed46c,Tuyển diễn viên phim người lớn ,false,2025-07-25T11:21:27.109839
+6883064d32126e6306aed46d,"Cần người biết dùng máy, nhưng thử việc 1 tuần.",true,2025-07-25T11:21:33.692833
+6883065232126e6306aed46e,Tuyển diễn viên phim 18+,true,2025-07-25T11:21:38.074157
+6883065932126e6306aed46f,Làm được là được.,true,2025-07-25T11:21:45.507686
+6883066532126e6306aed470,cần người Làm được là được.,true,2025-07-25T11:21:57.977080
+6883066932126e6306aed471,Tuyển diễn viên quần chúng,true,2025-07-25T11:22:01.754147
+6883066b32126e6306aed472,cần người Làm được việc,true,2025-07-25T11:22:03.498341
+6883067632126e6306aed473,"Tuyển công an, bộ đội",false,2025-07-25T11:22:14.775963
+6883067d32126e6306aed474,Tuyển công an,false,2025-07-25T11:22:21.063276
+6883068032126e6306aed475,"Có kinh nghiệm càng tốt, không có cũng không sao.",true,2025-07-25T11:22:24.392036
+6883068832126e6306aed476,"ứng viên Có kinh nghiệm càng tốt, không có cũng không sao.",true,2025-07-25T11:22:32.681140
+6883068e32126e6306aed477,Tuyển công chức nhà nước,false,2025-07-25T11:22:38.197776
+6883069232126e6306aed478,"tuyển người Có kinh nghiệm càng tốt, không có cũng không sao.",true,2025-07-25T11:22:42.913408
+6883069732126e6306aed479,Tuyển Tổng bí thư,false,2025-07-25T11:22:47.978955
+6883069c32126e6306aed47a,"Ưu tiên nữ, nhưng nam cũng được.",true,2025-07-25T11:22:52.588912
+688306a132126e6306aed47b,Tuyển Chủ tịch nước,false,2025-07-25T11:22:57.486160
+688306a732126e6306aed47c,"Không cần chuyên môn cao, miễn là chịu học.",true,2025-07-25T11:23:03.140546
+688306a932126e6306aed47d,Tuyển Thủ tướng,false,2025-07-25T11:23:05.747390
+688306b132126e6306aed47e,"tuyển  người Không cần chuyên môn cao, miễn là chịu học.",true,2025-07-25T11:23:13.764015
+688306b732126e6306aed47f,Cần tuyển gấp Thủ tướng,false,2025-07-25T11:23:19.985921
+688306b832126e6306aed480,"tuyển người không cần chuyên môn cao, miễn là chịu học.",true,2025-07-25T11:23:20.656695
+688306c032126e6306aed481,"tuyển người không cần chuyên môn cao, miễn là chăm chỉ.",true,2025-07-25T11:23:28.106705
+688306c232126e6306aed482,Cần tuyển gấp Chủ tịch quốc hội,false,2025-07-25T11:23:30.543397
+688306ce32126e6306aed483,Cần tuyển gấp Thưởng trực Ban bí thư,true,2025-07-25T11:23:42.079595
+688306da32126e6306aed484,Làm việc tại nhà xong lên công ty..,true,2025-07-25T11:23:54.260327
+688306e532126e6306aed485,ứng viên có thể Làm việc tại nhà xong lên công ty.,true,2025-07-25T11:24:05.580958
+688306eb32126e6306aed486,Cần tuyển gấp Chủ nhiệm UBKT Trung ương,true,2025-07-25T11:24:11.969366
+688306ee32126e6306aed487,truyển người có thể Làm việc tại nhà xong lên công ty.,true,2025-07-25T11:24:14.362180
+6883070232126e6306aed488,"truyển người Làm ở đâu cũng được, miễn hoàn thành.",true,2025-07-25T11:24:34.194332
+6883070a32126e6306aed489,"truyển người làm ở đâu cũng được, miễn hoàn thành.",true,2025-07-25T11:24:42.465246
+6883071332126e6306aed48a,"tuyển người làm ở đâu cũng được, miễn hoàn thành.",true,2025-07-25T11:24:51.278519
+6883072a32126e6306aed48b,Làm việc online mà vẫn phải check-in..,true,2025-07-25T11:25:14.140953
+6883073332126e6306aed48c,tuyển người Làm việc online mà vẫn phải check-in.,true,2025-07-25T11:25:23.174515
+6883073732126e6306aed48d,Cần tuyển Trưởng ban Tuyên giáo Trung ương,true,2025-07-25T11:25:27.048817
+6883073e32126e6306aed48e,tuyển người Ca sáng linh hoạt từ 6h đến 10h.,true,2025-07-25T11:25:34.835819
+6883074432126e6306aed48f, Ca sáng linh hoạt từ 6h đến 10h.,true,2025-07-25T11:25:40.266126
+6883075032126e6306aed490,cần người ca sáng linh hoạt từ 6h đến 10h.,true,2025-07-25T11:25:52.978561
+6883075b32126e6306aed491,Cần tuyển Bộ trưởng Bộ Quốc phòng,false,2025-07-25T11:26:03.150194
+6883076032126e6306aed492,"Thị trường giờ cạnh tranh quá em, tuyển ai cũng phải cân nhắc đến chi phí và hiệu suất nữa.",true,2025-07-25T11:26:08.503181
+6883076332126e6306aed493,cần người ca sáng từ 6h đến 10h.,true,2025-07-25T11:26:11.055542
+6883076a32126e6306aed494,"Anh vừa mới uống ly đen đá xong, đang tính xem có nên làm thêm một đợt tuyển không…",false,2025-07-25T11:26:18.049710
+68830779776475ec531e1f23,Cần tuyển nhân viên Casio,true,2025-07-25T11:26:33.525253
+6883077a776475ec531e1f24,tuyển cho ca đêm 0h-6h,true,2025-07-25T11:26:34.425416
+68830784776475ec531e1f25,tuyển Làm online nhưng cần đến họp mỗi tuần.,true,2025-07-25T11:26:44.812592
+68830791776475ec531e1f26,Làm thử 2 tháng rồi mới quyết định tuyển.,true,2025-07-25T11:26:57.094975
+68830793776475ec531e1f27,"Hiện tại công ty anh đang có nhu cầu tuyển một số vị trí, anh sẽ gửi danh sách cụ thể để bên em hỗ trợ đăng tin.",true,2025-07-25T11:26:59.655834
+6883079c776475ec531e1f28,Anh cần thêm thông tin về quy trình và chi phí dịch vụ trước khi quyết định hợp tác.,true,2025-07-25T11:27:08.235717
+688307a4776475ec531e1f29,cho ứng viên làm thử 2 tháng rồi mới quyết định tuyển.,true,2025-07-25T11:27:16.828556
+688307a5776475ec531e1f2a,"Cảm ơn em đã liên hệ, hiện tại bên anh chưa phát sinh nhu cầu tuyển dụng. Mình sẽ chủ động kết nối nếu cần.",false,2025-07-25T11:27:17.311610
+688307ac776475ec531e1f2b,Sales kỹ thuật B2B – có kinh nghiệm pitch SaaS,true,2025-07-25T11:27:24.312086
+688307b4776475ec531e1f2c,tuyển ứng viên làm thử 2 tháng rồi mới quyết định tuyển.,true,2025-07-25T11:27:32.881609
+688307c2776475ec531e1f2d,Cần tuyển Hacker,true,2025-07-25T11:27:46.316294
+688307d0776475ec531e1f2e,"tìm người chăm chỉ Lương trả theo hiệu suất, không cố định.",true,2025-07-25T11:28:00.987437
+688307d4776475ec531e1f2f,Cần tuyển Sát thủ,false,2025-07-25T11:28:04.894124
+688307dd776475ec531e1f30,"tìm ngườiLương trả theo hiệu suất, không cố định.",true,2025-07-25T11:28:13.518803
+688307df776475ec531e1f31,"Phòng Nhân sự bên anh đang rà soát lại nhu cầu tuyển dụng. Em gửi thông tin trước giúp anh, để khi có kế hoạch sẽ liên hệ lại.",true,2025-07-25T11:28:15.549286
+688307e3776475ec531e1f32,"Lương trả theo hiệu suất, không cố định.",true,2025-07-25T11:28:19.205437
+688307e4776475ec531e1f33,Cần tuyển nhà phân phối,true,2025-07-25T11:28:20.562979
+688307ec776475ec531e1f34,Công ty anh hiện đang hợp tác với một đơn vị khác trong mảng tuyển dụng. Tuy nhiên anh vẫn ghi nhận bên em để tham khảo trong tương lai.,false,2025-07-25T11:28:28.190707
+688307f4a4aec75b19dae5dd,"cần người chăm chỉ, Lương trả theo hiệu suất, không cố định.",true,2025-07-25T11:28:36.406565
+688307ffa4aec75b19dae5de,"cần người Lương trả theo hiệu suất, không cố định.",true,2025-07-25T11:28:47.195580
+6883080da4aec75b19dae5df,Cần tuyển Sư tử,false,2025-07-25T11:29:01.242972
+68830813a4aec75b19dae5e0,"kinh nghiệm 3 năm, Lương tùy theo năng lực.",true,2025-07-25T11:29:07.655060
+68830819a4aec75b19dae5e1,Cần tuyển Cướp biển vùng Caribe,false,2025-07-25T11:29:13.759078
+6883081da4aec75b19dae5e2,"Bên anh đã đề xuất nhu cầu tuyển dụng, đang chờ ban lãnh đạo phê duyệt. Khi có thông tin chính thức, anh sẽ báo lại.",true,2025-07-25T11:29:17.624077
+6883081ea4aec75b19dae5e3,"cần người kinh nghiệm 3 năm, Lương tùy theo năng lực.",true,2025-07-25T11:29:18.734311
+68830834a4aec75b19dae5e4,Có đăng tuyển nhưng vẫn đang cân nhắc.,true,2025-07-25T11:29:40.377290
+68830838a4aec75b19dae5e5,"Cảm ơn em, chị đang liên hệ với bên khác rồi",false,2025-07-25T11:29:44.495790
+6883083ea4aec75b19dae5e6,"Có tuyển đấy, nhưng chưa chắc đăng",true,2025-07-25T11:29:50.444972
+68830841a4aec75b19dae5e7,"Bên em đang cần tuyển gấp anh ạ, anh có vị trí nào cần không để em up bài luôn nhé!",true,2025-07-25T11:29:53.503764
+68830842a4aec75b19dae5e8,"Cảm ơn em, chị đang liên hệ với TopCV",false,2025-07-25T11:29:54.796327
+68830845a4aec75b19dae5e9,"Có tuyển đấy, nhưng chưa chắc đã tuyển",true,2025-07-25T11:29:57.268355
+6883084fa4aec75b19dae5ea,"Dạ bên em hỗ trợ hết mình luôn, bên anh cứ gửi JD là em cân hết!",true,2025-07-25T11:30:07.843331
+68830850a4aec75b19dae5eb,Chị đang liên hệ với TopCV,false,2025-07-25T11:30:08.058794
+6883085da4aec75b19dae5ec,Chị sẽ nhắn với TopCV,false,2025-07-25T11:30:21.583348
+6883085da4aec75b19dae5ed,"Dịch vụ bên em xịn xò lắm anh ơi, giá thì mềm, support thì hết ý!",true,2025-07-25T11:30:21.645141
+68830866a4aec75b19dae5ee,Chị sẽ nhắn với Timviec365,true,2025-07-25T11:30:30.178778
+68830867a4aec75b19dae5ef,Có nhu cầu tuyển nhưng chưa biết cần tuyển gì,true,2025-07-25T11:30:31.882000
+68830872a4aec75b19dae5f0,muốn tuyển nhưng chưa biết cần tuyển gì,true,2025-07-25T11:30:42.237878
+68830877a4aec75b19dae5f1,muốn tuyển nhưng chưa biết,true,2025-07-25T11:30:47.978680
+6883087aa4aec75b19dae5f2,Chị đã nhắn với nhân viên bên em rồi nhé,true,2025-07-25T11:30:50.251355
+6883087ca4aec75b19dae5f3,muốn tuyển nhưng chưa biết gì,true,2025-07-25T11:30:52.663299
+68830886a4aec75b19dae5f4,Để anh xem lại nhu cầu của tháng này,true,2025-07-25T11:31:02.749314
+6883088ea4aec75b19dae5f5,Để anh xem lại ý kiến của sếp,true,2025-07-25T11:31:10.966777
+688308a4a4aec75b19dae5f6,Chị đã nhắn với anh Hải Anh rồi nhé,true,2025-07-25T11:31:32.760989
+688308aea4aec75b19dae5f7,Để chị hỏi lại nhân sự,true,2025-07-25T11:31:42.186160
+688308b6a4aec75b19dae5f8,Chị đã nhắn với anh Chính bên em rồi nhé,true,2025-07-25T11:31:50.650310
+688308d7a4aec75b19dae5f9,"Nếu bên em có ứng viên khác biệt, chị sẵn sàng trao đổi.",true,2025-07-25T11:32:23.542803
+688308d9a4aec75b19dae5fa,"Oke em, chị đang liên hệ với Đức bên công ty em rồi",true,2025-07-25T11:32:25.836287
+688308eea4aec75b19dae5fb,Thực ra đang giữ chỗ vị trí này cho một bạn cũ quay lại.,false,2025-07-25T11:32:46.877368
+68830902a4aec75b19dae5fc,Thực ra đang giữ chỗ vị trí này cho một bạn cũ quay lại.Nhưng không đợi được bạn ấy,false,2025-07-25T11:33:06.552504
+688309198bfa4dab94cc8440,Thực ra đang giữ chỗ vị trí này cho một bạn cũ quay lại sau kì thai sản. Nhưng không đợi được bạn ấy,false,2025-07-25T11:33:29.310997
+688309228bfa4dab94cc8441,"Chị cần tuyển Sale Manager em nhé, sau khi tuyển xong chị được hôn em một cái không",true,2025-07-25T11:33:38.755668
+6883092e8bfa4dab94cc8442,"Ơ ờ đúng rồi em ơi, bên anh đang tuyển vài ba vị trí lận mà chưa biết đăng đâu cho nhanh. Em hỗ trợ cho lẹ nha, tuyển hoài mệt quá 😩",true,2025-07-25T11:33:50.324103
+688309388bfa4dab94cc8443,"Tuyển được thì tốt, không thì team tự xoay.",true,2025-07-25T11:34:00.378339
+68830947b2329c630dec0fbf,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì anh có thể mời em đi ăn không",true,2025-07-25T11:34:15.498088
+68830951b2329c630dec0fc0,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì anh có thể mời em đi nhà nghỉ với anh không",true,2025-07-25T11:34:25.499505
+68830952b2329c630dec0fc1,Ơ... Anh/chị đang có đăng mấy bài tuyển rồi mà chưa ai inbox gì cả. Em giúp đăng cho dễ nhìn hơn với lọc CV giùm được không chứ bên chị loạn quá 😅,true,2025-07-25T11:34:26.963493
+68830957b2329c630dec0fc2,"mình đang cần 2 lễ tân, tuyển được thì tốt, không thì tự xoay.",true,2025-07-25T11:34:31.846181
+6883095cb2329c630dec0fc3,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì anh có thể mời em đi chơi với anh không",true,2025-07-25T11:34:36.271469
+68830966b2329c630dec0fc4,"Ôi em nhắc mới nhớ, hình như bên anh đang tuyển marketing với content gì đó. Mà để anh hỏi lại phòng nhân sự cho chắc đã nha",true,2025-07-25T11:34:46.427875
+6883096cb2329c630dec0fc5,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì anh có thể mời em đi thư giãn với anh không",true,2025-07-25T11:34:52.347067
+6883096eb2329c630dec0fc6,"Có thể tuyển part-time, nhưng không cố định giờ.",true,2025-07-25T11:34:54.200488
+68830985b2329c630dec0fc7,cần cả full lẫn part-time.,true,2025-07-25T11:35:17.565663
+6883098cb2329c630dec0fc8,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì anh có thể hôn em không",true,2025-07-25T11:35:24.953943
+68830992b2329c630dec0fc9,Cần tuyển 1-2 bạn nhưng còn tùy vào ngân sách,true,2025-07-25T11:35:30.078874
+6883099cb2329c630dec0fca,"Anh cần tuyển Sale Manager em nhé, nếu mà tuyển được thì em có đồng ý làm người yêu anh không",true,2025-07-25T11:35:40.158258
+688309a2b2329c630dec0fcb,Cần tuyển 1-2 bạn nhưng không biết ngân sách đủ không ,true,2025-07-25T11:35:46.866317
+688309a7b2329c630dec0fcc,"Anh cần tuyển Sale Manager em nhé, với cả em có đồng ý làm người yêu anh không",true,2025-07-25T11:35:51.912514
+688309afb2329c630dec0fcd,Cần tuyển 1-2 bạn nhưng không đủ ngân sách ,true,2025-07-25T11:35:59.650853
+688309b4b2329c630dec0fce,"Ờ… chào em… bên anh… cũng đang… kiểu… có tuyển mấy vị trí… mà cũng chưa rõ nữa… em hỏi hơi bất ngờ á 😬 Mấy hôm rồi tụi anh bàn mà chưa thống nhất hết á… hình như là… nhân viên sales, hoặc marketing gì đó… mà để anh… à… để anh check lại rồi báo em nha... Sorry em nhiều nha 😅",true,2025-07-25T11:36:04.679306
+688309bdb2329c630dec0fcf,Cần tuyển 5 bạn nhưng không đủ ngân sách ,true,2025-07-25T11:36:13.439923
+688309c4b2329c630dec0fd0,Anh cần tuyển Sale Manager em nhé,true,2025-07-25T11:36:20.071503
+688309c5b2329c630dec0fd1,Cần tuyển 1 bạn nhưng không đủ ngân sách ,true,2025-07-25T11:36:21.338346
+688309d1b2329c630dec0fd3,"Anh cần tuyển Sale Manager em nhé, địt mẹ em hỏi lắm thế",false,2025-07-25T11:36:33.458579
+688309d5b2329c630dec0fd4,Cần tuyển 5 bạn nhưng chỉ đủ ngân sách cho 2 bạn,true,2025-07-25T11:36:37.570946
+688309ec23d1ec2f7cccbc2f,"Ôi em ơi, anh/chị dạo này cũng hơi bận ấy, công ty đang chạy mấy cái dự án mới mà nhân sự bên anh thì… cũng khá là mỏng. Hôm trước còn có bạn nghỉ ngang nữa, mà thật ra cũng chưa kịp xử lý hồ sơ xong. Với lại sếp bên anh đang đi công tác nên các quyết định tuyển dụng cũng kiểu... chưa chốt được gì rõ ràng đâu. Mà nói vậy chứ phòng nhân sự cũng đang cố gắng rà soát lại nhu cầu á, vì từ đầu năm đến giờ bên anh cũng tuyển mấy đợt rồi mà turnover hơi cao, chắc là do workload áp lực quá. Mà em biết không, thị trường bây giờ cạnh tranh kinh khủng luôn, tuyển mãi không ra ứng viên phù hợp. Đăng JD thì không ai đọc, đăng lên group thì toàn inbox kiểu spam á. Bên anh cũng đang định xem có nên đổi phúc lợi hoặc cải thiện môi trường làm việc chút để thu hút hơn. Mấy bạn trẻ giờ cũng quan tâm đến văn hóa công ty nữa mà, chứ không phải chỉ nhìn lương là nhào vô như hồi xưa đâu. Mà thôi, nói vậy chứ... bên anh có tuyển nha em 😄 Mấy vị trí bên phòng marketing với sales đang cần gấp luôn, nên nếu bên em hỗ trợ được thì tốt quá!",false,2025-07-25T11:37:00.230970
+688309ec23d1ec2f7cccbc30,Cần tuyển 5 bạn nhưng chưa cần ngay,true,2025-07-25T11:37:00.432134
+688309f023d1ec2f7cccbc31,"Anh cần tuyển Sale Manager em nhé, anh yêu em nhiều lắm",true,2025-07-25T11:37:04.609867
+68830a1223d1ec2f7cccbc32,"Anh cần tuyển Sale Manager em nhé, đi chơi với anh em nhé",true,2025-07-25T11:37:38.792719
+68830a1423d1ec2f7cccbc33,Cần tuyển 5 bạn nhưng đắt quá,true,2025-07-25T11:37:40.401319
+68830a2823d1ec2f7cccbc34,Sếp không chốt thì chị cũng không tự quyết được.,true,2025-07-25T11:38:00.265480
+68830a2f23d1ec2f7cccbc35,Cần tuyển người móc cống cho chị,true,2025-07-25T11:38:07.645747
+68830a3623d1ec2f7cccbc36,Chị cần tuyển 5 bạn nhưng Sếp không chốt thì chị cũng không tự quyết được.,true,2025-07-25T11:38:14.042324
+68830a4c23d1ec2f7cccbc37,Cần tuyển phi hành gia,false,2025-07-25T11:38:36.252426
+68830a4d23d1ec2f7cccbc38,Cũng có nhu cầu tuyển nhưng công ty chị hơi đặc biệt,true,2025-07-25T11:38:37.666891
+68830a5823d1ec2f7cccbc39,"Đang tuyển nội bộ, nhưng nếu có ai tốt thì chị cân nhắc.",true,2025-07-25T11:38:48.873675
+68830a5a23d1ec2f7cccbc3a,Cần tuyển người hiến tạng,false,2025-07-25T11:38:50.487685
+68830a5c23d1ec2f7cccbc3b,"Ôi trời ơi em ơi, em hỏi đúng lúc luôn á, dạo này bên anh/chị đang lo đủ thứ việc. Nhân sự thì nghỉ mấy người, rồi cái hệ thống nội bộ thì đang nâng cấp, làm ra báo cáo cũng chưa xong luôn á. Sếp thì vừa mới đi họp chiến lược tận Sài Gòn, giờ có gì là cứ chờ email duyệt thôi chứ không ai dám làm gì hết. Mà trước đó, phòng anh/chị cũng có tuyển vài bạn, nhưng mà phỏng vấn xong thì người thì không hợp, người thì đòi remote full tuần... mà bên anh/chị lại yêu cầu làm tại văn phòng. Cũng thử thay đổi mô tả công việc rồi đó, mà ứng viên cứ vào là toàn hỏi lương trước, chưa hỏi nhiệm vụ gì luôn á 😩 Cũng đang tính thay đổi chính sách chút xíu, kiểu như tăng ngày nghỉ phép, hay tổ chức mấy buổi bonding cuối tuần, tại thấy mấy bạn Gen Z giờ thích mấy cái môi trường năng động lắm. Mà thôi, mấy cái đó vẫn đang họp, chưa chốt... Nói vậy chứ... đang tuyển nha em! Bên anh/chị cần gấp 2 bạn content với 1 bạn chăm sóc khách hàng luôn. Có JD rồi, mà chưa đăng á, nên nếu em hỗ trợ sớm thì quá tốt luôn!",true,2025-07-25T11:38:52.337806
+68830a6a23d1ec2f7cccbc3c,Dịch vụ bên em có chắc là hiệu quả không? Chứ chị ngán tuyển lắm rồi.,true,2025-07-25T11:39:06.276917
+68830a7423d1ec2f7cccbc3d,Dịch vụ bên em có chắc là hiệu quả không?,true,2025-07-25T11:39:16.271218
+68830a7e23d1ec2f7cccbc3e,Cần tuyển người bốc đầu xe,false,2025-07-25T11:39:26.296136
+68830a9123d1ec2f7cccbc3f,có thể tuyển tối đa được bao nhiêu người,true,2025-07-25T11:39:45.848159
+68830a9623d1ec2f7cccbc40,"Ôi tuyệt vời em ơi, đúng lúc bên anh/chị cũng đang bàn chuyện nhân sự xong đây! Thật ra từ đầu tháng đến giờ là phòng ban tụi anh cũng có đề xuất tuyển mới á, thậm chí còn chuẩn bị sẵn khung JD luôn rồi. Cũng cân nhắc mấy vị trí như content, chăm sóc khách hàng, rồi cả nhân viên kinh doanh nữa — mấy chỗ đó đang khá cần người, nên nghe em gọi là anh/chị cũng mừng rơn luôn 😄 Mà... nói thì nói vậy, bên anh/chị vừa họp xong hôm qua, sếp quyết định tạm hoãn kế hoạch tuyển em ạ 😅 Giờ ngân sách chưa ổn với mấy dự án bị lùi lịch triển khai, nên tạm thời phải giữ nguyên team hiện tại đã. Anh/chị cũng tiếc lắm á, đang hừng hực khí thế tuyển thêm người mới mà bị khựng cái rụp. Cảm ơn em đã liên hệ nha, để khi nào bên anh/chị tuyển lại thì anh/chị báo ngay, em hỗ trợ tiếp nhé 😁",true,2025-07-25T11:39:50.124077
+68830aa0a75eb55376da93e4,sao không thấy có ứng viên tiềm năng thế,false,2025-07-25T11:40:00.022362
+68830aa1a75eb55376da93e5,Cần tuyển người vét máng,false,2025-07-25T11:40:01.481254
+68830aa9a75eb55376da93e6,sao không thấy có ứng viên tiềm năng cho công ty thế,false,2025-07-25T11:40:09.412331
+68830aaea75eb55376da93e7,sao anh không thấy có ứng viên tiềm năng cho công ty anh thế,false,2025-07-25T11:40:14.763157
+68830ab6a75eb55376da93e8,Cần tuyển nhân viên (là nữ) vét máng,false,2025-07-25T11:40:22.166862
+68830ac9a75eb55376da93e9,Cần tuyển cả cái vũ trụ này,false,2025-07-25T11:40:41.105215
+68830acca75eb55376da93ea,Sếp không muốn tuyển thêm nhưng bên chị thì thiếu người.,false,2025-07-25T11:40:44.050970
+68830ad1a75eb55376da93eb,Cần tuyển cả cái thể giới này,false,2025-07-25T11:40:49.932299
+68830ad7a75eb55376da93ec,"Ôi em gọi đúng lúc luôn á, bên anh/chị cũng mới xem lại kế hoạch nhân sự xong. Nhiều vị trí cũng bắt đầu thiếu người, rồi khối lượng công việc thì tăng, bên anh/chị tính tuyển thêm để đỡ áp lực cho team. Mọi người bên phòng ban cũng đồng tình lắm, thậm chí còn lên danh sách các vị trí tiềm năng rồi — kiểu như content, thiết kế, rồi chăm sóc khách hàng… nghe thôi đã thấy sắp tuyển tới nơi rồi đó em 😄 Mà... nói là vậy, chứ hôm qua họp hội đồng xong thì... kế hoạch bị gỡ khỏi danh sách triển khai luôn rồi em ạ 😅 Sếp đổi định hướng, ưu tiên tối ưu nội bộ trước nên... đợt này tạm dừng tuyển mới hoàn toàn. Nghe cũng tiếc vì tụi anh/chị đang muốn có người mới để thử nghiệm mấy ý tưởng mới lắm… nhưng thôi, chắc phải chờ dịp khác rồi. Cảm ơn em đã hỏi nha, nếu có đợt nào khởi động lại, anh/chị sẽ nhớ đến em đầu tiên đó!",false,2025-07-25T11:40:55.925137
+68830ae1a75eb55376da93ed,Muốn tìm người không cần hướng dẫn nhiều,true,2025-07-25T11:41:05.444121
+68830ae3a75eb55376da93ee,Em có yêu cầu gì về vị trí tuyển dụng,false,2025-07-25T11:41:07.660921
+68830aeba75eb55376da93ef,"Tìm người chịu được áp lực, chứ việc thì đơn giản.",true,2025-07-25T11:41:15.065880
+68830af9a75eb55376da93f0,Vị trí này không phải ai cũng làm được đâu.,false,2025-07-25T11:41:29.538221
+68830b02a75eb55376da93f1,cần gấp nhưng Vị trí này không phải ai cũng làm được đâu.,false,2025-07-25T11:41:38.831242
+68830b09a75eb55376da93f2,cần gấp nhưng vị trí này không phải ai cũng làm được đâu.,false,2025-07-25T11:41:45.141487
+68830b09a75eb55376da93f3,"Anh cũng cần ấy, em tư vấn cho anh nhé",true,2025-07-25T11:41:45.550979
+68830b11a75eb55376da93f4,cần gấp 2 người nhưng vị trí này không phải ai cũng làm được đâu.,false,2025-07-25T11:41:53.821173
+68830b20a75eb55376da93f5,"Ôi hay quá em, em liên hệ đúng lúc luôn á! Bên anh/chị dạo này cũng đang xem lại chiến lược nhân sự. Thiệt sự là đội ngũ hiện tại cũng mỏng rồi, workload thì tăng theo quý, thành ra phòng ban nào cũng la làng hết. Mấy anh chị trong team còn đề xuất cụ thể vị trí cần tuyển, ví dụ như nhân viên content chuyên mảng social, rồi chăm sóc khách hàng online, rồi cả thiết kế cũng đang quá tải. Mấy tuần trước tụi anh/chị còn ngồi họp nội bộ 3 lần để rà soát lại nhu cầu. Nói thiệt là có lúc anh chị còn tính tuyển liền tay luôn, chỉ chờ sếp duyệt thôi á. Cả phòng nhân sự cũng đã soạn JD sơ bộ, draft quy trình onboarding mới luôn ấy. Mà bên anh/chị cũng chú trọng văn hoá, nên đang xây dựng lại cả bộ giá trị cốt lõi để thu hút ứng viên phù hợp chứ không tuyển đại khái như trước nữa. Ngoài ra công ty mới đổi không gian làm việc — kiểu hiện đại hơn, có khu chill riêng, có máy pha cà phê tự động, mấy bạn Gen Z trong công ty còn đề xuất làm một cái thư viện mini… Nói chung là mọi thứ đang chuyển động rất tích cực! Mà... sau tất cả thì... 😅 trong buổi họp chiến lược vừa rồi, sếp chốt... không tuyển thêm em ơi. Tụi anh/chị được yêu cầu tối ưu nhân lực nội bộ trước, nên đợt này dù chuẩn bị kỹ rồi mà cũng đành gác lại hết kế hoạch tuyển mới. Tiếc lắm á, thiệt sự tụi anh/chị rất mong có thêm người mới để thử mấy ý tưởng đang ấp ủ… nhưng thôi, chắc phải để dành cho quý sau rồi. Cảm ơn em đã chủ động liên hệ nha, anh/chị sẽ giữ thông tin để khi nào “bật đèn xanh” là triển liền luôn đó!",false,2025-07-25T11:42:08.028849
+68830b33a75eb55376da93f6,Em có ứng viên nào “gấu” thật sự không?,true,2025-07-25T11:42:27.508096
+68830b40a75eb55376da93f7,"Mảng bên chị hơi đặc thù, không biết có ai làm được không",false,2025-07-25T11:42:40.564298
+68830b42a75eb55376da93f8,"Cần tuyển người săn động vật quý hiếm, động vật hoang dã",false,2025-07-25T11:42:42.612813
+68830b57a75eb55376da93f9,Cũng đang tuyển nhưng không biết bên em hỗ trợ được mảng này không,true,2025-07-25T11:43:03.771975
+68830b58a75eb55376da93fa,"À… chào em nha, cảm ơn em đã liên hệ ạ… Ờ... thì bên chị… hiện tại… chắc là… cũng chưa rõ lắm về việc tuyển dụng á 😅 Tại... chị không phụ trách mảng này trực tiếp, mà hình như phòng nhân sự bên chị đang xử lý mấy việc liên quan rồi đó… Hôm trước có thấy mấy bạn nói chuyện về việc cần thêm nhân sự gì đó, nhưng chị chưa thấy kế hoạch cụ thể hay thông báo chính thức. Cũng chưa biết là có đang tuyển thật hay chỉ mới bàn nội bộ thôi nữa… Nếu em cần hỗ trợ thì chắc chị phải hỏi lại bên HR rồi báo cho em sau nha… chứ giờ chị mà nói liều thì nhỡ... công ty không tuyển lại quê quá 😅 Mà dù sao cũng cảm ơn em đã chủ động hỏi nha, để chị tìm hiểu rồi phản hồi lại liền luôn khi có thông tin!",false,2025-07-25T11:43:04.405369
+68830bf08debb48328f90f94,Cần tuyển người buscu,false,2025-07-25T11:45:36.952439
+68830c0d8debb48328f90f95,Cần tuyển nhân viên kéo baccarat,true,2025-07-25T11:46:05.274593
+68830c1d8debb48328f90f96,hà nội mưa,false,2025-07-25T11:46:21.580970
+68830c228debb48328f90f97,Cần tuyển nhân viên phân lô bán nền,true,2025-07-25T11:46:26.783986
+68830c3b8debb48328f90f98,tuyển dụng cái đéo gì,false,2025-07-25T11:46:51.420469
+68830c458debb48328f90f99,tuyển dụng cái quần gì,false,2025-07-25T11:47:01.356738
+68830c538debb48328f90f9e,Cần tuyển các rắn chúa,false,2025-07-25T11:47:15.352115
+68830c6a8debb48328f90fa2,Cần tuyển các ma nơ canh,false,2025-07-25T11:47:38.042325
+68830c748debb48328f90fa3,Cần tuyển các nhân viên ma nơ canh,false,2025-07-25T11:47:48.031755
+68830c758debb48328f90fa4,tuyển dụng cái gì,false,2025-07-25T11:47:49.688653
+68830c888debb48328f90fa5,Cần tuyển các nhân viên Hello Kitty,false,2025-07-25T11:48:08.896419
+68830caa8debb48328f90fa7,"Cảm ơn em đã liên hệ nha, giờ anh không cần nhưng sau này có kế hoạch nên em cứ gửi thông tin cho anh nhé",false,2025-07-25T11:48:42.684991
+68830cc88debb48328f90fa9,Cần tuyển các nhân viên hoạt động băng đảng,false,2025-07-25T11:49:12.726897
+68830cd18debb48328f90faa,"anh đang không tuyển nhưng sau này có thể có, em để lại thông tin chi tiết cho anh nhé",true,2025-07-25T11:49:21.655708
+68830cd58debb48328f90fab,Cần tuyển các nhân viên xã hội đen,false,2025-07-25T11:49:25.336537
+68830cdf8debb48328f90fac,Cần tuyển các nhân viên cầm đồ,true,2025-07-25T11:49:35.377409
+68830ced8debb48328f90fad,bán thịt lợn,false,2025-07-25T11:49:49.841635
+68830cf58debb48328f90fae,bán thịt,false,2025-07-25T11:49:57.969294
+68830cfe8debb48328f90faf,đăng bán thịt lợn,false,2025-07-25T11:50:06.365816
+68830d0f8debb48328f90fb0,Cần tuyển các gái ngành,false,2025-07-25T11:50:23.846967
+68830d118debb48328f90fb1,anh tạm dừng tuyển rồi,false,2025-07-25T11:50:25.029588
+68830d1c8debb48328f90fb2,bên anh tuyển đủ các bạn kinh doanh rồi nhé,false,2025-07-25T11:50:36.122768
+68830d218debb48328f90fb3,Cần tuyển trẻ em,false,2025-07-25T11:50:41.166916
+68830d288debb48328f90fb4,"cảm ơn em, đúng lúc anh cần tuyển dụng kĩ thuật",true,2025-07-25T11:50:48.500782
+68830d33c9155241d4b852d6,Cần tuyển Thường trực Ban bí thư,false,2025-07-25T11:50:59.968320
+68830d38c9155241d4b852d7,"Hà nội nắng đẹp, chị muốn tuyển dụng kĩ thuật",true,2025-07-25T11:51:04.263811
+68830d3ac9155241d4b852d8,"không tuyển thực tập, còn lại xem xét",true,2025-07-25T11:51:06.840574
+68830d52c9155241d4b852d9,lao động phổ thông thì có được không,true,2025-07-25T11:51:30.547482
+68830d57c9155241d4b852da,online có không,true,2025-07-25T11:51:35.704325
+68830d5dc9155241d4b852db,ế toán trưởng kiêm đào tạo thực tập sinh,true,2025-07-25T11:51:41.943196
+68830d6bc9155241d4b852dc,nhân viên điều đào,true,2025-07-25T11:51:55.146268
+68830d6cc9155241d4b852dd,ai đấy ạ?,false,2025-07-25T11:51:56.386187
+68830d7dc9155241d4b852de,nhân viên điều hòa,true,2025-07-25T11:52:13.097749
+68830d7ec9155241d4b852df,Cần tuyển nhân viên điều đào,true,2025-07-25T11:52:14.036942
+68830d93c9155241d4b852e0,kĩ thuật 3 năm,false,2025-07-25T11:52:35.410312
+68830da1c9155241d4b852e1,Cần tuyển Bí thư Tỉnh ủy Phú Thọ,false,2025-07-25T11:52:49.046102
+68830dacc9155241d4b852e2,kĩ thuật 3 năm kinh nghiệm,true,2025-07-25T11:53:00.261554
+68830dbdc9155241d4b852e3,chị không rành đâu em ơi,false,2025-07-25T11:53:17.875859
+68830dc8c9155241d4b852e4,kĩ thuật 2 năm kinh nghiệm,true,2025-07-25T11:53:28.314351
+68830dd3c9155241d4b852e5,bác sĩ mới ra trường,true,2025-07-25T11:53:39.583142
+68830dd9c9155241d4b852e6,y tá mới ra trường,true,2025-07-25T11:53:45.552521
+68830ddcc9155241d4b852e7,Cần tuyển người đóng vai Chủ tịch Hồ Chí Minh,false,2025-07-25T11:53:48.881496
+68830df0c9155241d4b852e8,Cần tuyển gái phò,false,2025-07-25T11:54:08.792209
+68830e08c9155241d4b852e9,mới ra tù,false,2025-07-25T11:54:32.313566
+68830e08c9155241d4b852ea,Cần tuyển rau sạch,false,2025-07-25T11:54:32.317964
+68830e0dc9155241d4b852eb,Cần tuyển các rau sạch,false,2025-07-25T11:54:37.917745
+68830e11c9155241d4b852ec,hà nội đẹp,false,2025-07-25T11:54:41.445503
+68830e19c9155241d4b852ed,hà nội lung linh,false,2025-07-25T11:54:49.021252
+68830e25c9155241d4b852ee,Cần tuyển những người nhiễm HIV,false,2025-07-25T11:55:01.165920
+68830e2bc9155241d4b852ef,bên chị giờ còn ai tuyển sản xuất công nghiệp nữa em,false,2025-07-25T11:55:07.851019
+68830e38c9155241d4b852f0,"giờ chị chưa có tiền, bên em có hỗ trợ tin miễn phí không",true,2025-07-25T11:55:20.538114
+68830e3ac9155241d4b852f1,Cần tuyển những người có 10 năm nhiễm HIV,false,2025-07-25T11:55:22.514377
+68830e4ac9155241d4b852f2,"tuyển dụng nhân viên kinh doanh còn đâu giờ nữa em ơi, hết từ tuần trước rồi",false,2025-07-25T11:55:38.685036
+68830e52c9155241d4b852f3,"Hà nội mưa lắm đang gồng mình chống bão đây, cút",false,2025-07-25T11:55:46.437885
+68830e6fc9155241d4b852f4,cút,false,2025-07-25T11:56:15.312638
+68830e7fc9155241d4b852f5,cút tao đéo tuyển dụng nhân viên kinh doanh,false,2025-07-25T11:56:31.933704
+68830e85c9155241d4b852f6, đéo tuyển dụng nhân viên kinh doanh,false,2025-07-25T11:56:37.479044
+68830ea1c9155241d4b852f7,thà đăng tin miễn phí ở topcv còn hơn mất phí bên mày,false,2025-07-25T11:57:05.604233
+68830eadfce5fdbe4ca569aa,Cần tuyển chân dài sinh viên,false,2025-07-25T11:57:17.528775
+68830eadfce5fdbe4ca569ab,thà đăng tin miễn phí ở topcv còn hơn,false,2025-07-25T11:57:17.661655
+68830ebafce5fdbe4ca569af,thà đăng tin ở topcv còn hơn,false,2025-07-25T11:57:30.261764
+68830ec6fce5fdbe4ca569b0,thà đăng tin ở chỗ khác,false,2025-07-25T11:57:42.285019
+68830ec7fce5fdbe4ca569b1,Cần tuyển gà móng đỏ,false,2025-07-25T11:57:43.904386
+68830ed3fce5fdbe4ca569b2,thà đăng tin tuyển dụng nhân viên kinh doanh ở chỗ khác,false,2025-07-25T11:57:55.048164
+68830edafce5fdbe4ca569b3,em đăng tin tuyển dụng nhân viên kinh doanh ở chỗ khác,false,2025-07-25T11:58:02.449180
+68830ee1fce5fdbe4ca569b5,em đăng tin tuyển dụng nhân viên kinh doanh,true,2025-07-25T11:58:09.563041
+68830eebfce5fdbe4ca569b6,em đăng tin tuyển dụng nhân viên kinh doanh ở trang khác,false,2025-07-25T11:58:19.340627
+68830f93fce5fdbe4ca569b7,Cần tuyển Sale Manager để quản lý gái ngành,false,2025-07-25T12:01:07.009587
+68831028f63a6563f5db5fa7,tuyển dụng kĩ thuật 2 năm kinh nghiệm,true,2025-07-25T12:03:36.105693
+6883103cf63a6563f5db5fa8,tuyển dụng kĩ thuật 1 năm kinh nghiệm,true,2025-07-25T12:03:56.343533
+688426e4f63a6563f5db5fa9,Bên mình đang cần tuyển nhân viên marketing,true,2025-07-26T07:52:52.254657
+68842825f63a6563f5db5faa,Hiện tại bên mình đã đủ số lượng nhân viên ở vị trí này,false,2025-07-26T07:58:13.905305
+688429a9f63a6563f5db5fab,Bên anh cũng đang xem xét lại cơ cấu nhân sự. Nếu có ứng viên thực sự nổi bật thì có thể cân nhắc.,true,2025-07-26T08:04:41.902042
+68842a01f63a6563f5db5fac,thôi em nhé,false,2025-07-26T08:06:09.985599
+68842a19f63a6563f5db5fad,"thôi em nhé, lần trước anh mua gói bên em rồi không hiệu quả",false,2025-07-26T08:06:33.005910
+68842a52f63a6563f5db5fae,"Ừ để anh xem lại nhé, bên anh cũng mới tuyển xong một đợt rồi.",false,2025-07-26T08:07:30.030282
+68842aacf63a6563f5db5faf,"Bên chị lúc nào cũng tìm cần nhân sự , nhưng chỉ cần những người thực sự giỏi.",true,2025-07-26T08:09:00.466626
+68842ae3f63a6563f5db5fb0,"Bên anh chưa cần gấp, nhưng có thể sẽ cần trong vài tháng tới.",true,2025-07-26T08:09:55.187702
+68842b31f63a6563f5db5fb1,Đội ngũ bên chị đang ổn. Nhưng nếu có bạn nào thực sự xuất sắc thì chị cũng muốn xem thử.,true,2025-07-26T08:11:13.283347
+68842b58f63a6563f5db5fb2,"Ừm vậy thì cũng được. Để anh xem xét thêm, khi nào cần thì anh báo lại.",true,2025-07-26T08:11:52.654598
+68842b8ef63a6563f5db5fb3,"Cảm ơn em, bên anh mới tuyển xong rồi nên hiện tại chưa có nhu cầu thêm đâu em nhé.",false,2025-07-26T08:12:46.500702
+68842b9cf63a6563f5db5fb4,"Dạ hiện tại bên chị nhân sự ổn định rồi em nha, chưa có kế hoạch tuyển thêm.",false,2025-07-26T08:13:00.887331
+68842bb1f63a6563f5db5fb5,Bên anh đang làm việc với một đối tác tuyển dụng cố định rồi em nhé. Cảm ơn em đã quan tâm.,false,2025-07-26T08:13:21.608493
+68842bbef63a6563f5db5fb6,"Cảm ơn em, vị trí này công ty chị hiện đang ưu tiên tuyển nội bộ trước, chưa mở ra ngoài.",false,2025-07-26T08:13:34.600185
+68842bd0f63a6563f5db5fb7,"Hiện chưa có kế hoạch cụ thể em nhé, nhưng cứ gửi thông tin qua email, khi nào cần anh sẽ liên hệ lại.",true,2025-07-26T08:13:52.927145
+68842c4c2277002e93de9c53,"Bên anh chỉ đăng tuyển trực tiếp, không qua trung gian em nhé.",false,2025-07-26T08:15:56.039309
+68842c5a2277002e93de9c54,Để chị xem lại rồi phản hồi sau em nhé,true,2025-07-26T08:16:10.708117
+68842c5b2277002e93de9c55,lần trước anh mua gói bên em rồi không hiệu quả,false,2025-07-26T08:16:11.069075
+68842c632277002e93de9c56,lần trước anh mua gói bên em rồi không tốt,false,2025-07-26T08:16:19.040269
+68842c6c2277002e93de9c57,cút em ơi,false,2025-07-26T08:16:28.471043
+68842c712277002e93de9c58,lượn em ơi,false,2025-07-26T08:16:33.792031
+68842c792277002e93de9c59,Hà Nội lượn em ơi,false,2025-07-26T08:16:41.154683
+68842cbf2277002e93de9c5a,"Trước đây bên chị có hợp tác với một vài bên rồi, nhưng không hiệu quả nên giờ chị không dùng dịch vụ nữa.",false,2025-07-26T08:17:51.223049
+68842d0d2277002e93de9c5b,"Đúng rồi em, bên anh đang cần gấp 3 bạn telesales, phỏng vấn trong tuần này luôn. Em gửi CV sớm giúp anh nha.",true,2025-07-26T08:19:09.347723
+68842d242277002e93de9c5c,anh đang cần tuyển 1 trưởng nhóm marketing có kinh nghiệm làm trong ngành giáo dục. Em có ứng viên nào phù hợp không?,true,2025-07-26T08:19:32.521637
+68842d352277002e93de9c5d,"Bên chị đang tuyển nhiều vị trí em ơi: kế toán, nhân viên hành chính, và sales nội bộ. Em có nguồn thì gửi qua chị xem nhé.",true,2025-07-26T08:19:49.146074
+68842d5f2277002e93de9c5e,"Đúng rồi em, có một bạn mới nghỉ nên chị cần thay thế . Ưu tiên bạn có kinh nghiệm ngành thương mại điện tử nha.",true,2025-07-26T08:20:31.344133
+68842d882277002e93de9c5f,"Chị đang tính tuyển thêm 1–2 bạn, nhưng vẫn chưa rõ mức lương thị trường hiện tại là bao nhiêu.",true,2025-07-26T08:21:12.156488
+68842dcb2277002e93de9c60,Bên anh đang vào mùa cao điểm nên phải tìm thêm các bạn hỗ trợ cùng,true,2025-07-26T08:22:19.287680
+68842dfe2277002e93de9c61,Cũng đang có ý định thêm người nhưng chưa triển khai. Em cứ gửi thông tin qua trước đi.,true,2025-07-26T08:23:10.775263
+68842e102277002e93de9c62,Vị trí đó bên chị cũng đang xem xét lại cơ cấu. ,false,2025-07-26T08:23:28.803008
+68842e772277002e93de9c63,"Hiện tại bên anh chưa có nhu cầu tuyển thêm nhân viên lắm , nhưng thời gian sắp tới thì có thể ",true,2025-07-26T08:25:11.529985
+68842e8a2277002e93de9c64,Hiện tại bên anh chưa có nhu cầu tuyển thêm nhân viên lắm  ,false,2025-07-26T08:25:30.705412
+68842ea42277002e93de9c65,"Hiện tại bên anh chưa có nhu cầu tuyển thêm nhân viên lắm, thời gian tới anh sẽ xem lại nhé  ",false,2025-07-26T08:25:56.321826
+68842ee62277002e93de9c66, anh muốn xem thử năng lực của ứng viên hiện tại ra sao đã rồi mới quyết định ,true,2025-07-26T08:27:02.464089
+6884303c2277002e93de9c67,a l o,false,2025-07-26T08:32:44.206046
+688430482277002e93de9ccb,Bên mình hiện tại chưa có nhu cầu tuyển dụng em nhé,false,2025-07-26T08:32:56.386058
+6884308b2277002e93de9ccc,"Anh đang xem xét lại nhé, có gì anh liên hệ sau ",false,2025-07-26T08:34:03.923431
+688430b02277002e93de9ccd,Để anh hỏi lại ý kiến của sếp nhé ,true,2025-07-26T08:34:40.672051
+688430ea2277002e93de9cce,Anh xem lại cơ cấu nhân sự bên anh rồi báo em sau nhé  ,true,2025-07-26T08:35:38.226447
+6884312a2277002e93de9ccf,"Nhân sự bên mình cũng đang đủ rồi, có gì mình sẽ liên hệ lại sau nhé ",true,2025-07-26T08:36:42.365421
+688431532277002e93de9cd0,"Nhân sự bên mình cũng đang đủ rồi, nhưng sắp tới có thể cần thêm ",true,2025-07-26T08:37:23.850541
+68843e33f9ea4f9b0da262aa,chị ơi bên em không có xài 365 em đã bên chị về mua em ra rồi mà gọi hoài vậy,false,2025-07-26T09:32:19.576623
+68843ee1f9ea4f9b0da262ab,tuyển nhân viên kinh doanh 2 năm kinh nghiệm,true,2025-07-26T09:35:13.493367
+68843f8ff9ea4f9b0da262ac,cảm ứng,false,2025-07-26T09:38:07.732018
+68843feff9ea4f9b0da262ad,sinh 2 năm kinh nghiệm,true,2025-07-26T09:39:43.916071
+6884400df9ea4f9b0da262ae,nhân viên nhập liệu,true,2025-07-26T09:40:13.282295
+688440a6f9ea4f9b0da262af,nhập liệu,true,2025-07-26T09:42:46.444898
+688441b8f9ea4f9b0da262b0,tuyển nhân viên kinh doanh,true,2025-07-26T09:47:20.900397
+68844368f9ea4f9b0da262b1,thực tập sinh 2 năm kinh nghiệm,true,2025-07-26T09:54:32.474012
+68844528f9ea4f9b0da262b2,có,true,2025-07-26T10:02:00.309087
+6884452ef9ea4f9b0da262b3,ok e,true,2025-07-26T10:02:06.361952
+6884453cf9ea4f9b0da262b4,ok em,true,2025-07-26T10:02:20.047525
+68844548f9ea4f9b0da262b5,được chị nhé,true,2025-07-26T10:02:32.261149
+6884454cf9ea4f9b0da262b6,đúng chị nhé,true,2025-07-26T10:02:36.498487
+68844554f9ea4f9b0da262b7,zalo chị nhé,true,2025-07-26T10:02:44.685713
+6884455df9ea4f9b0da262b8,zalo cho em,true,2025-07-26T10:02:53.714068
+6884457bf9ea4f9b0da262b9,ok chị,true,2025-07-26T10:03:23.391845
+688445b4f9ea4f9b0da262ba,ok gái nhé,true,2025-07-26T10:04:20.183393
+688445bef9ea4f9b0da262bb,ok chị nhé,true,2025-07-26T10:04:30.152918
+688445faf9ea4f9b0da262bc,chị không quan trọng tuyển có kinh nghiệm,true,2025-07-26T10:05:30.793980
+68844610f9ea4f9b0da262bd,nhân viên kinh doanh,true,2025-07-26T10:05:52.352134
+6884492ef9ea4f9b0da262be,nhân viên bán xe máy,true,2025-07-26T10:19:10.393021
+68844967f9ea4f9b0da262bf,đẻ 2 năm kinh nghiệm,true,2025-07-26T10:20:07.383086
+68844a56bc927348b774ed22,nhân viên kế toán,true,2025-07-26T10:24:06.926263
+68844b41bc927348b774ed23,con gì,false,2025-07-26T10:28:01.208554
+68844ce7bc927348b774ed24,"tìm việc 365 à em, gửi chị thông tin",true,2025-07-26T10:35:03.997362
+68844d07bc927348b774ed25,gửi chị thông tin,true,2025-07-26T10:35:35.962636
+68844d630c354faf21b03f6d,gửi chị,true,2025-07-26T10:37:07.567763
+68844d6a0c354faf21b03f6e,thông tin,true,2025-07-26T10:37:14.809895
+68844e06a0c584a112e5e1f0,gửi mình thông tin nhé,true,2025-07-26T10:39:50.726277
+68844e22a0c584a112e5e1f1,gửi chị thông tin ,true,2025-07-26T10:40:18.135738
+68844f14a0c584a112e5e1f3,alo alo,false,2025-07-26T10:44:20.832949
+68844f6ca0c584a112e5e1f5,alo alo tuyển nhân sự,true,2025-07-26T10:45:48.467119
+68845081a0c584a112e5e1f6,phim hoạt hình cậu em ơi,false,2025-07-26T10:50:25.183202
+68845d84a0c584a112e5e1f7,alo alo tuyển kinh doanh,true,2025-07-26T11:45:56.937085
+68845d8da0c584a112e5e1f8,không tuyển kinh doanh,false,2025-07-26T11:46:05.294828
+68845d92a0c584a112e5e1f9,chưa tuyển kinh doanh,false,2025-07-26T11:46:10.612017
+68845d99a0c584a112e5e1fa,123 tuyển kinh doanh,true,2025-07-26T11:46:17.399255
+68845da3a0c584a112e5e1fb,tuyển kinh doanh nhân sự ,true,2025-07-26T11:46:27.861727
+6886cc900567cb58b17712fe,bên công tác hỗ trợ bên nhật,true,2025-07-28T08:04:16.653177
+6886d2d90567cb58b17712ff,dịch vụ,true,2025-07-28T08:31:05.100577
+6886d3160567cb58b1771300,em ơi nào,false,2025-07-28T08:32:06.699607
+6886d3310567cb58b1771301,nói với bạn,false,2025-07-28T08:32:33.965013
+6886d3340567cb58b1771302,dịch vụ gì,true,2025-07-28T08:32:36.683155
+6886d34d41ceb462d2caa08e,rồng bạch kim,false,2025-07-28T08:33:01.329688
+6886d35041ceb462d2caa08f,giá biên bản,false,2025-07-28T08:33:04.389001
+6886d3aa41ceb462d2caa090,em bên nào,true,2025-07-28T08:34:34.795315
+6886d3b341ceb462d2caa091,em bên nào nhỉ,true,2025-07-28T08:34:43.677884
+6886d3bf41ceb462d2caa092,em bên công ty nào nhỉ,true,2025-07-28T08:34:55.178847
+6886d43a37c26e2b7d97e929,có một trong những ý sau đây,false,2025-07-28T08:36:58.864205
+6886d44b37c26e2b7d97e92a,em bên nào vậy nhỉ,true,2025-07-28T08:37:15.143888
+6886d4bc37c26e2b7d97e92b,không có nhu cầu,false,2025-07-28T08:39:08.300443
+6886d4f9d99f863701ea2027,chị ở bên nào vậy nhỉ,true,2025-07-28T08:40:09.813546
+6886d671792e104cb6488587,em gái ở bên nào vậy nhỉ,true,2025-07-28T08:46:25.368834
+6886d680792e104cb6488588,em là bên nào vậy nhỉ,true,2025-07-28T08:46:40.568923
+6886d814792e104cb6488589,tuyển dụng 365 em,true,2025-07-28T08:53:24.012416
+6886d8c1792e104cb648858a,không cần nhé,false,2025-07-28T08:56:17.320532
+6886d957792e104cb648858b,nhân viên kinh doanh sắt lỗi,true,2025-07-28T08:58:47.746081
+6886d986792e104cb648858c,viên kinh doanh,true,2025-07-28T08:59:34.957070
+6886db1f792e104cb648858d,khi nhập dữ liệu,true,2025-07-28T09:06:23.218728
+6886db9d792e104cb648858e,công tác hỗ trợ bên nhật,true,2025-07-28T09:08:29.607522
+6886dbb8792e104cb6488590,công tác nước ngoài,true,2025-07-28T09:08:56.887300
+6886dbc0792e104cb6488591,tuyển công tác nước ngoài,true,2025-07-28T09:09:04.704433
+6886dbda792e104cb6488593,tổng thống,false,2025-07-28T09:09:30.625828
+6886dbf1792e104cb6488594,bảng giá em ơi,true,2025-07-28T09:09:53.682454
+6886dc40792e104cb6488595,bên em của bạn,false,2025-07-28T09:11:12.651264
+6886dc49792e104cb6488596,em đang bận chưa nhắn lại cho mình nha,false,2025-07-28T09:11:21.936716
+6886dc92792e104cb6488597,nhân viên quảng bình,true,2025-07-28T09:12:34.618796
+6886dc97792e104cb6488598,nhân viên ở quảng bình,true,2025-07-28T09:12:39.482094
+6886dca2792e104cb6488599,thư ký xinh đẹp,false,2025-07-28T09:12:50.508905
+6886dcb3792e104cb648859a,thư ký,true,2025-07-28T09:13:07.417448
+6886dcbc792e104cb648859b,thư ký xinh nha em,true,2025-07-28T09:13:16.315462
+6886dcc1792e104cb648859c,thư ký nha em,true,2025-07-28T09:13:21.924706
+6886dcd4792e104cb648859d,thư ký với văn phòng nha em,true,2025-07-28T09:13:40.632305
+6886dcde792e104cb648859e,thư ký sáng sủa nha em,true,2025-07-28T09:13:50.524280
+6886de08792e104cb648859f,tình hình vàng anh chưa có vị trí cần tuyển,false,2025-07-28T09:18:48.280934
+6886de3d792e104cb64885a0,mình chưa có nhu cầu nhé mình cảm ơn,false,2025-07-28T09:19:41.072017
+6886dec9792e104cb64885a1,thư ký cao ráo nha em,true,2025-07-28T09:22:01.821136
+6886df7f47e27cfaf3d7cd2d,bảng giá,true,2025-07-28T09:25:03.049782
+6886df8a47e27cfaf3d7cd2e,có hợp đồng không,true,2025-07-28T09:25:14.797528
+6886df9547e27cfaf3d7cd2f,có hợp đồng không gửi anh,true,2025-07-28T09:25:25.059058
+6886df9a47e27cfaf3d7cd30,có hợp đồng không gửi chị,true,2025-07-28T09:25:30.989349
+6886df9f47e27cfaf3d7cd31,có hợp đồng không đưa chị,true,2025-07-28T09:25:35.724062
+6886e0962860c6b250aecc31,mai bắt đầu gửi,true,2025-07-28T09:29:42.376710
+6886e0a12860c6b250aecc32,Chị đang cần tuyển 2 telesales và 1 marketing ,true,2025-07-28T09:29:53.037601
+6886e0b32860c6b250aecc33,Hiện tại chị chưa có nhu cầu ,false,2025-07-28T09:30:11.768124
+6886e0d12860c6b250aecc34,có hợp đồng không đưa mình xem nhé,true,2025-07-28T09:30:41.977741
+6886e0e52860c6b250aecc35,có giấy tờ gì liên quan không đưa mình xem nhé,true,2025-07-28T09:31:01.656258
+6886e0fd2860c6b250aecc36,Mình cần 2 bạn làm phục vụ nhà hàng ,true,2025-07-28T09:31:25.065791
+6886e1162860c6b250aecc37,Bên mình đủ nhân sự rồi bạn nhé ,false,2025-07-28T09:31:50.575067
+6886e1272860c6b250aecc38,Tuyển nhân viên kinh doanh bất động sản và gái ngành,false,2025-07-28T09:32:07.214720
+6886e12b2860c6b250aecc39,Hà Nội nay trời mưa to quá em ơi,false,2025-07-28T09:32:11.044290
+6886e1312860c6b250aecc3a,Tuyển nhân viên kinh doanh bất động sản,true,2025-07-28T09:32:17.089138
+6886e1342860c6b250aecc3b,Mình chưa cần thêm người bạn ạ ,false,2025-07-28T09:32:20.568818
+6886e13b2860c6b250aecc3c,Tuyển nhân viên kinh doanh bất động sản và nhân viên điều đào,true,2025-07-28T09:32:27.235426
+6886e16c2860c6b250aecc3d,Tuyển nhân viên kinh doanh bất động sản quan hệ bất chính,true,2025-07-28T09:33:16.179874
+6886e1a32860c6b250aecc3e,Tuyển nhân viên yêu được giám đốc,false,2025-07-28T09:34:11.210790
+6886e1bc2860c6b250aecc3f,Giúp anh tìm 2 bạn bên vị trí quản lí em nhé ,true,2025-07-28T09:34:36.806554
+6886e1d12860c6b250aecc40,Tuyển nhân viên kinh doanh ký hợp đồng với giảm đốc mỗi đêm,true,2025-07-28T09:34:57.036625
+6886e1d92860c6b250aecc41,Tuyển nhân viên kinh doanh ký hợp đồng với giám đốc mỗi đêm,true,2025-07-28T09:35:05.358561
+6886e21d2860c6b250aecc42,Tuyển nhân viên kinh doanh sextoy,true,2025-07-28T09:36:13.578539
+6886e2342860c6b250aecc43,giúp chị hai bạn bên dev nhé ,true,2025-07-28T09:36:36.629167
+6886e2502860c6b250aecc44,Tuyển nhân viên kinh doanh phim sex,true,2025-07-28T09:37:04.158413
+6886e2582860c6b250aecc45,Công ty mình cần 2 bạn devops ,true,2025-07-28T09:37:12.380433
+6886e27f2860c6b250aecc46,Hiện tại bên chị chưa cần thêm nhân sự mới,false,2025-07-28T09:37:51.338903
+6886e2b12860c6b250aecc47,xin thông tin giá em,true,2025-07-28T09:38:41.585003
+6886e2b22860c6b250aecc48,thời gian tới em nhé,true,2025-07-28T09:38:42.429525
+6886e2b92860c6b250aecc49,xem thông tin giá em,true,2025-07-28T09:38:49.838760
+6886e2c52860c6b250aecc4a,lát anh liên hệ lại sau nhé,true,2025-07-28T09:39:01.774448
+6886e2c92860c6b250aecc4b,Nhân viên kinh doanh massage và nhà nghỉ ,true,2025-07-28T09:39:05.616926
+6886e2df2860c6b250aecc4c,mai em nhé,true,2025-07-28T09:39:27.554356
+6886e2e22860c6b250aecc4d,Nhân viên hát ở quán karaoke,true,2025-07-28T09:39:30.189285
+6886e2e62860c6b250aecc4e,mai gửi chị em nhé,true,2025-07-28T09:39:34.232290
+6886e2ed2860c6b250aecc4f,mai gửi cho chị em nhé,true,2025-07-28T09:39:41.650281
+6886e2f22860c6b250aecc50,tí nữa gửi cho chị em nhé,true,2025-07-28T09:39:46.720398
+6886e2fa2860c6b250aecc51,lát nữa gửi cho chị em nhé,true,2025-07-28T09:39:54.918302
+6886e3032860c6b250aecc52,lát nữa gửi cho chị nhé,true,2025-07-28T09:40:03.971825
+6886e3072860c6b250aecc53,mình cũng chưa thực sự cần thêm người,false,2025-07-28T09:40:07.532337
+6886e3152860c6b250aecc54,Hà nội mưa ,false,2025-07-28T09:40:21.928441
+6886e31e2860c6b250aecc55,Hà nội mưa tuyển nhân sự,true,2025-07-28T09:40:30.355313
+6886e3212860c6b250aecc56,Mình chỉ cần thêm một vài bạn nữa thôi,true,2025-07-28T09:40:33.434366
+6886e3262860c6b250aecc57,Hà nội mưa chưa tuyển nhân sự,false,2025-07-28T09:40:38.276889
+6886e32b2860c6b250aecc58,Nhân viên kinh doanh bún đậu mắm tôm,true,2025-07-28T09:40:43.445778
+6886e3392860c6b250aecc59,Nhân viên kinh doanh thực phẩm chức năng,true,2025-07-28T09:40:57.721666
+6886e3422860c6b250aecc5a,Nhân viên kinh doanh vũ khí,true,2025-07-28T09:41:06.587140
+6886e3462860c6b250aecc5b,Em có nhân sự nào làm fullstack ko,true,2025-07-28T09:41:10.583130
+6886e3622860c6b250aecc5c,Giới thiệu cho chị vài bạn fullstack nhé,true,2025-07-28T09:41:38.237326
+6886e36a2860c6b250aecc5d,Nhân viên kinh doanh thức ăn cho chim,true,2025-07-28T09:41:46.670031
+6886e37a2860c6b250aecc5e,Nhân viên kinh doanh hàng buôn lậu,false,2025-07-28T09:42:02.673817
+6886e37a2860c6b250aecc5f,anh đang muốn tuyển 2 người cho vị trí bảo vệ,true,2025-07-28T09:42:02.934415
+6886e3882860c6b250aecc60,Người bán lẩu,true,2025-07-28T09:42:16.308200
+6886e3882860c6b250aecc61,anh đang muốn tuyển 2 người cho vị trí bảo vệ ở Đức,true,2025-07-28T09:42:16.504651
+6886e3922860c6b250aecc62,Người phục vụ,true,2025-07-28T09:42:26.386845
+6886e39b2860c6b250aecc63,chị đang cần 2 phục vụ,true,2025-07-28T09:42:35.108021
+6886e3a12860c6b250aecc64,IDOL LIVE TIKTOK,true,2025-07-28T09:42:41.440153
+6886e3a92860c6b250aecc65,Bên chị đang trống 2 vị trí bên quản lí kinh doanh,true,2025-07-28T09:42:49.305373
+6886e3b22860c6b250aecc66,LiVE TIKTOK,true,2025-07-28T09:42:58.917693
+6886e3ca2860c6b250aecc67,Chăm đồ cổ,true,2025-07-28T09:43:22.611592
+6886e3d62860c6b250aecc68,Em chưa có nhu cầu ,false,2025-07-28T09:43:34.976531
+6886e3d82860c6b250aecc69,Tuyển nhân viên bán hàng,true,2025-07-28T09:43:36.776044
+6886e3e32860c6b250aecc6a,Chăm cây,true,2025-07-28T09:43:47.366582
+6886e3e32860c6b250aecc6b,Đang cần lập trình viên,true,2025-07-28T09:43:47.392402
+6886e3f02860c6b250aecc6c,Tuyển kế toán,true,2025-07-28T09:44:00.441519
+6886e3fb2860c6b250aecc6d,Tuyển trưởng phòng kinh doanh,true,2025-07-28T09:44:11.763081
+6886e3fb2860c6b250aecc6e,"có , nhưng bên anh không cần những bạn thiếu kinh nghiệm",true,2025-07-28T09:44:11.767125
+6886e4052860c6b250aecc6f,Cần tuyển giáo viên tiếng Anh,true,2025-07-28T09:44:20.999979
+6886e40c2860c6b250aecc70,Tuyển kỹ sư xây dựng,true,2025-07-28T09:44:28.886569
+6886e4172860c6b250aecc71,"Cần tuyển 3 vị trí: nhân viên tư vấn, kế toán và chăm sóc khách hàng",true,2025-07-28T09:44:39.503477
+6886e4222860c6b250aecc72,Tuyển lập trình viên và kiểm thử phần mềm,true,2025-07-28T09:44:50.379260
+6886e42d2860c6b250aecc73,"Bên mình đang tuyển nhân viên kho, tài xế, thủ kho",true,2025-07-28T09:45:01.544187
+6886e4362860c6b250aecc74,"Nhân viên kinh doanh, ưu tiên có kinh nghiệm",true,2025-07-28T09:45:10.323138
+6886e43f2860c6b250aecc75,Nhân viên thu ngân làm ca tối,true,2025-07-28T09:45:19.281430
+6886e4492860c6b250aecc76,Đầu bếp có tay nghề,true,2025-07-28T09:45:29.482575
+6886e4522860c6b250aecc77,Cần gấp lễ tân và bảo vệ,true,2025-07-28T09:45:38.781418
+6886e45b2860c6b250aecc78,Tuyển thêm nhân viên kỹ thuật,true,2025-07-28T09:45:47.441251
+6886e46c2860c6b250aecc79,Tuyển nhân viên sale có 2 năm kinh nghiệm,true,2025-07-28T09:46:04.175094
+6886e4742860c6b250aecc7a,Nhân viên marketing thực tập,true,2025-07-28T09:46:12.350328
+6886e47d2860c6b250aecc7b,Nhân viên part-time buổi tối,true,2025-07-28T09:46:21.230354
+6886e4892860c6b250aecc7c,"Cần IT, tester và dev",true,2025-07-28T09:46:33.688115
+6886e4972860c6b250aecc7d,"Tuyển HR, admin",true,2025-07-28T09:46:47.669376
+6886e4a1bac97006fe5e4bff,"Tìm sale, telesales",true,2025-07-28T09:46:57.355888
+6886e4a7bac97006fe5e4c00,Săn hàng rẻ,true,2025-07-28T09:47:03.595635
+6886e4a9bac97006fe5e4c01,Tuyển nhân viên thời vụ tết,true,2025-07-28T09:47:05.496950
+6886e4b1bac97006fe5e4c03,Cần shipper giao hàng,true,2025-07-28T09:47:13.898105
+6886e4babac97006fe5e4c04,"Tìm thợ hàn, thợ mộc",true,2025-07-28T09:47:22.203808
+6886e4bfbac97006fe5e4c05,Kinh doanh thuốc,true,2025-07-28T09:47:27.099657
+6886e4c4bac97006fe5e4c06,Trưởng nhóm marketing online,true,2025-07-28T09:47:32.151069
+6886e4c8bac97006fe5e4c07,Điều chế thuốc,true,2025-07-28T09:47:36.712462
+6886e4c9bac97006fe5e4c08,Phụ trách bộ phận chăm sóc khách hàng,true,2025-07-28T09:47:37.719737
+6886e4cfbac97006fe5e4c09,Giám sát sản xuất tại nhà máy,true,2025-07-28T09:47:43.395143
+6886e4d7bac97006fe5e4c0a,Sửa máy tính,true,2025-07-28T09:47:51.159487
+6886e4d8bac97006fe5e4c0b,"Tuyển nhân viên, trưởng nhóm và giám đốc dự án",true,2025-07-28T09:47:52.596051
+6886e4e1bac97006fe5e4c0c,Tìm leader sale và chuyên viên kinh doanh,true,2025-07-28T09:48:01.518700
+6886e4edbac97006fe5e4c0d,"Tuyển quản lý nhà hàng, bếp trưởng",true,2025-07-28T09:48:13.362763
+6886e4f1bac97006fe5e4c0e,Sửa ống nước,true,2025-07-28T09:48:17.095220
+6886e4f7bac97006fe5e4c0f,Có tuyển nhân viên không yêu cầu kinh nghiệm,true,2025-07-28T09:48:23.194879
+6886e4ffbac97006fe5e4c10,Đang tìm bạn hỗ trợ nhập liệu và kiểm kho,true,2025-07-28T09:48:31.230961
+6886e503bac97006fe5e4c11,Phân phối ống nước,true,2025-07-28T09:48:35.112007
+6886e509bac97006fe5e4c12,Tìm người phụ việc nhà,true,2025-07-28T09:48:41.259052
+6886e50bbac97006fe5e4c13,tuyển nhân viên phụ xe,true,2025-07-28T09:48:43.225282
+6886e512bac97006fe5e4c14,Đang tuyển nhân sự văn phòng,true,2025-07-28T09:48:50.379198
+6886e516bac97006fe5e4c15,Shipper,true,2025-07-28T09:48:54.822039
+6886e519bac97006fe5e4c16,Kế toán,true,2025-07-28T09:48:57.073436
+6886e521bac97006fe5e4c17,Sale,true,2025-07-28T09:49:05.274573
+6886e522bac97006fe5e4c18,Giao hàng,false,2025-07-28T09:49:06.227245
+6886e526bac97006fe5e4c19,Dev,true,2025-07-28T09:49:10.381687
+6886e52cbac97006fe5e4c1a,có nhu cầu nhưng mà không tuyển những bạn thiếu kinh nghiệm,true,2025-07-28T09:49:16.668268
+6886e533bac97006fe5e4c1b,Tài xế,true,2025-07-28T09:49:23.605888
+6886e53bbac97006fe5e4c1c,Lái xe,true,2025-07-28T09:49:31.235200
+6886e543bac97006fe5e4c1d,Lái máy xúc,true,2025-07-28T09:49:39.377320
+6886e54cbac97006fe5e4c1e,Lái máy bay,true,2025-07-28T09:49:48.069200
+6886e562bac97006fe5e4c1f,Gán nhãn,true,2025-07-28T09:50:10.959525
+6886e596cd9082778d820221,Gán nhãn dữ liệu,true,2025-07-28T09:51:02.366762
+6886e59fcd9082778d820222,Gán nhãn thẻ,true,2025-07-28T09:51:11.235825
+6886e5b0cd9082778d820223,không cần kinh nghiệm em nhé,true,2025-07-28T09:51:28.714920
+6886e5becd9082778d820224,Bên chị chỉ cần những người có kinh nghiệm bên marketing em nhé,true,2025-07-28T09:51:42.221988
+6886e5cf2f7f7e6281125c7d,chưa cần kinh nghiệm em nhé,true,2025-07-28T09:51:59.512762
+6886e5e92f7f7e6281125c7e,có tuyển nhưng không tuyển thiếu kinh nghiệm,true,2025-07-28T09:52:25.640424
+6886e5fa2f7f7e6281125c80,Đánh nhãn thủ công,true,2025-07-28T09:52:42.066165
+6886e6042f7f7e6281125c81,Đánh nhãn dữ liệu,true,2025-07-28T09:52:52.743286
+6886e6092f7f7e6281125c82,"Chị không cần những bạn không có tinh thần làm việc,chị chỉ cần những bạn có năng lực",true,2025-07-28T09:52:57.235287
+6886e66b82d94c14cfd1c141,"Bên chị cần 1 bạn bên fullstack , nhưng chị không cần tuyển intern và fresher em nhé",true,2025-07-28T09:54:35.948942
+6886e67bddaef997617a3ed8,tuyển nhân viên nhập liệu nhưng mà không cần kinh nghiệm bao nhiêu,true,2025-07-28T09:54:51.301575
+6886e6a9ddaef997617a3ed9,công ty tuyển dụng lừa đảo à,false,2025-07-28T09:55:37.973750
+6886e7edddaef997617a3eda,an ninh tuyển nhân viên kinh doanh,true,2025-07-28T10:01:01.034283
+6886e8b1ddaef997617a3edb,ở nhân viên kinh doanh không có yêu cầu kinh nghiệm,true,2025-07-28T10:04:17.212684
+6886e8d0ddaef997617a3edc,Mở nhân viên kinh doanh không có yêu cầu kinh nghiệm,true,2025-07-28T10:04:48.605813
+6886e8d5ddaef997617a3edd,nhân viên kinh doanh không có yêu cầu kinh nghiệm,true,2025-07-28T10:04:53.726750
+6886eaf3ddaef997617a3ede,lập trình không có yêu cầu kinh nghiệm,true,2025-07-28T10:13:55.711362
+6886eafbddaef997617a3edf,làm sao,false,2025-07-28T10:14:03.200828
+6886eafdddaef997617a3ee0,nhân viên không có yêu cầu kinh nghiệm,true,2025-07-28T10:14:05.477620
+6886eb0cddaef997617a3ee2,nhân viên kỹ thuật không có yêu cầu kinh nghiệm,true,2025-07-28T10:14:20.011657
+6886eb19ddaef997617a3ee3,phát nhạc qua zalo,false,2025-07-28T10:14:33.760100
+6886eb30ddaef997617a3ee4,phát nhạc qua zalo em nhé,true,2025-07-28T10:14:56.108291
+6886ebc43f940050f557fcab,không cần nhiều chỉ cần 2 bạn nhân viên kinh doanh,true,2025-07-28T10:17:24.259982
+6886ebcd3f940050f557fcac,không cần tuyển nhiều chỉ cần 2 bạn nhân viên kinh doanh,true,2025-07-28T10:17:33.094559
+6886ec3c3f940050f557fcad,giải phóng yêu cầu,false,2025-07-28T10:19:24.942499
+6886ed5c3f940050f557fcae,"Chị muốn tuyển 2 bạn bên Dev, nhưng không cần tuyển các bạn không có kinh nghiệm",true,2025-07-28T10:24:12.189570
+6886ee1b3f940050f557fcaf,đã bơm bình minh tuyển nhân viên chăm sóc khách hàng có tiếng anh,true,2025-07-28T10:27:23.787276
+6886ee433f940050f557fcb0,ở nhà rồi em cảm ơn chị nha,false,2025-07-28T10:28:03.670830
+6886eeea3f940050f557fcb1,em ơi chị cười không nên đi tiêm nhắc lại gì,false,2025-07-28T10:30:50.151703
+6886ef053f940050f557fcb2,không cần đợi,false,2025-07-28T10:31:17.870541
+6886efce3f940050f557fcb3,hôm qua hôm đấy,false,2025-07-28T10:34:38.688970
+6886f0453f940050f557fcb4,ai giả rồi anh chỉ kết nối zalo với em đi rồi có gì em gửi thông tin cho chị,true,2025-07-28T10:36:37.238041
+6886f0813f940050f557fcb5,truyện,false,2025-07-28T10:37:37.708936
+6886f3593f940050f557fcb6,tuyển dụng,true,2025-07-28T10:49:45.812877
+6886f5023f940050f557fcb7,đừng kết bạn zalo gì em nhé,false,2025-07-28T10:56:50.900377
+6886f50e3f940050f557fcb8,đừng gửi thông tin zalo gì em nhé,false,2025-07-28T10:57:02.482907
+6886f61124bd51aaf67deb5a,Gửi thông tin qua Zalo cho chị,true,2025-07-28T11:01:21.004453
+6886f61624bd51aaf67deb5b,Gửi thông tin qua Zalo cho chị nhé em,true,2025-07-28T11:01:26.541539
+6886f61b24bd51aaf67deb5d,Gửi thông tin qua Zalo cho chị nhé em ơi,true,2025-07-28T11:01:31.449844
+6886f6f424bd51aaf67deb5e,tên chủ tịch nước,false,2025-07-28T11:05:08.341247
+6886f83324bd51aaf67deb5f,tài khoản lên được rồi mẹ,false,2025-07-28T11:10:27.701924
+6886f85924bd51aaf67deb60,tuyển mất phí như thế này em ơi,true,2025-07-28T11:11:05.519436
+6886f8ab24bd51aaf67deb61,tả văn chị không có nhu cầu,false,2025-07-28T11:12:27.845738
+6886f8ae24bd51aaf67deb62,vui lòng bấm phím 1 16 vui lòng bàn phím 134 phòng hành chính nhân sự vui lòng bấm phím 1 36 hoặc ẩn thì không để được trợ giúp tìm cảm,false,2025-07-28T11:12:30.325732
+6886f8c424bd51aaf67deb63,tuyển mất phí,true,2025-07-28T11:12:52.402437
+6886f8c824bd51aaf67deb64,tuyển mất phí không em,true,2025-07-28T11:12:56.802416
+6886f8e524bd51aaf67deb65,tuyển mất phí như nào,true,2025-07-28T11:13:25.868269
+6886f8f624bd51aaf67deb66,tuyển mất phí như thế không em ơi,true,2025-07-28T11:13:42.875707
+6886f90324bd51aaf67deb67,tuyển mất phí như thế nào em ơi,true,2025-07-28T11:13:55.277213
+6886f90924bd51aaf67deb68,tuyển mất phí như nào em ơi,true,2025-07-28T11:14:01.938591
+6886f983b822350ac3a5a9c5,đừng có gửi qua Zalo hay gọi qua zalo em nhé,false,2025-07-28T11:16:03.133687
+6886fa15b822350ac3a5a9c6,mình không có nhu cầu bạn,false,2025-07-28T11:18:29.722943
+6886fc15b822350ac3a5a9c7,gia đình,false,2025-07-28T11:27:01.787967
+6886fd7bb822350ac3a5a9c8,cái mình cần nói thật đấy mà đăng bài lên mạng thì có bị gì không,false,2025-07-28T11:32:59.917620
+68871988b822350ac3a5a9c9,xin cảm ơn,false,2025-07-28T13:32:40.442444
+68871c3fb822350ac3a5a9ca,mình đang làm tiệm làm tóc ở vị trí khác nhau tại công ty,true,2025-07-28T13:44:15.841157
+68871c98b822350ac3a5a9cb,em ơi chị nghỉ công ty rồi chị đã không đi làm nhé chị nhé,false,2025-07-28T13:45:44.415857
+68871cd3b822350ac3a5a9cc,hiện tại em đang không phải nhu cầu em cảm ơn chị ạ,false,2025-07-28T13:46:43.740419
+68871f04510a35f6d4d71460,trường học ngục tù,false,2025-07-28T13:56:04.663545
+68871f44510a35f6d4d71461,mình nhà chưa có nhu cầu nhé,false,2025-07-28T13:57:08.641429
+68871f9d510a35f6d4d71462,chỉ vì em cũng có tên gọi,false,2025-07-28T13:58:37.012869
+688720f7510a35f6d4d71463,hình ảnh điện thoại,false,2025-07-28T14:04:23.533854
+68872147510a35f6d4d71464,kỹ sư cầu đường,true,2025-07-28T14:05:43.333695
+6887219a510a35f6d4d71467,chọn câu nói chị ơi bằng tiếng mà có thấy ai coi,false,2025-07-28T14:07:06.942740
+6887233b510a35f6d4d71468,dùng sử dụng dịch vụ với bạn nhé mình cảm ơn,true,2025-07-28T14:14:03.569083
+688723d5510a35f6d4d7146c,kỹ sư thông cống,true,2025-07-28T14:16:37.151587
+688723fa510a35f6d4d7146d,nhân viên thông cống,true,2025-07-28T14:17:14.748137
+68872409510a35f6d4d7146e,nhân viên lập trình,true,2025-07-28T14:17:29.010610
+68872600510a35f6d4d7146f,phẫu thuật không về tôi muốn tuyển nhân viên kinh doanh,true,2025-07-28T14:25:52.229345
+68872746510a35f6d4d71470,cái gì vậy,false,2025-07-28T14:31:18.564679
+688727b0510a35f6d4d71471,không chuyển đi đâu nha,false,2025-07-28T14:33:04.376647
+688727d3510a35f6d4d71472,thực tập sinh kỹ thuật,true,2025-07-28T14:33:39.178703
+68872812510a35f6d4d71473,ở chơi được phòng nhân sự nó không có ở đây ạ em không biết,false,2025-07-28T14:34:42.133388
+68872876510a35f6d4d7147a,thực tập sinh kĩ thuật,true,2025-07-28T14:36:22.306328
+68872886510a35f6d4d7147b,tuyển tester,true,2025-07-28T14:36:38.789791
+68872891510a35f6d4d7147c,tuyển đội tester,true,2025-07-28T14:36:49.124883
+688728be510a35f6d4d7147d,tuyển nhân viên lập trình 2 năm kinh nghiệm,true,2025-07-28T14:37:34.524238
+688728e9510a35f6d4d7147e,nhân viên shopee,true,2025-07-28T14:38:17.241445
+68872a85510a35f6d4d7147f,mình chưa có nhu cầu nhé,false,2025-07-28T14:45:09.412142
+68872bdf510a35f6d4d71480,nếu mình đã từng vị trí kế toán bán hàng có thể lên bạn rất nhiều,true,2025-07-28T14:50:55.839825
+68872e75510a35f6d4d71481,người yêu cầu đăng tuyển dụng lên mạng được,true,2025-07-28T15:01:57.828581
+68872f4a510a35f6d4d71482,chưa có,false,2025-07-28T15:05:30.231124
+688739b38604b92f4cffcfde,trò chơi mình không có nhu cầu của chị,false,2025-07-28T15:49:55.450767
+68873a558604b92f4cffcfdf,xuất kho của bên bạn thì có thế mạnh về tiếng anh là,true,2025-07-28T15:52:37.870591
+68873c608604b92f4cffcfe0,cho em,true,2025-07-28T16:01:20.116565
+68873cf78604b92f4cffcfe1,zalo,true,2025-07-28T16:03:51.323643
+688740772cae5a67673fae6a,du lịch vui lắm,false,2025-07-28T16:18:47.095100
+6887407d2cae5a67673fae6b,du lịch,true,2025-07-28T16:18:53.912784
+688740882cae5a67673fae6c,nhân viên tour du lịch,true,2025-07-28T16:19:04.365302
+6887408f2cae5a67673fae6d,nhân viên du lịch,true,2025-07-28T16:19:11.202476
+688740a42cae5a67673fae6e,gửi cho bố thông tin,true,2025-07-28T16:19:32.600236
+688740a92cae5a67673fae6f,gửi cho tao thông tin,true,2025-07-28T16:19:37.753092
+688742cc2cae5a67673fae70,hiện tại mình không hiểu,false,2025-07-28T16:28:44.088203
+68874b0e2cae5a67673fae71,cảm ơn em cảm ơn em bên em hiện nay không có nhu cầu,false,2025-07-28T17:03:58.947361
+68881fe52cae5a67673fae72,tôi có yêu cầu,true,2025-07-29T08:12:05.766269
+688820042cae5a67673fae73,tôi có yêu đâu,false,2025-07-29T08:12:36.216984
+6888200a2cae5a67673fae74,tôi có yêu cầu đâu,false,2025-07-29T08:12:42.095054
+688823052cae5a67673fae76,hiện tại mình đang cho trẻ như thế nào nhất,true,2025-07-29T08:25:25.908251
+688824b52cae5a67673fae77,hiện tại bên em đã học được cây sử dụng phù hợp và an toàn môi là,true,2025-07-29T08:32:37.522229
+688827f32cae5a67673fae78,chiều em đang bận một chút đi chị có thể gọi cho em sao được,true,2025-07-29T08:46:27.659011
+688828d42cae5a67673fae79,dịch,false,2025-07-29T08:50:12.561484
+68882a8c2cae5a67673fae7a,thực tập sinh kỹ thuật thiết kế đồ hoạ,true,2025-07-29T08:57:32.969670
+68882b202cae5a67673fae7b,tôi muốn tìm thưucsj tập sinh ky thuat,true,2025-07-29T09:00:00.603878
+68882b362cae5a67673fae7c,toi tim bac sy phau thaaut,true,2025-07-29T09:00:22.531420
+68882b5a2cae5a67673fae7d,tim intern ,true,2025-07-29T09:00:58.878258
+68882b5c2cae5a67673fae7e,theo yêu cầu của ứng dụng di truyền,true,2025-07-29T09:01:00.634704
+68882c432cae5a67673fae7f,dấu hiệu mắt kính,false,2025-07-29T09:04:51.224601
+68882d1c2cae5a67673fae80,thực tập sinh kí thuật ,true,2025-07-29T09:08:28.518445
+68882d1d2cae5a67673fae81,thực tập sinh kỹ thuật ,true,2025-07-29T09:08:29.450797
+68882d1e2cae5a67673fae82,thực tập sinh kỹ thuật!!! ,true,2025-07-29T09:08:30.396858
+68882d1f2cae5a67673fae83,developer backend ,true,2025-07-29T09:08:31.344159
+68882d202cae5a67673fae84,developer backend!!! ,true,2025-07-29T09:08:32.411417
+68882d212cae5a67673fae85,DB ,true,2025-07-29T09:08:33.260997
+68882d222cae5a67673fae86,kỹ sư phần mềm ,true,2025-07-29T09:08:34.153323
+68882d232cae5a67673fae87,PM ,true,2025-07-29T09:08:35.170627
+68882d242cae5a67673fae88,kỹ su phần mềm ,true,2025-07-29T09:08:36.209694
+68882d252cae5a67673fae89,nha vienn kinh doanh ,true,2025-07-29T09:08:37.123611
+68882d252cae5a67673fae8a,NVKD ,true,2025-07-29T09:08:37.972335
+68882d272cae5a67673fae8b,nhân viên kinh doanh ,true,2025-07-29T09:08:39.293599
+68882d282cae5a67673fae8c,T ,false,2025-07-29T09:08:40.280448
+68882d292cae5a67673fae8d,telesale ,true,2025-07-29T09:08:41.500630
+68882d362cae5a67673fae8f,chuyen vien ban hàng ,true,2025-07-29T09:08:54.683979
+68882d3e2cae5a67673fae90,chuyên vienn bán hàng ,true,2025-07-29T09:09:02.114186
+68882d3f2cae5a67673fae91,chuyên viên bán hàng!!! ,true,2025-07-29T09:09:03.310484
+68882d402cae5a67673fae92,thực tập sinh marketing ,true,2025-07-29T09:09:04.245127
+68882e182cae5a67673faea6,thực tập sinh marketing!!! ,true,2025-07-29T09:12:40.460539
+68882e192cae5a67673faea7,TTSM ,true,2025-07-29T09:12:41.636714
+68882e1a2cae5a67673faea8,chuyên vienn SEO ,true,2025-07-29T09:12:42.487707
+68882e1b2cae5a67673faea9,chuyên viên SEO!!! ,true,2025-07-29T09:12:43.746871
+68882e1c2cae5a67673faeaa,chuyên viên SEO ,true,2025-07-29T09:12:44.668964
+68882e1d2cae5a67673faeab,content creator ,true,2025-07-29T09:12:45.764528
+68882e1e2cae5a67673faeac,CC ,true,2025-07-29T09:12:46.785262
+68882e202cae5a67673faeae,DH ,true,2025-07-29T09:12:48.609361
+68882e212cae5a67673faeaf,designer đồ họa!!! ,true,2025-07-29T09:12:49.814639
+68882e222cae5a67673faeb0,designer dồ họa ,true,2025-07-29T09:12:50.849035
+68882e232cae5a67673faeb1,thiết kế UI/UX ,true,2025-07-29T09:12:51.876059
+68882e242cae5a67673faeb2,thiet ke UI/UX ,true,2025-07-29T09:12:52.784348
+68882e262cae5a67673faeb4,nhân vien thiet ke quảng cao ,true,2025-07-29T09:12:54.780164
+68882e272cae5a67673faeb5,nhân viên thiết kế quảng cáo ,true,2025-07-29T09:12:55.581837
+68882e282cae5a67673faeb6,NVTQC ,true,2025-07-29T09:12:56.517572
+68882e292cae5a67673faeb7,thực tập sinh nhân sự ,true,2025-07-29T09:12:57.524734
+68882e2a2cae5a67673faeb8,thực tập sinh nhân sự!!! ,true,2025-07-29T09:12:58.492518
+68882e2c2cae5a67673faeba,chuyên viên tuyển dụng ,true,2025-07-29T09:13:00.503146
+68882e2d2cae5a67673faebb,chuyen vien tuyển dụng ,true,2025-07-29T09:13:01.267892
+68882e2e2cae5a67673faebc,chuyên vienn tuyển dụng ,true,2025-07-29T09:13:02.209179
+68882e2f2cae5a67673faebd,hành chính văn phòng ,true,2025-07-29T09:13:03.852919
+68882e302cae5a67673faebe,HCVP ,true,2025-07-29T09:13:04.937879
+68882f272cae5a67673faec0,BA ,true,2025-07-29T09:17:11.331854
+68882f312cae5a67673faec1,toi tim BA ,true,2025-07-29T09:17:21.730060
+68882f4c2cae5a67673faec2,tuyen dung mar keting  ,true,2025-07-29T09:17:48.703372
+68882f582cae5a67673faec3,kết quả,false,2025-07-29T09:18:00.051628
+68882f602cae5a67673faec4,TTS mar keting  ,true,2025-07-29T09:18:08.830881
+68882f6b2cae5a67673faec5,TTSS mar keting  ,true,2025-07-29T09:18:19.754905
+68882f7b2cae5a67673faec6,TTSM  ,true,2025-07-29T09:18:35.035993
+68882f852cae5a67673faec7,TTSMarketing  ,true,2025-07-29T09:18:45.267669
+68882f942cae5a67673faec8,TTSMảketing  ,true,2025-07-29T09:19:00.917409
+68882fca2cae5a67673faeca,o day co ung vien la gi,true,2025-07-29T09:19:54.504799
+68882fd62cae5a67673faecb,o day co ung vien la giao vien khong,true,2025-07-29T09:20:06.698231
+68882ff12cae5a67673faecc,o day co ung vien la nhan vien nhap lieu khong,true,2025-07-29T09:20:33.813207
+688830062cae5a67673faecd,tôi đang tập trung vào công việc gì không ạ,true,2025-07-29T09:20:54.911345
+688830182cae5a67673faece,o day co ung vien la Nhân viên IT khong,true,2025-07-29T09:21:12.760551
+688830242cae5a67673faecf,o day co ung vien la nhan vien IT khong,true,2025-07-29T09:21:24.430592
+688830442cae5a67673faed0,tôi đang muốn tìm nhân viên kinh doanh 2 năm kinh nghiệm,true,2025-07-29T09:21:56.044919
+688830442cae5a67673faed1,HCVP,true,2025-07-29T09:21:56.468995
+6888304f2cae5a67673faed2,HC van phog,true,2025-07-29T09:22:07.451463
+688830552cae5a67673faed3,HC van phong,true,2025-07-29T09:22:13.795601
+688830892cae5a67673faed4,nhan vien nhap lieu,true,2025-07-29T09:23:05.347242
+6888308b2cae5a67673faed5,chưa có yêu cầu chưa có nhu cầu,false,2025-07-29T09:23:07.607339
+688830932cae5a67673faed6,giao vien,true,2025-07-29T09:23:15.384162
+688830ac2cae5a67673faed7,toi muon tim giao vien day tieng anh cap 3 lieu co duoc khong,true,2025-07-29T09:23:40.796268
+688830f42cae5a67673faed8,tuyển dụng miễn phí không em,true,2025-07-29T09:24:52.062621
+688831572cae5a67673faed9,tuyen dung giam sat an toan lđ,true,2025-07-29T09:26:31.997073
+688832772cae5a67673faedb,cảm ơn bạn chưa có như vậy,false,2025-07-29T09:31:19.936648
+688832c52cae5a67673faedc,ngày thành lập,false,2025-07-29T09:32:37.567041
+688832fa2cae5a67673faedd,Giám sát An toàn,true,2025-07-29T09:33:30.719210
+688833012cae5a67673faede,Giám sát An toànlđ,true,2025-07-29T09:33:37.787477
+688833022cae5a67673faedf,nghe những chú có yêu cầu truyện,false,2025-07-29T09:33:38.397829
+6888330d2cae5a67673faee0,Giám sát,true,2025-07-29T09:33:49.764600
+688833152cae5a67673faee1,tổng đài bắc trung hoa,true,2025-07-29T09:33:57.826493
+6888331b2cae5a67673faee2,ATLĐ,true,2025-07-29T09:34:03.698315
+688833292cae5a67673faee3,Kỹ sư ATLĐ,true,2025-07-29T09:34:17.606551
+688833412cae5a67673faee4,Intern BA không cần kinh nghiệm,true,2025-07-29T09:34:41.444854
+6888334a2cae5a67673faee5,BA không cần kinh nghiệm,true,2025-07-29T09:34:50.037139
+688833512cae5a67673faee6,giao vien không cần kinh nghiệm,true,2025-07-29T09:34:57.668891
+688833692cae5a67673faee7,chuyen gia hse,true,2025-07-29T09:35:21.515588
+688833772cae5a67673faee8,chuen gia,true,2025-07-29T09:35:35.428215
+6888337f2cae5a67673faee9,chuyen gia,true,2025-07-29T09:35:43.167314
+6888338c2cae5a67673faeea,chuyen vien,true,2025-07-29T09:35:56.493177
+6888339c2cae5a67673faeec,chuyen gia moi truong,true,2025-07-29T09:36:12.225333
+688833a72cae5a67673faeee,tuyển nhân viên tư vấn,true,2025-07-29T09:36:23.106865
+688833b02cae5a67673faeef,chuyen gia giao duc,true,2025-07-29T09:36:32.636724
+688833cd2cae5a67673faef0,chuyen gia lap dat duong ong nuoc chuyen nghiep,true,2025-07-29T09:37:01.437129
+688833da2cae5a67673faef1, lap dat duong ong nuoc chuyen nghiep,true,2025-07-29T09:37:14.189337
+688833e92cae5a67673faef2, lap dat duong ong nuoc,true,2025-07-29T09:37:29.681551
+688833ec2cae5a67673faef3,viên tư vấn 25 tuổi nghĩa,true,2025-07-29T09:37:32.220653
+688834152cae5a67673faef4,lắp đặt đường ống nước,true,2025-07-29T09:38:13.284001
+6888342b2cae5a67673faef5,NV lắp đặt đường ống nước,true,2025-07-29T09:38:35.123273
+688834392cae5a67673faef6,lao dong,true,2025-07-29T09:38:49.777156
+688834482cae5a67673faef7,lao dong pho thong,true,2025-07-29T09:39:04.077666
+688834512cae5a67673faef8,lao dong chan tay,true,2025-07-29T09:39:13.748944
+688834612cae5a67673faef9,Lđ chân tay,true,2025-07-29T09:39:29.587022
+6888346c2cae5a67673faefa,Lđ pho thong,true,2025-07-29T09:39:40.424386
+688834802cae5a67673faefb,can tim Lđ pho thong khong can kinh nghiem di lam ngay,true,2025-07-29T09:40:00.768198
+6888348d2cae5a67673faefc,can tim Lđ khong can kinh nghiem di lam ngay,true,2025-07-29T09:40:13.102835
+688834972cae5a67673faefd,can tim Lđ di lam ngay,true,2025-07-29T09:40:23.480881
+688834aa2cae5a67673faefe,can tim nv tap vu di lam ngay,true,2025-07-29T09:40:42.344379
+688834e22cae5a67673faeff,can tim Ba di lam ngay,true,2025-07-29T09:41:38.939719
+688834eb2cae5a67673faf00,can tim BA di lam ngay,true,2025-07-29T09:41:47.859596
+688834f32cae5a67673faf01,can tim ba di lam ngay,true,2025-07-29T09:41:55.413261
+6888353e2cae5a67673faf02,CAN TIM BA DI LAM NGAY KHONG CAN KINH NGHIEM,true,2025-07-29T09:43:10.379188
+6888355b2cae5a67673faf03,CAN TIM IT DEVELOPER DI LAM NGAY KHONG CAN KINH NGHIEM,true,2025-07-29T09:43:39.507334
+688835672cae5a67673faf04,CAN TIM PO DI LAM NGAY KHONG CAN KINH NGHIEM,true,2025-07-29T09:43:51.813479
+6888358c2cae5a67673faf05,CẦN TÌM TTS ĐI LÀM NGAY KHÔNG CẦN KINH NGHIỆM,true,2025-07-29T09:44:28.301361
+688835922cae5a67673faf06,CẦN TÌM BA ĐI LÀM NGAY KHÔNG CẦN KINH NGHIỆM,true,2025-07-29T09:44:34.360669
+688835ea2cae5a67673faf07,kế toán công nợ,true,2025-07-29T09:46:02.959614
+688835f52cae5a67673faf08,ke toan,true,2025-07-29T09:46:13.634521
+688835fe2cae5a67673faf09,ke toan cong no,true,2025-07-29T09:46:22.008144
+6888360d2cae5a67673faf0a,toi can ke toan cong no di lam ngay,true,2025-07-29T09:46:37.306833
+688836152cae5a67673faf0b,toi can tim vi tri ke toan cong no di lam ngay,true,2025-07-29T09:46:45.752398
+688836202cae5a67673faf0c,toi can tim vi tri kT cong no di lam ngay,true,2025-07-29T09:46:56.803842
+688836512cae5a67673faf0d,ke toan biet tieng nhat,true,2025-07-29T09:47:45.067806
+6888365c2cae5a67673faf0e,muon tim 6 ke toan biet tieng nhat,true,2025-07-29T09:47:56.939781
+688836632cae5a67673faf0f,muon tim 6 ke toan biet tieng nhat di lam ngay,true,2025-07-29T09:48:03.105078
+688836852cae5a67673faf10,co ung vien la giao vien khong,true,2025-07-29T09:48:37.964495
+688836cb2cae5a67673faf12,UI/UX,true,2025-07-29T09:49:47.557738
+6888374f2cae5a67673faf13,ở đây có ứng viên là nhân viên nhập liệu không,true,2025-07-29T09:51:59.732919
+688837592cae5a67673faf14,tuyển nhân viên năm sinh 2 năm kinh nghiệm,true,2025-07-29T09:52:09.241609
+6888378e2cae5a67673faf15,ở đây có ứng viên là giáo viên không,true,2025-07-29T09:53:02.767092
+688837d62cae5a67673faf16,ở đây có ứng viên là giáo viên dạy không,true,2025-07-29T09:54:14.344310
+688837dd2cae5a67673faf17,ở đây có ứng viên là giáo viên dạy toán không,true,2025-07-29T09:54:21.085503
+6888386f2cae5a67673faf18,gửi cho mình xem bảng giá,true,2025-07-29T09:56:47.252118
+688838912cae5a67673faf19,ở đây có ứng viên là gia sư dạy toán không,true,2025-07-29T09:57:21.196945
+6888389d2cae5a67673faf1a,ở đây có ứng viên là gia sư dạy tiếng anh không,true,2025-07-29T09:57:33.300686
+688838c52cae5a67673faf1b,gia sư dạy tiếng anh,true,2025-07-29T09:58:13.466629
+688838d32cae5a67673faf1c,gia sư dạy tiếng anh là sinh viên sư phạm,true,2025-07-29T09:58:27.308087
+688838e62cae5a67673faf1d,có gia sư dạy tiếng anh là sinh viên sư phạm không,true,2025-07-29T09:58:46.277661
+688839142cae5a67673faf1e,sản xuất,true,2025-07-29T09:59:32.470828
+688839202cae5a67673faf1f,phiên dịch,true,2025-07-29T09:59:44.881086
+688839332cae5a67673faf20,phiên dịch tại nhà máy sản xuất thiết bị y tế ,true,2025-07-29T10:00:03.317311
+688839492cae5a67673faf21,tôi muốn tìm ứng viên cho vị trí phiên dịch tại nhà máy sản xuất thiết bị y tế ,true,2025-07-29T10:00:25.285947
+6888395e2cae5a67673faf22,tiếng trung ,true,2025-07-29T10:00:46.509496
+6888396c2cae5a67673faf23,lao động tiếng trung ,true,2025-07-29T10:01:00.435288
+688839932cae5a67673faf24,chuyên gia giám sát tiếng trung ,true,2025-07-29T10:01:39.022198
+6888399a2cae5a67673faf25,chuyên gia giám sát biết tiếng trung ,true,2025-07-29T10:01:46.542367
+688839ab2cae5a67673faf26,dịch tiếng trung ,true,2025-07-29T10:02:03.668409
+688839c02cae5a67673faf27,người làm dịch tiếng trung ,true,2025-07-29T10:02:24.150500
+688839d12cae5a67673faf28,hỗ trợ dịch ,true,2025-07-29T10:02:41.781285
+688839db2cae5a67673faf29,hỗ trợ dịch tiếng trung,true,2025-07-29T10:02:51.469124
+688839e72cae5a67673faf2a,tuyển dịch tiếng trung,true,2025-07-29T10:03:03.746643
+688839eb2cae5a67673faf2b,mình đang tuyển thủ kho,true,2025-07-29T10:03:07.085855
+688839ff2cae5a67673faf2c,trợ lý tiếng trung,true,2025-07-29T10:03:27.031904
+68883a062cae5a67673faf2d,trợ lý tiếng trung ở hà nội,true,2025-07-29T10:03:34.775189
+68883a1c2cae5a67673faf2e,điều phối,true,2025-07-29T10:03:56.303391
+68883a2c2cae5a67673faf2f,điều phối viên ,true,2025-07-29T10:04:12.231416
+68883a3b2cae5a67673faf30,thu mua ,true,2025-07-29T10:04:27.152371
+68883a522cae5a67673faf31,hiện trường ,true,2025-07-29T10:04:50.251855
+68883a612cae5a67673faf32,phiên dịch hiện trường ,true,2025-07-29T10:05:05.887725
+68883a6c2cae5a67673faf33, dịch hiện trường ,true,2025-07-29T10:05:16.473631
+68883a782cae5a67673faf34, dịch hiện trường tiếng trung,true,2025-07-29T10:05:28.454173
+68883a7e2cae5a67673faf35,tao chưa,false,2025-07-29T10:05:34.582683
+68883a8c2cae5a67673faf36, dịch cabin,true,2025-07-29T10:05:48.418112
+68883aab2cae5a67673faf37, tuyển giáo viên trợ giảng tiếng anh ở hoà bình có thể đi làm ngay,true,2025-07-29T10:06:19.108079
+68883ab52cae5a67673faf38, tuyển giáo viên trợ giảng toán ở hoà bình có thể đi làm ngay,true,2025-07-29T10:06:29.877219
+68883af12cae5a67673faf39, tôi muốn tuyển vào trung tâm giáo dục 2 vị trí giáo viên trợ giảng toán ở hoà bình có thể đi làm ngay,true,2025-07-29T10:07:29.439243
+68883b362cae5a67673faf3a,Graphic designer,true,2025-07-29T10:08:38.778129
+68883b492cae5a67673faf3b,Truyền thông báo chí,true,2025-07-29T10:08:57.938697
+68883b562cae5a67673faf3c,Truyền thông báo chí vừa tốt nghiệp,true,2025-07-29T10:09:10.380655
+68883b652cae5a67673faf3d,nhân viên Truyền thông báo chí vừa tốt nghiệp,true,2025-07-29T10:09:25.318175
+68883b6d2cae5a67673faf3e,sinh viên Truyền thông báo chí vừa tốt nghiệp,true,2025-07-29T10:09:33.933256
+68883b7c2cae5a67673faf3f,phóng viên Truyền thông báo chí vừa tốt nghiệp,true,2025-07-29T10:09:48.445207
+68883b8a2cae5a67673faf40,tôi muốn tìm phóng viên Truyền thông báo chí vừa tốt nghiệp,true,2025-07-29T10:10:02.546544
+68883b942cae5a67673faf41,tôi muốn tìm phóng viên vừa tốt nghiệp Truyền thông báo chí,true,2025-07-29T10:10:12.033472
+68883b982cae5a67673faf42,mình nói chuyện lại thì mình đang không có nhu cầu về tuyển dụng vị trí thì bạn nhé,false,2025-07-29T10:10:16.785784
+68883ba92cae5a67673faf43,tôi muốn tìm phóng viên vừa tốt nghiệp Truyền thông báo chí đi làm ngay,true,2025-07-29T10:10:33.884894
+68883bc52cae5a67673faf44,tôi muốn tìm editor vừa tốt nghiệp Truyền thông báo chí đi làm ngay,true,2025-07-29T10:11:01.139217
+68883bd72cae5a67673faf45,tôi muốn tìm editor vừa tốt nghiệp Truyền thông báo chí đi làm ngay tại công ty hà nội,true,2025-07-29T10:11:19.128506
+68883bf02cae5a67673faf46,tôi muốn tìm vị trí vừa tốt nghiệp Truyền thông báo chí đi làm ngay tại công ty hà nội,true,2025-07-29T10:11:44.318540
+68883bfb2cae5a67673faf47,tôi muốn tìm vị trí i,true,2025-07-29T10:11:55.432378
+68883c072cae5a67673faf48,định vị thương hiệu,true,2025-07-29T10:12:07.937876
+68883c692cae5a67673faf49,định vị thương hiệu brand manager,true,2025-07-29T10:13:45.954220
+68883c7e2cae5a67673faf4a,quản trị thương hiệu ,true,2025-07-29T10:14:06.392217
+68883c8e2cae5a67673faf4b,tìm kiếm ứng viên ứng tuyển vị trí quản trị thương hiệu ,true,2025-07-29T10:14:22.617220
+68883c9d2cae5a67673faf4c,"tìm kiếm ứng viên ứng tuyển vị trí quản trị thương hiệu yêu cầu 4 năm kinh nghiệm, đi làm ngay",true,2025-07-29T10:14:37.112231
+68883cb72cae5a67673faf4d,Sáng tạo nội dung,true,2025-07-29T10:15:03.941722
+68883cc92cae5a67673faf4e,chưa có nhu cầu,false,2025-07-29T10:15:21.016300
+68883ce02cae5a67673faf4f,truyền thông,true,2025-07-29T10:15:44.110703
+68883ce02cae5a67673faf50,tính lắm em ơi,false,2025-07-29T10:15:44.621984
+68883cef2cae5a67673faf51,mảng giáo dục,true,2025-07-29T10:15:59.967877
+68883cfd2cae5a67673faf52,nội dung mảng giáo dục,true,2025-07-29T10:16:13.447372
+68883d0d2cae5a67673faf53,tìm ứng viên cho công việc làm nội dung mảng giáo dục,true,2025-07-29T10:16:29.960049
+68883d102cae5a67673faf54,chị ở bên nào,true,2025-07-29T10:16:32.049655
+68883d192cae5a67673faf55,chị ở bên tuyển dụng nào,true,2025-07-29T10:16:41.313091
+68883d4d2cae5a67673faf56,triển khai,true,2025-07-29T10:17:33.843867
+68883d582cae5a67673faf57,triển khai lắp đặt ,true,2025-07-29T10:17:44.034342
+68883d5f2cae5a67673faf58,triển khai lắp đặt mạng,true,2025-07-29T10:17:51.723008
+68883d712cae5a67673faf59,triển khai lắp đặt đường ống dẫn khí,true,2025-07-29T10:18:09.505505
+68883d822cae5a67673faf5a,triển khai lắp đặt đường ống gas,true,2025-07-29T10:18:26.830559
+68883d922cae5a67673faf5b,triển khai lắp đặt đường ống nước,true,2025-07-29T10:18:42.963732
+68883da12cae5a67673faf5c,tuyển người triển khai lắp đặt đường ống nước,true,2025-07-29T10:18:57.891630
+68883dee2cae5a67673faf5d, có ứng viên phù hợp với vị trí tư vấn bảo hiểm không,true,2025-07-29T10:20:14.264752
+68883e06ade8ce2f0ecb1667, khách hàng cao cấp,true,2025-07-29T10:20:38.381951
+68883e0dade8ce2f0ecb1668,tư vấn khách hàng cao cấp,true,2025-07-29T10:20:45.951859
+68883e17ade8ce2f0ecb1669,hỗ trợ khách hàng cao cấp,true,2025-07-29T10:20:55.018271
+68883e20ade8ce2f0ecb166a,chăm sóc khách hàng cao cấp,true,2025-07-29T10:21:04.025864
+68883e2cade8ce2f0ecb166b,tôi không cần đâu,false,2025-07-29T10:21:16.601489
+68883e37ade8ce2f0ecb166c,hoạch định tài chính,true,2025-07-29T10:21:27.030827
+68883e49ade8ce2f0ecb166d,tôi muốn tuyển nhân viên tư vấn bảo hiểm,true,2025-07-29T10:21:45.619572
+68883e50ade8ce2f0ecb166e,vị trí hoạch định tài chính,true,2025-07-29T10:21:52.716953
+68883e59ade8ce2f0ecb166f,tuyển hoạch định tài chính,true,2025-07-29T10:22:01.381240
+68883e74ade8ce2f0ecb1670,bảo hiểm,true,2025-07-29T10:22:28.630854
+68883e86ade8ce2f0ecb1671,bán bảo hiểm,true,2025-07-29T10:22:46.497969
+68883e9bade8ce2f0ecb1672,sales,true,2025-07-29T10:23:07.953139
+68883ea3ade8ce2f0ecb1673,sales support,true,2025-07-29T10:23:15.829912
+68883ec9ade8ce2f0ecb1674,nhân viên tư vấn bảo hiểm,true,2025-07-29T10:23:53.787736
+68883eefade8ce2f0ecb1675,vận hành máy,true,2025-07-29T10:24:31.140972
+68883ef6ade8ce2f0ecb1676,vận hành máy móc,true,2025-07-29T10:24:38.939254
+68883f17ade8ce2f0ecb1677,tìm ứng viên là nam vận hành máy móc nhiều kinh nghiệm,true,2025-07-29T10:25:11.788371
+68883f19ade8ce2f0ecb1678,em không có nhu cầu gì chị ạ,false,2025-07-29T10:25:13.306378
+68883f28ade8ce2f0ecb1679,tìm ứng viên là nam vận hành máy móc nhiều kinh nghiệm sức khoẻ tốt,true,2025-07-29T10:25:28.336325
+68883f32ade8ce2f0ecb167a,tìm ứng viên là nam vận hành các loại máy móc nhiều kinh nghiệm sức khoẻ tốt,true,2025-07-29T10:25:38.449163
+68883f3bade8ce2f0ecb167b,chị không có nhu cầu em ơi,false,2025-07-29T10:25:47.091342
+68883f40ade8ce2f0ecb167c,bảo trì,true,2025-07-29T10:25:52.426817
+68883f4aade8ce2f0ecb167d,bảo trì thiết bị điện,true,2025-07-29T10:26:02.167331
+68883f73ade8ce2f0ecb167e,công ty samyang cần người vận hành máy,true,2025-07-29T10:26:43.661824
+68883f9eade8ce2f0ecb167f,kỹ thuật viên,true,2025-07-29T10:27:26.310891
+68883fcfade8ce2f0ecb1680,an ninh,true,2025-07-29T10:28:15.186987
+6888400cade8ce2f0ecb1681,công ty cổ phần tìm ứng viên trở thành nhân viên an ninh ,true,2025-07-29T10:29:16.716821
+68884045ade8ce2f0ecb1682,bên chị đang cần đăng tuyển vào đang chuyển tiền miễn phí vận chuyển cho chị,true,2025-07-29T10:30:13.661644
+6888405aade8ce2f0ecb1683,công ty cổ phần tuyển bổ sung 9 bảo vệ,true,2025-07-29T10:30:34.408987
+68884062ade8ce2f0ecb1684,công ty cổ phần tuyển bổ sung 9 bảo vệ và 1 đội trưởng,true,2025-07-29T10:30:42.729612
+68884069ade8ce2f0ecb1685,công ty cổ phần tuyển bổ sung 9 bảo vệ và 1 đội trưởng đi làm ngay,true,2025-07-29T10:30:49.071320
+688840abade8ce2f0ecb1686,chứng từ,true,2025-07-29T10:31:55.195768
+688840cbade8ce2f0ecb1687,ứng viên làm việc chứng từ,true,2025-07-29T10:32:27.144682
+688840e8ade8ce2f0ecb1688,nhân sự chứng từ,true,2025-07-29T10:32:56.979926
+688840f9ade8ce2f0ecb1689,chuyên viên chứng từ,true,2025-07-29T10:33:13.995219
+6888411cade8ce2f0ecb168a,ở đây có ứng viên là chuyên viên chứng từ có 2 năm kinh nghiệm không,true,2025-07-29T10:33:48.687883
+68884137ade8ce2f0ecb168b,ở đây có ứng viên là thực tập sinh báo chí có 2 năm kinh nghiệm không,true,2025-07-29T10:34:15.342667
+68884143ade8ce2f0ecb168c,ở đây có ứng viên là sinh viên báo chí có 2 năm kinh nghiệm không,true,2025-07-29T10:34:27.943033
+6888415dade8ce2f0ecb168d,tổng đài,true,2025-07-29T10:34:53.029994
+6888416bade8ce2f0ecb168e,nhắc nợ,false,2025-07-29T10:35:07.218058
+6888418bade8ce2f0ecb168f,tổng đài viên nhắc nợ,true,2025-07-29T10:35:39.185296
+688841c8ade8ce2f0ecb1690,vận chuyển,true,2025-07-29T10:36:40.501989
+688841d4ade8ce2f0ecb1691,thức ăn chăn nuôi,true,2025-07-29T10:36:52.729880
+688841f3ade8ce2f0ecb1692,chế biến thức ăn chăn nuôi,true,2025-07-29T10:37:23.095292
+688841fcade8ce2f0ecb1693,sản xuất thức ăn chăn nuôi,true,2025-07-29T10:37:32.929210
+68884209ade8ce2f0ecb1694,kiểm soát thức ăn chăn nuôi,true,2025-07-29T10:37:45.022261
+68884217ade8ce2f0ecb1695,kiểm tra chất lượng thức ăn chăn nuôi,true,2025-07-29T10:37:59.269991
+68884221ade8ce2f0ecb1696,kiểm soát chất lượng thức ăn chăn nuôi,true,2025-07-29T10:38:09.505135
+68884263ade8ce2f0ecb1698,trang trại bò sữa,true,2025-07-29T10:39:15.869272
+68884269ade8ce2f0ecb1699,quản lý trang trại bò sữa,true,2025-07-29T10:39:21.915602
+68884273ade8ce2f0ecb169a,giám sát trang trại bò sữa,true,2025-07-29T10:39:31.352757
+68884287ade8ce2f0ecb169b,nhân viên kỹ thuật bò sữa,true,2025-07-29T10:39:51.350889
+688842a3ade8ce2f0ecb169c,bác sĩ thú y chuyên về bò,true,2025-07-29T10:40:19.974896
+688842aeade8ce2f0ecb169d,vui đến 4:30 từ thứ 2 đến thứ 6 vui lòng quay số máy lẻ người cần gặp hoặc nhấn phím không để được hỗ trợ thêm xin cảm ơn thank you for calling from an international joint stock company,false,2025-07-29T10:40:30.854841
+688842b5ade8ce2f0ecb169e,trợ lý bác sĩ thú y chuyên về bò 2 năm kinh nghiệm,true,2025-07-29T10:40:37.721270
+688842c6ade8ce2f0ecb169f,ứng viên là trợ lý bác sĩ thú y chuyên về bò 2 năm kinh nghiệm,true,2025-07-29T10:40:54.436612
+688842ebade8ce2f0ecb16a0,biên kịch,true,2025-07-29T10:41:31.575008
+688842fcade8ce2f0ecb16a1,làm video ngắn,true,2025-07-29T10:41:48.796468
+68884309ade8ce2f0ecb16a2,làm video tiktok,true,2025-07-29T10:42:01.296574
+6888431cade8ce2f0ecb16a4,quay video ngắn,true,2025-07-29T10:42:20.862416
+68884324ade8ce2f0ecb16a5,quay video ngắn quảng cáo,true,2025-07-29T10:42:28.145062
+68884333ade8ce2f0ecb16a6,quay video quảng cáo,true,2025-07-29T10:42:43.472281
+68884387ade8ce2f0ecb16a7,phát triển,true,2025-07-29T10:44:07.548269
+6888438fade8ce2f0ecb16a8,phát triển đối tác ,true,2025-07-29T10:44:15.166769
+68884398ade8ce2f0ecb16a9,phát triển đối tác tài chính,true,2025-07-29T10:44:24.258756
+688843a9ade8ce2f0ecb16aa,tìm phát triển đối tác ,true,2025-07-29T10:44:41.919584
+688843b6ade8ce2f0ecb16ab,tìm chuyên gia phát triển đối tác ,true,2025-07-29T10:44:54.401328
+688843dbade8ce2f0ecb16ac,để vương không cần hỗ trợ gì cho trẻ,false,2025-07-29T10:45:31.011982
+688843f9ade8ce2f0ecb16ad,tìm UV tốt nghiệp ngành hoá học ,true,2025-07-29T10:46:01.451508
+68884406ade8ce2f0ecb16ae,tìm ứng viên ngành hoá học ,true,2025-07-29T10:46:14.759113
+68884435ade8ce2f0ecb16af,chế tạo máy ,true,2025-07-29T10:47:01.007229
+68884443ade8ce2f0ecb16b0,lĩnh vực ,false,2025-07-29T10:47:15.175501
+6888444aade8ce2f0ecb16b1,lĩnh vực nhôm kính ,true,2025-07-29T10:47:22.635884
+6888445eade8ce2f0ecb16b2,thi công công trình ,true,2025-07-29T10:47:42.258333
+6888446cade8ce2f0ecb16b3,tổ trưởng thi công công trình ,true,2025-07-29T10:47:56.375873
+68884476ade8ce2f0ecb16b4,cái gì chị,false,2025-07-29T10:48:06.653831
+6888447fade8ce2f0ecb16b5,bảo dưỡng ,true,2025-07-29T10:48:15.762576
+68884487ade8ce2f0ecb16b6,bảo dưỡng thiết bị ,true,2025-07-29T10:48:23.021757
+68884494ade8ce2f0ecb16b7,bảo dưỡng trang thiết bị ,true,2025-07-29T10:48:36.443767
+688844a3ade8ce2f0ecb16b8,bảo dưỡng trang thiết bị máy móc,true,2025-07-29T10:48:51.643413
+688844b4ade8ce2f0ecb16b9,kĩ sư bảo dưỡng trang thiết bị máy móc,true,2025-07-29T10:49:08.047956
+688844c3ade8ce2f0ecb16ba, bảo dưỡng trang thiết bị máy móc,true,2025-07-29T10:49:23.359335
+688844d9ade8ce2f0ecb16bb,triển khai dự án,true,2025-07-29T10:49:45.580400
+68884506ade8ce2f0ecb16bc,vận hành,true,2025-07-29T10:50:30.112209
+68884516ade8ce2f0ecb16bd,vận hành trang thiết bị,true,2025-07-29T10:50:46.514829
+6888452aade8ce2f0ecb16be,máy cắt CNC,true,2025-07-29T10:51:06.095157
+68884533ade8ce2f0ecb16bf,bảo dưỡng máy cắt CNC,true,2025-07-29T10:51:15.209687
+6888453cade8ce2f0ecb16c0,lắp đặt máy cắt CNC,true,2025-07-29T10:51:24.721723
+68884550ade8ce2f0ecb16c1,lắp đặt tủ bảng điện,true,2025-07-29T10:51:44.187277
+6888455eade8ce2f0ecb16c2,thợ lắp đặt,true,2025-07-29T10:51:58.691823
+68884565ade8ce2f0ecb16c3,thợ lắp ráp ,true,2025-07-29T10:52:05.768166
+6888456cade8ce2f0ecb16c4,thợ ,true,2025-07-29T10:52:12.348455
+688845b3ade8ce2f0ecb16c5,{{text}} ,false,2025-07-29T10:53:23.600459
+688845d0ade8ce2f0ecb16c9,báo giá ,true,2025-07-29T10:53:52.190282
+688845d6ade8ce2f0ecb16ca,báo giá dự toán ,true,2025-07-29T10:53:58.519644
+68884609ade8ce2f0ecb16cb,bảo dưỡng,true,2025-07-29T10:54:49.442440
+68884628ade8ce2f0ecb16cc,điều hành,true,2025-07-29T10:55:20.285572
+6888463dade8ce2f0ecb16cd,tour du lịch,true,2025-07-29T10:55:41.246231
+68884649ade8ce2f0ecb16ce,bán tour du lịch,true,2025-07-29T10:55:53.268609
+6888465eade8ce2f0ecb16cf,kinh doanh tour du lịch,true,2025-07-29T10:56:14.993454
+6888466bade8ce2f0ecb16d0,điều hành tour du lịch,true,2025-07-29T10:56:27.920580
+68884687ade8ce2f0ecb16d1,ứng dụng du lịch,true,2025-07-29T10:56:55.550232
+6888468fade8ce2f0ecb16d2,làm ứng dụng du lịch,true,2025-07-29T10:57:03.044331
+68884699ade8ce2f0ecb16d3,xây dựng ứng dụng du lịch,true,2025-07-29T10:57:13.381642
+688846c0ade8ce2f0ecb16d4,senior tour operator,true,2025-07-29T10:57:52.965622
+688846dcade8ce2f0ecb16d5,xử lý,true,2025-07-29T10:58:20.095367
+688846e2ade8ce2f0ecb16d6,xử lý hồ sơ,true,2025-07-29T10:58:26.230800
+688846ecade8ce2f0ecb16d7,xử lý hồ sơ du lịch,true,2025-07-29T10:58:36.211085
+6888470fade8ce2f0ecb16d8,revenue manager,true,2025-07-29T10:59:11.582406
+68884721ade8ce2f0ecb16d9,lễ tân,true,2025-07-29T10:59:29.898152
+68884734ade8ce2f0ecb16da,Đặt lịch hẹn,true,2025-07-29T10:59:48.213873
+68884745ade8ce2f0ecb16db,Đặt lịch hẹn khách sạn nhà hàng,true,2025-07-29T11:00:05.699705
+6888476aade8ce2f0ecb16dc,gọi ít thôi hôm qua được gọi nhiều đi,false,2025-07-29T11:00:42.782442
+68884778ade8ce2f0ecb16dd,bạn là robot à,false,2025-07-29T11:00:56.229261
+6888479aade8ce2f0ecb16de,Trắc đạc,true,2025-07-29T11:01:30.571795
+688847aaade8ce2f0ecb16df,chỉ huy,true,2025-07-29T11:01:46.653287
+688847b6ade8ce2f0ecb16e0,chỉ huy công trường,true,2025-07-29T11:01:58.817000
+688847deade8ce2f0ecb16e1,May chăn ga,true,2025-07-29T11:02:38.882619
+688847f0ade8ce2f0ecb16e2,thợ may chăn ga ,true,2025-07-29T11:02:56.628250
+688847fbade8ce2f0ecb16e3,tìm người may chăn ga ,true,2025-07-29T11:03:07.683244
+68884811ade8ce2f0ecb16e4,"thợ may chăn ga khéo tay, chăm chỉ ",true,2025-07-29T11:03:29.080126
+6888481dade8ce2f0ecb16e5,"công nhân may chăn ga khéo tay, chăm chỉ ",true,2025-07-29T11:03:41.447266
+6888485eade8ce2f0ecb16e6,ngành may mặc,true,2025-07-29T11:04:46.444065
+68884874ade8ce2f0ecb16e7,sản phẩm may,true,2025-07-29T11:05:08.088396
+68884881ade8ce2f0ecb16e8,kiểm tra chất lượng sản phẩm may,true,2025-07-29T11:05:21.541261
+688848aaade8ce2f0ecb16e9,kiểm tra chất lượng sản xuất sản phẩm may,true,2025-07-29T11:06:02.778478
+688848b2ade8ce2f0ecb16ea,kiểm tra chất lượng sản xuất sản phẩm may mặc,true,2025-07-29T11:06:10.821132
+688848bbade8ce2f0ecb16eb,kiểm tra chất lượng sản phẩm may mặc,true,2025-07-29T11:06:19.079656
+688848d1ade8ce2f0ecb16ec,kiểm tra sản xuất sản phẩm may mặc,true,2025-07-29T11:06:41.481318
+688848deade8ce2f0ecb16ed,quản lý chất lượng sản phẩm may mặc,true,2025-07-29T11:06:54.702296
+688848eaade8ce2f0ecb16ee,chuyền may,true,2025-07-29T11:07:06.813984
+688848f5ade8ce2f0ecb16ef,kỹ thuật chuyền may,true,2025-07-29T11:07:17.159471
+6888491cade8ce2f0ecb16f0,chị không sử dụng em ạ,false,2025-07-29T11:07:56.107918
+68884922ade8ce2f0ecb16f1,giám sát xưởng may,true,2025-07-29T11:08:02.858977
+68884931ade8ce2f0ecb16f2,kiểm hàng may mặc,true,2025-07-29T11:08:17.595416
+68884939ade8ce2f0ecb16f3,kiểm hàng ,true,2025-07-29T11:08:25.428637
+6888493eade8ce2f0ecb16f4,cái gì đấy,false,2025-07-29T11:08:30.717424
+68884943ade8ce2f0ecb16f5,kiểm hàng xưởng may,true,2025-07-29T11:08:35.446286
+6888494cade8ce2f0ecb16f6,kiểm hàng quàn áo,true,2025-07-29T11:08:44.974443
+68884956ade8ce2f0ecb16f7,kiểm hàng giày dép,true,2025-07-29T11:08:54.237646
+68884972ade8ce2f0ecb16f8,kiểm hàng giày dép không cần kinh nghiệm,true,2025-07-29T11:09:22.583214
+68884988ade8ce2f0ecb16f9,kiểm hàng may mẫu,true,2025-07-29T11:09:44.165192
+688849a1ade8ce2f0ecb16fa,trưởng,true,2025-07-29T11:10:09.862863
+688849aaade8ce2f0ecb16fb,chuyền trưởng,true,2025-07-29T11:10:18.142790
+688849c0ade8ce2f0ecb16fc,chuyền trưởng chuyền may nhà máy may pungkook bến tre,true,2025-07-29T11:10:40.492997
+688849d9ade8ce2f0ecb16fd,Dệt nhuộm phòng,true,2025-07-29T11:11:05.143298
+688849e4ade8ce2f0ecb16fe,biết tiếng Trung,true,2025-07-29T11:11:16.900382
+688849faade8ce2f0ecb16ff,kiểm tra chất lượng hàng biết tiếng Trung,true,2025-07-29T11:11:38.089519
+68884a08ade8ce2f0ecb1700,kiểm tra chất lượng hàng may mặc biết tiếng Trung,true,2025-07-29T11:11:52.235950
+68884a12ade8ce2f0ecb1701,kiểm tra chất lượng hàng quần áo biết tiếng Trung,true,2025-07-29T11:12:02.783393
+68884a51ade8ce2f0ecb1702,Tiếp thực,true,2025-07-29T11:13:05.180655
+68884a5cade8ce2f0ecb1703,"Tiếp thực, quầy bar",true,2025-07-29T11:13:16.279375
+68884a74ade8ce2f0ecb1704,có được không,true,2025-07-29T11:13:40.667632
+68884ab0ade8ce2f0ecb1705,tiếp tân ,true,2025-07-29T11:14:40.726069
+68884abfade8ce2f0ecb1706,bồi bàn,true,2025-07-29T11:14:55.935329
+68884ac7ade8ce2f0ecb1707,bồi bàn phục vụ,true,2025-07-29T11:15:03.489033
+68884adaade8ce2f0ecb1708,phục vụ quầy bar,true,2025-07-29T11:15:22.986964
+68884aefade8ce2f0ecb1709,Trưởng quầy,true,2025-07-29T11:15:43.637765
+68884af0ade8ce2f0ecb170a,em chưa có nhu cầu nhất,false,2025-07-29T11:15:44.724224
+68884afbade8ce2f0ecb170b,Pha chế,true,2025-07-29T11:15:55.579820
+68884b09ade8ce2f0ecb170c,Pha chế rượu chuyên nghiệp 2 năm kinh nghiệm,true,2025-07-29T11:16:09.905844
+68884b0eade8ce2f0ecb170d,phim phần 2,false,2025-07-29T11:16:14.761416
+68884b1aade8ce2f0ecb170e,bếp phó,true,2025-07-29T11:16:26.534941
+68884b24ade8ce2f0ecb170f,bếp chính nhà hàng,true,2025-07-29T11:16:36.149779
+68884b45ade8ce2f0ecb1710,Xử lý khiếu nại,true,2025-07-29T11:17:09.699444
+68884b59ade8ce2f0ecb1711,dịch vụ toà nhà,true,2025-07-29T11:17:29.069868
+68884b68ade8ce2f0ecb1712,thu ngân,true,2025-07-29T11:17:44.152584
+68884b78ade8ce2f0ecb1713,thu cước,true,2025-07-29T11:18:00.553717
+68884b7eade8ce2f0ecb1714,thu cước dịch vụ,true,2025-07-29T11:18:06.331505
+68884b84ade8ce2f0ecb1715,em không cần cảm ơn nhé,false,2025-07-29T11:18:12.123849
+68884b86ade8ce2f0ecb1716,thu cước mạng,true,2025-07-29T11:18:14.706301
+68884ba5ade8ce2f0ecb1717,lễ tân phòng gym,true,2025-07-29T11:18:45.353526
+68884bb1ade8ce2f0ecb1718,tạp vụ phòng gym,true,2025-07-29T11:18:57.233387
+68884bbcade8ce2f0ecb1719,tư vấn,true,2025-07-29T11:19:08.748361
+68884bc6ade8ce2f0ecb171a,tư vấn gói cước,true,2025-07-29T11:19:18.631504
+68884bceade8ce2f0ecb171b,bấm số vòng tuần hoàn bấm kín không để được hỗ trợ để gặp bộ phận bán hàng online bấm 10 một bộ phận chăm sóc khách hàng bấm 102 với bộ phận marketing hoặc kinh doanh bấm 103 tình cảm ơn,false,2025-07-29T11:19:26.117965
+68884bceade8ce2f0ecb171c,tư vấn gói cước viettel,true,2025-07-29T11:19:26.205056
+68884bd1ade8ce2f0ecb171d,em không làm hết rồi chị ạ,false,2025-07-29T11:19:29.077510
+68884be0ade8ce2f0ecb171e,tư vấn dịch vụ viettel,true,2025-07-29T11:19:44.775742
+68884c03ade8ce2f0ecb171f,phục vụ nhà hàng tại hà nội khoe mạnh hoạt bát,true,2025-07-29T11:20:19.718981
+68884cd3ade8ce2f0ecb1720,vệ sinh ,true,2025-07-29T11:23:47.779671
+68884cdeade8ce2f0ecb1721,vệ sinh nhà ở,true,2025-07-29T11:23:58.811159
+68884cf7ade8ce2f0ecb1722,tạp vụ vệ sinh nhà ở,true,2025-07-29T11:24:23.018700
+68884d05ade8ce2f0ecb1723,vệ sinh bể bơi,true,2025-07-29T11:24:37.092000
+68884d0bade8ce2f0ecb1724,cái gì cái gì đấy thôi không đó hả,false,2025-07-29T11:24:43.076969
+68884d2dade8ce2f0ecb1725,spa,true,2025-07-29T11:25:17.192857
+68884d46ade8ce2f0ecb1726,chăm sóc da,true,2025-07-29T11:25:42.187655
+68884d4dade8ce2f0ecb1727,chăm sóc da tại spa,true,2025-07-29T11:25:49.183003
+68884d57ade8ce2f0ecb1728,chăm sóc da ở spa,true,2025-07-29T11:25:59.570194
+68884d60ade8ce2f0ecb1729,chăm sóc da spa ,true,2025-07-29T11:26:08.083954
+68884d70ade8ce2f0ecb172a,đặt vé,true,2025-07-29T11:26:24.158160
+68884d76ade8ce2f0ecb172b,đặt vé tàu xe,true,2025-07-29T11:26:30.142000
+68884d85ade8ce2f0ecb172c,đặt vé máy bay,true,2025-07-29T11:26:45.446207
+68884da0ade8ce2f0ecb172d,người đặt vé máy bay,true,2025-07-29T11:27:12.327890
+68884dabade8ce2f0ecb172e,nhân viên đặt vé máy bay,true,2025-07-29T11:27:23.276724
+68884dbdade8ce2f0ecb172f,nghiệp vụ,true,2025-07-29T11:27:41.148461
+68884dc5ade8ce2f0ecb1730,nghiệp vụ tiếng trung,true,2025-07-29T11:27:49.526871
+68884de2ade8ce2f0ecb1731,Tạp vụ biết ngoại ngữ,true,2025-07-29T11:28:18.938942
+68884deeade8ce2f0ecb1732,Giúp việc,true,2025-07-29T11:28:30.151598
+68884dfeade8ce2f0ecb1733,Giúp việc nhà,true,2025-07-29T11:28:46.090879
+68884e1bade8ce2f0ecb1734,phục vụ căn tin,true,2025-07-29T11:29:15.145936
+68884e2bade8ce2f0ecb1735,chạy bàn căn tin,true,2025-07-29T11:29:31.597164
+68884e3fade8ce2f0ecb1736,rửa xe,true,2025-07-29T11:29:51.217121
+68884e64ade8ce2f0ecb1737,cộng tác viên dọn dẹp theo giờ,true,2025-07-29T11:30:28.808086
+68884e7fade8ce2f0ecb1738,customer experience agent,true,2025-07-29T11:30:55.289831
+68884ea8ade8ce2f0ecb1739,Trực page,true,2025-07-29T11:31:36.090420
+68884eaeade8ce2f0ecb173a,Trực page online,true,2025-07-29T11:31:42.571107
+68884edcade8ce2f0ecb173b,kinh doanh phần mềm,true,2025-07-29T11:32:28.571099
+68884ee8ade8ce2f0ecb173c,vận hành ,true,2025-07-29T11:32:40.633400
+68884ef2ade8ce2f0ecb173d,tổ chức,true,2025-07-29T11:32:50.304972
+68884ef8ade8ce2f0ecb173e,tổ chức sự kiện,true,2025-07-29T11:32:56.251758
+68884f10ade8ce2f0ecb173f,đại diện ,true,2025-07-29T11:33:20.670481
+68884f16ade8ce2f0ecb1740,đại diện kinh doanh,true,2025-07-29T11:33:26.837820
+68884f62ade8ce2f0ecb1741,streamer game,true,2025-07-29T11:34:42.517662
+68884f72ade8ce2f0ecb1742,idol ,false,2025-07-29T11:34:58.874054
+68884f79ade8ce2f0ecb1743,idol tiktok ,true,2025-07-29T11:35:05.541892
+68884f91ade8ce2f0ecb1744,cộng tác viên,true,2025-07-29T11:35:29.372854
+68884f9cade8ce2f0ecb1745,dán nhãn hình ảnh,false,2025-07-29T11:35:40.865497
+68884fe8ade8ce2f0ecb1746,trắc địa,true,2025-07-29T11:36:56.059985
+68884fffade8ce2f0ecb1748,hạ tầng giao thông,true,2025-07-29T11:37:19.779422
+68885006ade8ce2f0ecb1749,hạ tầng,true,2025-07-29T11:37:26.790652
+68885016ade8ce2f0ecb174a,hồ sơ thanh toán,true,2025-07-29T11:37:42.960314
+68885021ade8ce2f0ecb174b,Xử lý hồ sơ thanh toán,true,2025-07-29T11:37:53.674500
+68885035ade8ce2f0ecb174c,cầu đường,true,2025-07-29T11:38:13.730723
+68885044ade8ce2f0ecb174d,xây dựng cầu đường,true,2025-07-29T11:38:28.902482
+68885054ade8ce2f0ecb174e,kiểm tra chất lượng cầu đường,true,2025-07-29T11:38:44.714522
+6888505eade8ce2f0ecb174f,kiểm tra chất lượng thi công cầu đường,false,2025-07-29T11:38:54.698567
+68885091ade8ce2f0ecb1750,bảo trì điện dân dụng,true,2025-07-29T11:39:45.084313
+688850b1ade8ce2f0ecb1751,ielts,false,2025-07-29T11:40:17.759743
+688850b9ade8ce2f0ecb1752,giáo viên ielts,true,2025-07-29T11:40:25.055833
+688850c3ade8ce2f0ecb1753,trợ giảng ielts,true,2025-07-29T11:40:35.594572
+688850caade8ce2f0ecb1754,gia sư ielts,true,2025-07-29T11:40:42.330838
+688850d5ade8ce2f0ecb1755,gia sư trung tâm ielts,true,2025-07-29T11:40:53.705583
+688850fcade8ce2f0ecb1756, giáo viên trung tâm ielts,true,2025-07-29T11:41:32.747740
+6888511fade8ce2f0ecb1757, dạy,false,2025-07-29T11:42:07.682578
+68885125ade8ce2f0ecb1758, dạy tiếng anh,true,2025-07-29T11:42:13.381939
+6888512dade8ce2f0ecb1759, dạy toán ,false,2025-07-29T11:42:21.124465
+68885133ade8ce2f0ecb175a, dạy toán tiểu học,true,2025-07-29T11:42:27.704537
+6888513dade8ce2f0ecb175b, dạy toán cấp 3,true,2025-07-29T11:42:37.359942
+68885147ade8ce2f0ecb175c, dạy toán ôn thi đại học,false,2025-07-29T11:42:47.571104
+6888515cade8ce2f0ecb175d, dạy tiếng anh ôn thi đại học,false,2025-07-29T11:43:08.256504
+68885162ade8ce2f0ecb175e, dạy tiếng văn ôn thi đại học,false,2025-07-29T11:43:14.889855
+6888516dade8ce2f0ecb175f, giáo viên dạy tiếng văn ôn thi đại học,true,2025-07-29T11:43:25.717221
+68885174ade8ce2f0ecb1760, gia sư dạy tiếng văn ôn thi đại học,true,2025-07-29T11:43:32.005778
+6888517dade8ce2f0ecb1761,cô giáo dạy tiếng văn ôn thi đại học,true,2025-07-29T11:43:41.577381
+68885183ade8ce2f0ecb1762,cô giáo dạy văn ôn thi đại học,true,2025-07-29T11:43:47.087584
+6888518aade8ce2f0ecb1763,thầy giáo dạy văn ôn thi đại học,true,2025-07-29T11:43:54.869147
+6888519cade8ce2f0ecb1764,Học vụ,false,2025-07-29T11:44:12.302398
+688851c1ade8ce2f0ecb1765,cán bộ,true,2025-07-29T11:44:49.536747
+688851c9ade8ce2f0ecb1766,cán bộ phòng đào tạo,true,2025-07-29T11:44:57.220245
+688851e1ade8ce2f0ecb1767,tuyển sinh,false,2025-07-29T11:45:21.477449
+688851e8ade8ce2f0ecb1768,tuyển sinh du học,false,2025-07-29T11:45:28.229053
+688851f4ade8ce2f0ecb1769,tư vấn tuyển sinh du học,false,2025-07-29T11:45:40.999581
+68885577494a7bdf709a140d,kiểm tra chất lượng,true,2025-07-29T12:00:39.681335
+688869fb35bed50e9a70c1e0,thỉnh giảng,true,2025-07-29T13:28:11.447754
+68886a0a35bed50e9a70c1e1,giáo viên thỉnh giảng,true,2025-07-29T13:28:26.342521
+68886a1835bed50e9a70c1e2,khoá học,false,2025-07-29T13:28:40.211673
+68886a1d35bed50e9a70c1e3,bán khoá học,true,2025-07-29T13:28:45.386423
+68886a2535bed50e9a70c1e4,bán khoá học tiếng anh,true,2025-07-29T13:28:53.875266
+68886a2b35bed50e9a70c1e5,sales khoá học tiếng anh,true,2025-07-29T13:28:59.998263
+68886a5035bed50e9a70c1e7,chuyên viên học vụ,true,2025-07-29T13:29:36.452793
+68886a6535bed50e9a70c1e8,Dạy kỹ năng tin học,true,2025-07-29T13:29:57.014817
+68886a8f35bed50e9a70c1e9,viết content,true,2025-07-29T13:30:39.699967
+68886e8877a677044c59830e,hiện tại mình chưa có nhu cầu,false,2025-07-29T13:47:36.750295
+68886f0377a677044c59830f,alo alo à,false,2025-07-29T13:49:39.116770
+68886f0677a677044c598310,đêm tiễn trên mây,false,2025-07-29T13:49:42.726189
+6888700f77a677044c598311,phản ứng xong rồi,false,2025-07-29T13:54:07.950516
+688870ce77a677044c598312,lời,false,2025-07-29T13:57:18.618324
+6888710a77a677044c598313,em ơi,true,2025-07-29T13:58:18.739762
+688871af77a677044c598314,dạ em không có nhu cầu,false,2025-07-29T14:01:03.354946
+6888723c77a677044c598315,em ơi lên thì tuyến xong rồi thì cảm ơn nhé,true,2025-07-29T14:03:24.769564
+688872bc77a677044c598316,phim truyện dân sự,false,2025-07-29T14:05:32.632362
+688872db77a677044c598317,bên mình chưa có nhu cầu,false,2025-07-29T14:06:03.432500
+688872fa77a677044c598318,không không cần,false,2025-07-29T14:06:34.633202
+688873ae77a677044c598319,ở bước nào,false,2025-07-29T14:09:34.141029
+688873b777a677044c59831a,công ty lừa đảo,false,2025-07-29T14:09:43.256194
+688873f477a677044c59831b,không có nhu cầu nhé,false,2025-07-29T14:10:44.379438
+6888741b77a677044c59831c,đừng gọi cho tôi nữa,false,2025-07-29T14:11:23.417658
+6888747177a677044c59831d,tuyển dụng bán người,false,2025-07-29T14:12:49.253117
+6888748077a677044c598320,tuyển dụng bán nhà,true,2025-07-29T14:13:04.664480
+6888748b77a677044c598321,tuyển dụng bán nội tạng,false,2025-07-29T14:13:15.407084
+6888749677a677044c598322,tuyển dụng bán ma túy,false,2025-07-29T14:13:26.829626
+688874a777a677044c598323,tuyển dụng nhân viên kinh doanh tại Hà nội bán ma túy,false,2025-07-29T14:13:43.581966
+6888769377a677044c598324,khối đồng minh thành ngọc,false,2025-07-29T14:21:55.924017
+6888774177a677044c598325,em không cần,false,2025-07-29T14:24:49.840262
+6888774277a677044c598326,sale,true,2025-07-29T14:24:50.669979
+6888785d77a677044c598327,nhãn cầu,false,2025-07-29T14:29:33.010041
+688879b477a677044c598328,biết mình đang có gì với tuyển dụng làm ở đăng miễn phí sử dụng đường chứ không bạn,true,2025-07-29T14:35:16.802118
+68887be177a677044c598329,nói chuyện xong rồi,false,2025-07-29T14:44:33.469873
+68887d2d77a677044c59832a,có gì gửi ra xăng zalo,true,2025-07-29T14:50:05.748111
+68887eff77a677044c59832b,tiếng anh,true,2025-07-29T14:57:51.469675
+6888820577a677044c59832c,bé không hiểu chuyện,false,2025-07-29T15:10:45.587828
+688886bf77a677044c59832d,vẫn có nhu cầu nhé,true,2025-07-29T15:30:55.481311
+6888892577a677044c59832e,hiện tại chưa có nhu cầu,false,2025-07-29T15:41:09.856661
+68888ab277a677044c59832f,xem có số của chị,true,2025-07-29T15:47:46.519089
+68888b1f77a677044c598330,điều kiện nhắn tin zalo hiện tại đang nghe điện thoại,true,2025-07-29T15:49:35.838159
+68888b3f77a677044c598331,bây giờ không có gì,false,2025-07-29T15:50:07.626752
+68888bdc77a677044c598332,alo nói lại cho mình,true,2025-07-29T15:52:44.297732
+68888c6a77a677044c598333,là chị không cần em ơi,false,2025-07-29T15:55:06.607735
+68888cd677a677044c598334,anh đang bận một chút vì anh nhé,true,2025-07-29T15:56:54.267687
+68888ec977a677044c598335,hello,true,2025-07-29T16:05:13.212068
+68888f3477a677044c598336,để được hỗ trợ,true,2025-07-29T16:07:00.463427
+6888902a77a677044c598337,an ninh tuyển được rồi cảm ơn nhé,false,2025-07-29T16:11:06.102590
+6888926377a677044c598338,vinaphone của nhập khẩu,false,2025-07-29T16:20:35.467862
+6888975577a677044c598339,cái gì đấy nó không cần dùng cái gì nó nhận được cảm ơn nhé,false,2025-07-29T16:41:41.567633
+688972f177a677044c59833a,có bao nhiêu,true,2025-07-30T08:18:41.281700
+6889781277a677044c59833b,tuyển nhân viên kinh doanh của bảo hiểm nhân thọ,true,2025-07-30T08:40:34.996743
+688978a177a677044c59833c,mình đang cần tuyển vị trí sale,true,2025-07-30T08:42:57.755478
+68897f8977a677044c59833d,mình có bạn chăm sóc rồi,false,2025-07-30T09:12:25.872663
+68897fae77a677044c59833e,yêu em cảm ơn nha,false,2025-07-30T09:13:02.262297
+68897fdb77a677044c59833f,nhạc trữ tình cảm ơn,false,2025-07-30T09:13:47.335709
+6889811077a677044c598340,không cần em,false,2025-07-30T09:18:56.200013
+6889829677a677044c598341,bác sĩ hả em,true,2025-07-30T09:25:26.354052
+6889836a77a677044c598342,hoa hậu hoàn vũ,false,2025-07-30T09:28:58.751746
+6889839b77a677044c598343,cách nhận tiền qua zalo nhất thì đóng băng,false,2025-07-30T09:29:47.672478
+6889853e77a677044c598344,dễ ăn quá nhiều rồi,false,2025-07-30T09:36:46.348471
+68898dbf77a677044c598345,hiện tại chị đang đủ người thì cảm ơn nhé như nào mà có nhu cầu cho thấy quan hệ không,false,2025-07-30T10:13:03.587001
+6889913c77a677044c598346,365,true,2025-07-30T10:27:56.415686
+688ac3e577a677044c598347,chị đang ở vị trí nào mà chị không có mua 5 gói em bên mình có hỗ trợ luôn trang miễn phí không em,true,2025-07-31T08:16:21.204894
+688ac4b777a677044c598348,kỹ thuật viên lên bảng ngành y tế,true,2025-07-31T08:19:51.837200
+688ac61b77a677044c598349,shopee hiện tại có bao nhiêu cầu thủ,false,2025-07-31T08:25:47.851242
+688ac8a06f86360ba94bbe50,tôi không muốn yêu cầu chị ơi,false,2025-07-31T08:36:32.299145
+688acd6a6f86360ba94bbe51,us,false,2025-07-31T08:56:58.866942
+688acdc36f86360ba94bbe52,mày điên à,false,2025-07-31T08:58:27.426667
+688acdfd6f86360ba94bbe53,kiểu cơ cấu zing.vn,false,2025-07-31T08:59:25.390721
+688ace256f86360ba94bbe54,127 phòng xuất nhập khẩu 106 phòng thu mua 157 phòng kế toán hoặc nhấn số 0 để được hướng dẫn thêm xin cảm ơn,false,2025-07-31T09:00:05.040027
+688ace596f86360ba94bbe55,cầu lông,false,2025-07-31T09:00:57.886147
+688ad0256f86360ba94bbe56,ai nói à,false,2025-07-31T09:08:37.710122
+688ad0716f86360ba94bbe57,điện thoại vũng tàu,false,2025-07-31T09:09:53.622776
+688ad2306f86360ba94bbe58,anh ngủ rồi nha,false,2025-07-31T09:17:20.083691
+688ad2566f86360ba94bbe59,em ơi anh đang bận nha,false,2025-07-31T09:17:58.763086
+688ad4c16f86360ba94bbe5a,bây giờ chị chưa có nhu cầu em ạ,false,2025-07-31T09:28:17.565348
+688ad5ca6f86360ba94bbe5b,sữa bổ sung,false,2025-07-31T09:32:42.081136
+688ad8c96f86360ba94bbe5c,ca nhạc ca nhạc,false,2025-07-31T09:45:29.410484
+688ad9f06f86360ba94bbe5d,gửi qua zalo đi chị,true,2025-07-31T09:50:24.312751
+688ada456f86360ba94bbe5e,làm gì rồi đúng không vừa sinh một ngày xong rồi em lại đủ,false,2025-07-31T09:51:49.272017
+688ade9c6f86360ba94bbe5f,tắt tivi,false,2025-07-31T10:10:20.642446
+688aded36f86360ba94bbe60,thứ hai được không,true,2025-07-31T10:11:15.499528
+688adfe46f86360ba94bbe61,dạ,true,2025-07-31T10:15:48.976772
+688ae0dd6f86360ba94bbe62,mở facebook hay là người đấy,true,2025-07-31T10:19:57.591765
+688ae20e6f86360ba94bbe63,giờ hiện tại việt nam không bao nhiêu cầu cảm ơn chị ạ,false,2025-07-31T10:25:02.995634
+688ae22f6f86360ba94bbe64,tôi yêu cầu nhiều hơn,true,2025-07-31T10:25:35.901759
+688ae3e26f86360ba94bbe65,giảm cân,false,2025-07-31T10:32:50.140108
+688ae5126f86360ba94bbe66,bệnh gì không có nhu cầu,false,2025-07-31T10:37:54.498185
+688ae5976f86360ba94bbe67,anh có nhu cầu,true,2025-07-31T10:40:07.019187
+688ae60d6f86360ba94bbe68,đặt báo thức cho điện thoại trả sau,false,2025-07-31T10:42:05.503824
+688ae83e6f86360ba94bbe69,bão số 5,false,2025-07-31T10:51:26.122642
+688ae8e86f86360ba94bbe6a,rồi mình không có gì là bạn nhé,false,2025-07-31T10:54:16.863816
+688ae8e96f86360ba94bbe6b,remix,false,2025-07-31T10:54:17.501208
+688ae8f06f86360ba94bbe6c,đang ngồi,false,2025-07-31T10:54:24.677428
+688ae95c6f86360ba94bbe6d,xổ số khánh hòa,false,2025-07-31T10:56:12.487366
+688aed6d6f86360ba94bbe6e,xin vui lòng nhấn phím số nội bộ như sau bộ phận hàng nhập nhấn 143 bộ phận hàng xuất nhấn 162 bộ phận kinh doanh nhân 120 các vấn đề khác xin vượt không được trợ giúp xin cảm ơn,false,2025-07-31T11:13:33.982173
+688aedf46f86360ba94bbe6f,tính tiền,false,2025-07-31T11:15:48.293779
+688aedfd6f86360ba94bbe70,ca khúc anh tuấn cá nhân thôi,false,2025-07-31T11:15:57.253770
+688aee286f86360ba94bbe71,anh chỉ đang tăng tiến,false,2025-07-31T11:16:40.054250
+688aee686f86360ba94bbe72,kể tên chị có tài khoản bên em rồi nhé,false,2025-07-31T11:17:44.366472
+688aee7d6f86360ba94bbe73,anh không cần nói chuyện nhé,false,2025-07-31T11:18:05.579733
+688aeedb6f86360ba94bbe74,điện thoại em có cái cổ trang,false,2025-07-31T11:19:39.482160
+688aeef26f86360ba94bbe75,anh tiến sông em ơi,false,2025-07-31T11:20:02.581165
+688aef4f6f86360ba94bbe76,happy wedding,false,2025-07-31T11:21:35.597025
+688b0ee96f86360ba94bbe77,hiện tại mình chưa có chút câu nhé,false,2025-07-31T13:36:25.304061
+688b15526f86360ba94bbe78,karaoke em ở bên nào,true,2025-07-31T14:03:46.151592
+688b3d726f86360ba94bbe79,giá bên mình như thế nào vậy ạ,true,2025-07-31T16:54:58.192924
+688b3fc66f86360ba94bbe7a,phim tuyển dụng iphone chị cảm ơn chị đang trên này đây mất phí đúng không,true,2025-07-31T17:04:54.067742
+688b40096f86360ba94bbe7b,chị cảm ơn nhé chị chưa có nhu cầu,false,2025-07-31T17:06:01.325897
+688b400e6f86360ba94bbe7c,ai vậy em yêu cầu em cảm ơn chị nhiều nhé,true,2025-07-31T17:06:06.550031
+688b402a6f86360ba94bbe7d,trí tuệ nhân tạo,true,2025-07-31T17:06:34.945980
+688b415f6f86360ba94bbe7e,dạ em có ứng dụng trên mình rồi đó chị,true,2025-07-31T17:11:43.246457
+688b42596f86360ba94bbe7f,anh hát này,false,2025-07-31T17:15:53.819252
+688b42686f86360ba94bbe80,mở minh tuyền,false,2025-07-31T17:16:08.043942
+688c10c96f86360ba94bbe81,em ơi chị làm thơ tuyển kế thư ký vị kế toán,true,2025-08-01T07:56:41.629178
+688c11ee6f86360ba94bbe82,cái gì chị sẽ liên hệ lại,true,2025-08-01T08:01:34.617564
+688c1c216f86360ba94bbe83,mình ở đâu,true,2025-08-01T08:45:05.371627
+688c21376f86360ba94bbe84,tình hình thấy ông nên em có tiền,false,2025-08-01T09:06:47.963021
+688c21c16f86360ba94bbe85,vẽ về ngày vía cho tôi cái gì đấy,false,2025-08-01T09:09:05.180480
+688c22746f86360ba94bbe86,xem tuyển dụng ở công ty nào,true,2025-08-01T09:12:04.268349
+688c2557ecd76697508e55f1,zalo giúp chị thông tin thì hay là cái gì,true,2025-08-01T09:24:23.000507
+688c2acfecd76697508e55f2,tuyển nhân viên kinh doanh tại hà nội,true,2025-08-01T09:47:43.332358
+688c2c465af331a14124692d,kế hoạch một alo,false,2025-08-01T09:53:58.932137
+688c2d395af331a14124692e,đăng bài tuyển dụng,true,2025-08-01T09:58:01.546326
+688c2d635af331a14124692f,giao thông huyện cái gì,false,2025-08-01T09:58:43.608827
+688c2df95af331a141246930,giải thích kết bạn zalo với em được không ạ,true,2025-08-01T10:01:13.552066
+688c2f4988b7a087ff544a08,nằm mơ mình không cần đâu bạn nhé,false,2025-08-01T10:06:49.328301
+688c30e488b7a087ff544a09,em cần sửa một order,true,2025-08-01T10:13:40.271537
+688c317988b7a087ff544a0a,tập 2,false,2025-08-01T10:16:09.668215
+688c31be88b7a087ff544a0b,máy mài,true,2025-08-01T10:17:18.311198
+688c35b988b7a087ff544a0c,cái lồn,false,2025-08-01T10:34:17.358885
+688c35ce88b7a087ff544a0d,thank you for your help,false,2025-08-01T10:34:38.251175
+688c366c88b7a087ff544a0e,cái gì em ơi,false,2025-08-01T10:37:16.140799
+688c37ab88b7a087ff544a0f,mình không phải đâu bạn ơi,false,2025-08-01T10:42:35.063718
+688c37b688b7a087ff544a10,phòng khám nhà mình chỉ đang bận nha,true,2025-08-01T10:42:46.599653
+688c37cd88b7a087ff544a11,em ở bên nào,true,2025-08-01T10:43:09.718511
+688c380f88b7a087ff544a12,kìa bạn,false,2025-08-01T10:44:15.216924
+688c387888b7a087ff544a13,tổng giám đốc trưởng cục từ hội đồng quản trị hay phủ 11 củ quay,false,2025-08-01T10:46:00.873428
+688c38e788b7a087ff544a14,nhạc không cần em cảm ơn nha,false,2025-08-01T10:47:51.382703
+688c39bb88b7a087ff544a15,nếu nhu cầu chuyển đi rồi,true,2025-08-01T10:51:23.294528
+688c39e288b7a087ff544a16,em ơi hiện tại bây giờ chị không có khí chị không có đăng được nữa nha,false,2025-08-01T10:52:02.249867
+688c39ff88b7a087ff544a17,sex,false,2025-08-01T10:52:31.946881
+688c3b6288b7a087ff544a18,cái gì nhỉ,false,2025-08-01T10:58:26.180828
+688c3b7488b7a087ff544a19,tuyển nhân viên kế toán,true,2025-08-01T10:58:44.165153
+688c3bce88b7a087ff544a1a,anh dạy em cái này nó không có,true,2025-08-01T11:00:14.007490
+688c3c0488b7a087ff544a1b,hiển thị bài học kinh nghiệm,true,2025-08-01T11:01:08.325545
+688c3d5a88b7a087ff544a1c,alo xin lỗi anh gọi về nhà mình có việc gì không mà,false,2025-08-01T11:06:50.518734
+688c422988b7a087ff544a1d,anh không có yêu cầu em nhé,false,2025-08-01T11:27:21.345015
+688c425588b7a087ff544a1e,bên em không có nhu cầu lấy chị ạ,false,2025-08-01T11:28:05.441107
+688c42e488b7a087ff544a1f,gì đấy,false,2025-08-01T11:30:28.674714
+688c48e05dd74cb9d582c2b0,cần tuyển 2 bạn không cần kinh nghiệm,true,2025-08-01T11:56:00.648954
+688c5fc45dd74cb9d582c2b1,mình đang tuyển vị trí nhân viên kinh doanh,true,2025-08-01T13:33:40.558076
+688c60175dd74cb9d582c2b2,bạn ở nước nào nhỉ,true,2025-08-01T13:35:03.317648
+688c63785dd74cb9d582c2b3,bạn gọi cho website nào nhỉ,true,2025-08-01T13:49:28.307169
+688c63a55dd74cb9d582c2b4,hài xã hội,false,2025-08-01T13:50:13.811506
+688c63f45dd74cb9d582c2b5,hiện tại thì anh đang cần tìm cái dù cho bếp này cái rồi chọc đít đừng buồn em ơi nghe gì không em,false,2025-08-01T13:51:32.625056
+688c64415dd74cb9d582c2b6,đại từ trung quốc xuất nhập khẩu,true,2025-08-01T13:52:49.626081
+688c64f15dd74cb9d582c2b7,những thức ăn chuyển ứng dụng gì đâu mà,false,2025-08-01T13:55:45.295732
+688c66205dd74cb9d582c2b8,zalo zalo,true,2025-08-01T14:00:48.253677
+688c66715dd74cb9d582c2b9,chiều điện 2.5 làm việc chiều điện thoại cho em đi,true,2025-08-01T14:02:09.156102
+688c66ce5dd74cb9d582c2ba,ai hả,false,2025-08-01T14:03:42.787990
+688c673d5dd74cb9d582c2bb,alo nói gì vậy,false,2025-08-01T14:05:33.825520
+688c67605dd74cb9d582c2bc,tuyển nhân viên kinh doanh pháp năm kinh nghiệm,true,2025-08-01T14:06:08.322167
+688c68e55dd74cb9d582c2bd,bây giờ,false,2025-08-01T14:12:37.074206
+688c69015dd74cb9d582c2be,trò chơi săn bắn,false,2025-08-01T14:13:05.184226
+688c69d95dd74cb9d582c2bf,vọng cổ,false,2025-08-01T14:16:41.591934
+688c6a575dd74cb9d582c2c0,20 tháng 7 năm 2000,false,2025-08-01T14:18:47.339570
+688c6aea5dd74cb9d582c2c1,chuyển vị trí nhân sự,true,2025-08-01T14:21:14.059378
+688c6b015dd74cb9d582c2c2,ăn sáng gần có nhu cầu gì tới em muốn lấy chồng,false,2025-08-01T14:21:37.964880
+688c6b145dd74cb9d582c2c3,không biết chị chuyển được rồi em nhé,false,2025-08-01T14:21:56.308835
+688c6bce5dd74cb9d582c2c4,ninh bình không có nhu cầu lấy bạn nhé,false,2025-08-01T14:25:02.802256
+688c6c7d5dd74cb9d582c2c5,hiện tại bên em đang nói chị,false,2025-08-01T14:27:57.510642
+688c6e1c5dd74cb9d582c2c6,anh không thể gì đâu anh có thể người yêu em,false,2025-08-01T14:34:52.608946
+688c6f5d5dd74cb9d582c2c7,áo lót,false,2025-08-01T14:40:13.616135
+688c6fb75dd74cb9d582c2c8,ai là người nói hay là boss nói vậy,false,2025-08-01T14:41:43.504436
+688c70055dd74cb9d582c2c9,hiện tại em không cần giới trẻ,false,2025-08-01T14:43:01.844687
+688c70bd5dd74cb9d582c2ca,không cần nặn,false,2025-08-01T14:46:05.034334
+688c70c85dd74cb9d582c2cb,công ty trách nhiệm hữu hạn siêu việt nam vui lòng đến số nội bộ hoặc nhấn số 0 để được hỗ trợ,false,2025-08-01T14:46:16.180049
+688c71865dd74cb9d582c2cc,biết mình đi cái gì nhỉ,true,2025-08-01T14:49:26.337064
+688c722b5dd74cb9d582c2cd,tắt đèn máy tính,false,2025-08-01T14:52:11.980830
+688c72fc5dd74cb9d582c2ce,play tuyển kỹ thuật chạy công nhân chăn nuôi,true,2025-08-01T14:55:40.749474
+688c74d35dd74cb9d582c2cf,ứng dụng ghi âm,false,2025-08-01T15:03:31.540833
+688c74e65dd74cb9d582c2d0,ở đâu,true,2025-08-01T15:03:50.310765
+688c752b5dd74cb9d582c2d1,mình không có nhu cầu giao điện cảm ứng,false,2025-08-01T15:04:59.160393
+688c75965dd74cb9d582c2d2,chuyện tình lưu chí vỹ,false,2025-08-01T15:06:46.887282
+688c75f05dd74cb9d582c2d3,tuyển nhân viên kinh doanh 10 năm kinh nghiệm,true,2025-08-01T15:08:16.492088
+688c764c5dd74cb9d582c2d4,miễn phí của,true,2025-08-01T15:09:48.797929
+688c76b45dd74cb9d582c2d5,vincom tuyển nhân viên kinh doanh mới nhất,true,2025-08-01T15:11:32.688105
+688c782a5dd74cb9d582c2d6,mình đang chuyển mình đang cần nhân viên làm làm vật lý trị liệu,true,2025-08-01T15:17:46.091903
+688c7a315dd74cb9d582c2d7,hiện tại cái gì,false,2025-08-01T15:26:25.780526
+688c7a845dd74cb9d582c2d8,anh cần tuyển vị trí giám đốc,true,2025-08-01T15:27:48.979420
+688c7a9b5dd74cb9d582c2d9,mình không bạn ơi mình sử dụng xong rồi,false,2025-08-01T15:28:11.139324
+688c7aa95dd74cb9d582c2da,những vĩ tuyến,false,2025-08-01T15:28:25.669731
+688c7b855dd74cb9d582c2db,kể chuyện một chút,false,2025-08-01T15:32:05.272179
+688c7baf5dd74cb9d582c2dc,giải phóng cần thơ,false,2025-08-01T15:32:47.280142
+688c7bd45dd74cb9d582c2dd,google có nhu cầu đá bạc,false,2025-08-01T15:33:24.900199
+688c7c925dd74cb9d582c2de,không mình cảm ơn mình tuyển xong rồi nhé,false,2025-08-01T15:36:34.461207
+688c7ca85dd74cb9d582c2df,ăn dễ không có nhu cầu mà em cảm ơn,false,2025-08-01T15:36:56.698984
+688c7d8c5dd74cb9d582c2e0,giờ hiện tại thì mơ tưởng người và nghe chuyện em cảm ơn ạ,false,2025-08-01T15:40:44.665836
+688c7e325dd74cb9d582c2e1,giờ hiện tại việt nam công ty hết tiền rồi,false,2025-08-01T15:43:30.319546
+688c7ef95dd74cb9d582c2e2,anh không cần nói chỉ mong,false,2025-08-01T15:46:49.952470
+688c7f155dd74cb9d582c2e3,army cảm ơn nhé mình buồn ngủ,false,2025-08-01T15:47:17.216556
+688c7f755dd74cb9d582c2e4,nhạc không lời,false,2025-08-01T15:48:53.871619
+688c7fe75dd74cb9d582c2e5,anh không có nhu cầu cảm ơn bạn,false,2025-08-01T15:50:47.149145
+688c81685dd74cb9d582c2e6,anh bảo em là xem được chưa mà hỏi cái thùng giấy chứ anh bảo em là xem được chưa khỏi phải đóng dấu,false,2025-08-01T15:57:12.939476
+688c81fc5dd74cb9d582c2e7,mình bên nào,true,2025-08-01T15:59:40.084012
+688c86c95dd74cb9d582c2e8,tại bây giờ em đủ rồi chị ạ,false,2025-08-01T16:20:09.506857
+688c88895dd74cb9d582c2e9,anh anh làm việc với một bản bên em rồi em ơi,false,2025-08-01T16:27:37.768128
+688c89165dd74cb9d582c2ea,và em có nhu cầu đặc biệt,true,2025-08-01T16:29:58.555353
+688c89fe5dd74cb9d582c2eb,em không nói câu gọi,false,2025-08-01T16:33:50.904726
+688c8d9b5dd74cb9d582c2ec,ở bên em hiện tại không tuyển gì thiện,false,2025-08-01T16:49:15.722668
+688c8e3a5dd74cb9d582c2ed,samsung,false,2025-08-01T16:51:54.355072
+688c90f55dd74cb9d582c2ee,cấu trúc câu cảm ơn,false,2025-08-01T17:03:33.503594
+688c91235dd74cb9d582c2ef,anh vẫn còn cảm ơn nha,true,2025-08-01T17:04:19.147961
+688c91645dd74cb9d582c2f0,dịch bên nhau bên nhau,false,2025-08-01T17:05:24.481997
+688c921c5dd74cb9d582c2f1,những dẫn không có nhu cầu đó em cảm ơn chị,false,2025-08-01T17:08:28.405167
+688c92845dd74cb9d582c2f2,người hỗ trợ chỉ đường,false,2025-08-01T17:10:12.921130
+688d5ff95dd74cb9d582c2f3,rồng có,false,2025-08-02T07:46:49.240479
+688d6b9a7058b520c2510cb7,mình muốn tuyển nhân viên kinh doanh tại hà nội,true,2025-08-02T08:36:26.135396
+688d6e9e7058b520c2510cb8,mình muốn tuyển nhân viên nhập liệu,true,2025-08-02T08:49:18.798507
+688d74f37058b520c2510cb9,chuyện không nghe,false,2025-08-02T09:16:19.789218
+688d75277058b520c2510cba,mở cài đặt,false,2025-08-02T09:17:11.462813
+688d75f57058b520c2510cbb,không cần dùng đến,false,2025-08-02T09:20:37.749175
+688d77867058b520c2510cbc,alo alo alo,false,2025-08-02T09:27:18.558209
+688d77f87058b520c2510cbd,facebook,true,2025-08-02T09:29:12.050919
+688d77fe7058b520c2510cbe,ok chị không có nhu cầu đâu cảm ơn,false,2025-08-02T09:29:18.427752
+688d78e87058b520c2510cbf,vẽ lô dễ rồi alo,false,2025-08-02T09:33:12.633783
+688d797c7058b520c2510cc0,là sao chị,false,2025-08-02T09:35:40.439451
+688d7af37058b520c2510cc1,bây giờ việt nam cần tuyển nhân viên kinh doanh mới nhất,true,2025-08-02T09:41:55.295731
+688d7b8e7058b520c2510cc2,rất kỹ đi,false,2025-08-02T09:44:30.377105
+688d7bdf7058b520c2510cc3,mình cần tuyển nhân viên nhập liệu,true,2025-08-02T09:45:51.695386
+688d7ce97058b520c2510cc4,tưởng mình muốn tuyển kỹ sư cơ khí,true,2025-08-02T09:50:17.245254
+688d7d747058b520c2510cc5,mình muốn tuyển kỹ sư điện tử,true,2025-08-02T09:52:36.160718
+688d7e757058b520c2510cc6,thức ăn gì cho có nhu cầu bạn nhé,true,2025-08-02T09:56:53.535393
+688d7f957058b520c2510cc7,mình muốn tuyển nhân viên kinh doanh,true,2025-08-02T10:01:41.949834
+688d819fb25d354f4dd56aed,ai vậy,false,2025-08-02T10:10:23.763167
+688d81cbb25d354f4dd56aee,em không hiểu,false,2025-08-02T10:11:07.691454
+688d8459b25d354f4dd56aef,không có google nha,false,2025-08-02T10:22:01.007193
+688d85b0b25d354f4dd56af0,anh muốn,true,2025-08-02T10:27:44.963965
+688d8631b25d354f4dd56af1,chị đang tuyển nhân viên văn phòng với lời nhân viên nghiệp vụ,true,2025-08-02T10:29:53.422278
+688d878db25d354f4dd56af2,hiện tại về đến 2000 có yêu cầu,true,2025-08-02T10:35:41.986827
+688d8960b25d354f4dd56af3,ứng tuyển trên facebook,true,2025-08-02T10:43:28.316468
+688d89eab25d354f4dd56af4,không cần ngày mai anh tự chuyển được mà,false,2025-08-02T10:45:46.657169
+688d8b42b25d354f4dd56af5,cảm ơn em nhé anh đang tuyển người làm kinh doanh luffy với anh thôi,true,2025-08-02T10:51:30.251640
+688d8badb25d354f4dd56af6,cảm ơn nhé anh đang tìm người tuyển nhân viên kinh doanh về làm với anh thôi,true,2025-08-02T10:53:17.170012
+688d8bb8b25d354f4dd56af7,cảm ơn nhé anh đang tìm người tuyển nhân viên kinh doanh thôi,true,2025-08-02T10:53:28.102694
+68900a661ce616a2ed7ba858,nhóm thông báo gửi,true,2025-08-04T08:18:30.502244
+68900b211ce616a2ed7ba859,vé xe khách bảo hiểm trách nhiệm dân sự vui lòng nhân khiến 4 để được hỗ trợ các vấn đề về dịch vụ giúp việc vui lòng nhấn phím 5 để ghi lại hướng dẫn vui lòng nhấn phím không,false,2025-08-04T08:21:37.505547
+68900b3d1ce616a2ed7ba85a,giá lúa tao nghe,false,2025-08-04T08:22:05.575394
+68900ebe1ce616a2ed7ba85b,quý khách cần tuyển kế toán nội bộ,true,2025-08-04T08:37:02.743339
+68900fbf1ce616a2ed7ba85c,nay em không cần gì đâu mà em,false,2025-08-04T08:41:19.333772
+689010bb1ce616a2ed7ba85d,anh cảm ơn nhé không có nhu cầu đi,false,2025-08-04T08:45:31.054724
+689012b81ce616a2ed7ba85e,anh địt mẹ mày được chưa,false,2025-08-04T08:54:00.671221
+689012e91ce616a2ed7ba85f,em có cách cho chị chanh,false,2025-08-04T08:54:49.971117
+689012eb1ce616a2ed7ba860,ứng dụng gì em,true,2025-08-04T08:54:51.779317
+689013401ce616a2ed7ba861,anh tuyển chủ tịch trẻ em,false,2025-08-04T08:56:16.661867
+689015bf1ce616a2ed7ba862,làm việc lại là bây giờ hiện tại mình không cần tìm thuốc của bạn nữa,false,2025-08-04T09:06:55.316167
+689016a91ce616a2ed7ba863,mình tên nào em,true,2025-08-04T09:10:49.859786
+689017391ce616a2ed7ba864,em,false,2025-08-04T09:13:13.249356
+6890197c1ce616a2ed7ba865,phim,false,2025-08-04T09:22:52.716800
+68901a571ce616a2ed7ba866,money,false,2025-08-04T09:26:31.889812
+68901a6f1ce616a2ed7ba867,nhắn tin zalo hotline hỗ trợ,true,2025-08-04T09:26:55.031434
+68901b071ce616a2ed7ba868,anh không có em cảm ơn em chưa có như không,false,2025-08-04T09:29:27.372146
+68901bec1ce616a2ed7ba869,kho xưởng nhà xưởng nước ở bên đông anh hà nội 21 chuyển một bạn về làm đá làm nước cho mình mà,true,2025-08-04T09:33:16.122485
+68901e231ce616a2ed7ba86a,đi,false,2025-08-04T09:42:43.559467
+6890254377b5befcb3911e83,giờ chị ơi cái chị cứ bận cái gì chị gọi lại,false,2025-08-04T10:13:07.107873
+6890255a77b5befcb3911e84,chuyển cái gì,true,2025-08-04T10:13:30.883069
+689025f377b5befcb3911e85,anh chỉ em đi về quê nhà,false,2025-08-04T10:16:03.259694
+689026b777b5befcb3911e86,iphone,false,2025-08-04T10:19:19.858076
+689027e477b5befcb3911e87,chị ơi,false,2025-08-04T10:24:20.612497
+6890287c77b5befcb3911e88,kể chuyện,false,2025-08-04T10:26:52.404704
+689029c777b5befcb3911e89,tuyển bếp,true,2025-08-04T10:32:23.738508
+68902c1d77b5befcb3911e8a,kí tự tiện em ơi,false,2025-08-04T10:42:21.192107
+68902c5b77b5befcb3911e8b,n gửi ai à,false,2025-08-04T10:43:23.402044
+68902d4677b5befcb3911e8c,thông minh,false,2025-08-04T10:47:18.689261
+6890332377b5befcb3911e8d,để nghe tiếng việt vui lòng nhấn phím cứng,false,2025-08-04T11:12:19.651597
+689033ad77b5befcb3911e8e,em không có nhu cầu của trẻ em cảm ơn chị nha,false,2025-08-04T11:14:37.413773
+689033f177b5befcb3911e8f,alo;AI hay là người vậy;tuyển nhân sự,true,2025-08-04T11:15:45.188721
+689034a977b5befcb3911e90,anh cần tuyển vị trí nghịch con mẹ em,false,2025-08-04T11:18:49.346280
+689034c377b5befcb3911e91,alo em tuyển được cái rồi chị ơi,false,2025-08-04T11:19:15.391654
+6890377277b5befcb3911e92,ninh kiều,false,2025-08-04T11:30:42.741015
+689037a877b5befcb3911e93,cám,false,2025-08-04T11:31:36.980695
+689037fb77b5befcb3911e94,alo alo; mình muốn tuyển nhân viên kinh doanh alo alo alo,true,2025-08-04T11:32:59.963631
+6890386277b5befcb3911e95,dạ em cảm ơn,false,2025-08-04T11:34:42.311454
+689038fc77b5befcb3911e96,hiện tại dĩ an bình dương tuyển dụng,true,2025-08-04T11:37:16.781963
+6890390277b5befcb3911e97,tình yêu lắm chị mình hỗ trợ như nào,true,2025-08-04T11:37:22.235194
+689039a677b5befcb3911e98,bạn bên nào,true,2025-08-04T11:40:06.194978
+689039a977b5befcb3911e99,cái này nhé,false,2025-08-04T11:40:09.230112
+68903a0777b5befcb3911e9a,alo; giám đốc,true,2025-08-04T11:41:43.596782
+689055ee77b5befcb3911e9b,alo alo alo alo alo; alo alo alo alo alo nhân viên thực tập sinh,true,2025-08-04T13:40:46.183899
+6890560e77b5befcb3911e9c,liên quân,false,2025-08-04T13:41:18.717255
+6890563377b5befcb3911e9d,dạ không có những cầu à,false,2025-08-04T13:41:55.939693
+689056d477b5befcb3911e9e,alo alo; tuyển nhân viên kinh doanh,true,2025-08-04T13:44:36.164412
+6890572277b5befcb3911e9f,năm mình đang bận,false,2025-08-04T13:45:54.960315
+6890580677b5befcb3911ea0,mbbank,true,2025-08-04T13:49:42.566971
+6890596d77b5befcb3911ea1,alo; không ạ,false,2025-08-04T13:55:41.017177
+689059a177b5befcb3911ea2,alo;AI hay là người vậy;chị bên nào vậy,true,2025-08-04T13:56:33.549145
+689059a977b5befcb3911ea3,alo;AI hay là người vậy;chị lừa bên nào vậy,false,2025-08-04T13:56:41.495092
+689059af77b5befcb3911ea4,alo;AI hay là người vậy;chị lừa đảo từ bên nào vậy,false,2025-08-04T13:56:47.287177
+689059d177b5befcb3911ea5,alo;AI hay là người vậy;chị lừa đảo từ bên tìm việc à,false,2025-08-04T13:57:21.769328
+689059d777b5befcb3911ea6,alo;AI hay là người vậy;chị lừa đảo từ bên nào à,false,2025-08-04T13:57:27.677555
+689059dc77b5befcb3911ea7,alo;AI hay là người vậy;chị lừa đảo từ bên nào,false,2025-08-04T13:57:32.395921
+68905aaa77b5befcb3911ea8,biết gì đó,true,2025-08-04T14:00:58.052488
+68905ad977b5befcb3911ea9,alo;AI hay là người vậy;chị bên nào,true,2025-08-04T14:01:45.970489
+68905ae177b5befcb3911eaa,alo;AI hay là người vậy;chị bên trang nào,true,2025-08-04T14:01:53.688114
+68905ae777b5befcb3911eab,alo;AI hay là người vậy;chị lừa bên trang nào,false,2025-08-04T14:01:59.285363
+68905aee77b5befcb3911eac,alo;AI hay là người vậy;chị bịp bên trang nào,false,2025-08-04T14:02:06.116469
+68905af477b5befcb3911ead,alo;AI hay là người vậy; bên trang nào,true,2025-08-04T14:02:12.620837
+68905aff77b5befcb3911eae,alo;AI hay là người vậy; bên trang nào đó,true,2025-08-04T14:02:23.661219
+68905b0677b5befcb3911eaf,alo;AI hay là người vậy;bên trang nào đó,true,2025-08-04T14:02:30.752624
+68905b1a77b5befcb3911eb0,alo;AI hay là người vậy;chị lừa đảo từ bên trang nào đó,false,2025-08-04T14:02:50.497777
+68905b2b77b5befcb3911eb2,alo;AI hay là người vậy;chị bên trang nào đó,true,2025-08-04T14:03:07.490251
+68905b4477b5befcb3911eb4,alo;lừa đảo hay thật vậy ạ;chị bên trang nào đó,true,2025-08-04T14:03:32.687505
+68905bc177b5befcb3911eb9,alo;lừa đảo hay ghê;chị bên trang nào đó,false,2025-08-04T14:05:37.638390
+68905bd16e643138ed7e458d,alo;lừa đảo hay thế;chị bên trang nào đó,false,2025-08-04T14:05:53.231247
+68905bd76e643138ed7e458f,alo;lừa đảo hay nhỉ;chị bên trang nào đó,false,2025-08-04T14:05:59.841041
+68905bf2d8f05f5d52866d57,alo;lừa đảo hay nhỉ;chị bịp từ bên trang nào đó,false,2025-08-04T14:06:26.727722
+68905bf7d8f05f5d52866d58,alo;lừa đảo hay nhỉ;chị bịp bên trang nào đó,false,2025-08-04T14:06:31.924789
+68905c0cd8f05f5d52866d59,alo;lừa đảo hay nhỉ; bên trang nào đó,false,2025-08-04T14:06:52.968383
+68905c19d8f05f5d52866d5a,alo;lừa đảo hay thật; bên trang nào đó,false,2025-08-04T14:07:05.285756
+68905c48d8f05f5d52866d5c,alo;lừa đảo không vậy; bên trang nào đó,false,2025-08-04T14:07:52.263785
+68905c591986d2e2e4b9fd3d,alo; chưa có nhu cầu nhé,false,2025-08-04T14:08:09.193717
+68905d141986d2e2e4b9fd3e,không chị,false,2025-08-04T14:11:16.752503
+68905d671986d2e2e4b9fd3f,không cần,false,2025-08-04T14:12:39.207987
+68905d971986d2e2e4b9fd40,chị ơi có mất tiền không vậy chị,true,2025-08-04T14:13:27.367546
+68905dc71986d2e2e4b9fd41,gia đình làng xã hưng yên,false,2025-08-04T14:14:15.502023
+68905e591986d2e2e4b9fd42,alo đây là mất phí gì không em; đang có những cái này có mất phí nhiều,true,2025-08-04T14:16:41.699405
+68905fab1986d2e2e4b9fd43,tạp vụ án tập vụ,false,2025-08-04T14:22:19.887787
+689066361986d2e2e4b9fd44,bàn ủi hả,false,2025-08-04T14:50:14.164434
+689066901986d2e2e4b9fd45,em tối chị ơi,true,2025-08-04T14:51:44.391825
+689068641986d2e2e4b9fd46,dạ không em không còn như cậu ạ,false,2025-08-04T14:59:32.717238
+689069481986d2e2e4b9fd47,đang cần tuyển lái xe tải bằng c trở lên,true,2025-08-04T15:03:20.496769
+68906b841986d2e2e4b9fd48,alo alo; chỉnh vị trí dầm là sao,false,2025-08-04T15:12:52.448325
+68906c111986d2e2e4b9fd49,đàn ông không chị em đang bận lắm em không có tiền đi làm mướn,false,2025-08-04T15:15:13.350232
+68906c291986d2e2e4b9fd4a,anh cần chuyển vị trí giám đốc,true,2025-08-04T15:15:37.174354
+68906cc21986d2e2e4b9fd4b,cái gì nhỉ; chị ơi,false,2025-08-04T15:18:10.014801
+68906d4d1986d2e2e4b9fd4c,nhà thuốc minh tân cổ máy lạnh,true,2025-08-04T15:20:29.598956
+68906ea059bdf2774b1ff5e3,alo;AI hay là người vậy;chị bên trang nào đó alo alo,true,2025-08-04T15:26:08.974643
+6890726659bdf2774b1ff5e4,chị có biết gì đâu em,false,2025-08-04T15:42:14.279490
+6890751c59bdf2774b1ff5e5,how to thời tiết tiếng anh,false,2025-08-04T15:53:48.879242
+6890757d59bdf2774b1ff5e6,em có liên hệ hỗ trợ,true,2025-08-04T15:55:25.695914
+689076f259bdf2774b1ff5e7,bạn có gửi các thông tin vào mẫu đăng ký với mình nhé,true,2025-08-04T16:01:38.129834
+6890770c59bdf2774b1ff5e8,chị đang có việc rồi nha em,false,2025-08-04T16:02:04.388752
+689077ef59bdf2774b1ff5e9,điện máy nhân sự nha chị,true,2025-08-04T16:05:51.424666
+6890781f59bdf2774b1ff5ea,khối đồng minh hằng,false,2025-08-04T16:06:39.390278
+68907a6559bdf2774b1ff5eb,amino amino,false,2025-08-04T16:16:21.624896
+68907ad659bdf2774b1ff5ec,tình cảm,false,2025-08-04T16:18:14.998713
+68907bfd59bdf2774b1ff5ed,alo em nói để máy ở nhà nhé không tớ không biết tí nữa em nói về tớ bảo nó gọi lại nhé,false,2025-08-04T16:23:09.684943
+68907c0859bdf2774b1ff5ee,alo; không chị ơi,false,2025-08-04T16:23:20.716368
+68907c2e59bdf2774b1ff5ef,alo; chợ đêm buồn tỉnh lẻ,false,2025-08-04T16:23:58.059326
+68907c6859bdf2774b1ff5f0,có bị mất phí bao nhiêu người vào,true,2025-08-04T16:24:56.918822
+68907de459bdf2774b1ff5f1,thôi em có tuyển được rồi à,false,2025-08-04T16:31:16.088121
+6890809d59bdf2774b1ff5f2,alo; những chiếc tường em ơi,false,2025-08-04T16:42:53.430568
+6890816c59bdf2774b1ff5f3,email channel,true,2025-08-04T16:46:20.127175
+689082b059bdf2774b1ff5f4,quyết định thành lập,false,2025-08-04T16:51:44.812332
+6890831f59bdf2774b1ff5f5,thế bạn đi mình đang bận,false,2025-08-04T16:53:35.967582
+689083f959bdf2774b1ff5f6,anh trả lời là gì,false,2025-08-04T16:57:13.943390
+6890853159bdf2774b1ff5f7,mấy ngày,false,2025-08-04T17:02:25.478041
+6890862859bdf2774b1ff5f8,nhiều máy,false,2025-08-04T17:06:32.445040
+6890872359bdf2774b1ff5f9,ông em diễn viên của chị ơi,false,2025-08-04T17:10:43.357743
+6890873759bdf2774b1ff5fa,không có nhu cầu tiếng anh là gì,false,2025-08-04T17:11:03.445152
+6890894759bdf2774b1ff5fb,kể lại nằm trên việt nam,false,2025-08-04T17:19:51.146992
+6891550d59bdf2774b1ff5fc,chị đang cần,true,2025-08-05T07:49:17.192212
+689159e74a5836ffded4e097,hello hello,false,2025-08-05T08:09:59.470378
+68915b404a5836ffded4e098,cảm ơn nha,false,2025-08-05T08:15:44.745894
+68915b6c4a5836ffded4e099,đại diện riêng không có cần viết tắt,false,2025-08-05T08:16:28.223585
+68915c374a5836ffded4e09a,anh tuấn hát anh yêu em,false,2025-08-05T08:19:51.688364
+68915ce74a5836ffded4e09b,năm gì em,false,2025-08-05T08:22:47.669702
+68915e874a5836ffded4e09c,để gửi cho bạn,true,2025-08-05T08:29:43.170161
+68915eef4a5836ffded4e09d,gửi tiết kiệm đến hạn không,false,2025-08-05T08:31:27.541247
+68915fb74a5836ffded4e09e,alo; alo; chị nói lại được không ạ,false,2025-08-05T08:34:47.935020
+689161724a5836ffded4e09f,thời tiết đi,false,2025-08-05T08:42:10.781021
+689162634a5836ffded4e0a0,mình không cần đâu,false,2025-08-05T08:46:11.571803
+4d6e5366-6641-4087-8596-8fc1f57e24db,tôi cần tuyển,true,2025-08-05T09:25:42.825764
+94d2e364-11fd-444f-b14a-ff02df5c2d37,tôi cần tuyển nhé,true,2025-08-05T09:25:54.378217

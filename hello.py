@@ -1,0 +1,1 @@
+print(len("giờ chị chưa có tiền, bên em có dịch vụ đăng tin miễn phí không"))
